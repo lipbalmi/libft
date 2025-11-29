@@ -5,7 +5,7 @@ char	*ft_strchr(const char *s, int c)
 {
 	char *p1;
 
-	p1 = s;
+	p1 = (char *)s;
 	while (*p1 != '\0')
 	{
 		if (*p1 == c)

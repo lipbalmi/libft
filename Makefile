@@ -13,7 +13,9 @@ FILES = ft_isalpha.c \
 				ft_memcpy.c \
 				ft_strlen.c \
 				ft_strncmp.c \
-				ft_memchr.c
+				ft_memchr.c \
+				ft_strchr.c \
+				ft_strrchr.c
 TEST = lib_ft_test
 MAIN = main.c
 HEADER = libft.h

@@ -1028,6 +1028,8 @@ int main(void)
   char str5[4] = "cba";
   char str6[4] = "";
   void *storage = ft_memmove(str5, str6, 3);
+  if (storage)
+    printf("Storage initialized");
   if (memcmp(str5, str6, 3) == 0)
   {
     printf("✅");
@@ -1257,7 +1259,109 @@ int main(void)
   }
   printf("-------------------------------------------\n\n");
 
+  // *************************************************************
+  // ft_strchr
+  // *************************************************************
 
+  printf("-------------------------------------------\n");
+  printf("ft_strchr Testing:\n");
+  printf("-------------------------------------------\n");
+  
+  printf("abc c => c: ");
+  test_a = test_a + 2;
+  if (strlen(ft_strchr(str3, 'c')) == 1)
+  {
+    printf("✅");
+    test_b++;
+  }
+  else
+  {
+    printf("❎");
+  }
+  if (strlen(strchr(str3, 'c')) == 1)
+  {
+    printf("✅\n");
+    test_b++;
+  }
+  else
+  {
+    printf("❎\n");
+  }
+  
+  printf("abc d => NULL: ");
+  test_a = test_a + 2;
+  if (ft_strchr(str3, 'd') == 0)
+  {
+    printf("✅");
+    test_b++;
+  }
+  else
+  {
+    printf("❎");
+  }
+  if (strchr(str3, 'd') == 0)
+  {
+    printf("✅\n");
+    test_b++;
+  }
+  else
+  {
+    printf("❎\n");
+  }
+  printf("-------------------------------------------\n\n");
+
+  // *************************************************************
+  // ft_strrchr
+  // *************************************************************
+
+  printf("-------------------------------------------\n");
+  printf("ft_strrchr Testing:\n");
+  printf("-------------------------------------------\n");
+  
+  char *str8 = "abac";
+
+  printf("abac a => strlen 2 ");
+  test_a = test_a + 2;
+  if (strlen(ft_strrchr(str8, 'a')) == 2)
+  {
+    printf("✅");
+    test_b++;
+  }
+  else
+  {
+    printf("❎");
+  }
+  if (strlen(strrchr(str8, 'a')) == 2)
+  {
+    printf("✅\n");
+    test_b++;
+  }
+  else
+  {
+    printf("❎\n");
+  }
+  
+  printf("abc d => NULL: ");
+  test_a = test_a + 2;
+  if (ft_strrchr(str8, 'd') == 0)
+  {
+    printf("✅");
+    test_b++;
+  }
+  else
+  {
+    printf("❎");
+  }
+  if (strrchr(str8, 'd') == 0)
+  {
+    printf("✅\n");
+    test_b++;
+  }
+  else
+  {
+    printf("❎\n");
+  }
+  printf("-------------------------------------------\n\n");
   
   // *************************************************************
   // FINAL TEST
