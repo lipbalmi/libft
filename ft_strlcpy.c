@@ -4,9 +4,8 @@
 
 size_t ft_strlcpy(char *dst, const char *src, size_t size)
 {
-  int max_cnc;
+  int max_cpy;
   int i;
-  size_t buff_size;
   size_t str_size;
 
   i = 0;
@@ -14,9 +13,10 @@ size_t ft_strlcpy(char *dst, const char *src, size_t size)
   max_cpy = size - 1;
   if (size <= 0)
     return (str_size);
-  while (i < max_cpy)
+  while (i < max_cpy && src[i] != '\0')
   {
     dst[i] = src[i];
+    i++;
   }
   dst[i] = '\0';
   return (str_size);

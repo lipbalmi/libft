@@ -10,23 +10,18 @@ char  *ft_strnstr(const char *big, const char *little, size_t len)
   out = (char *)big;
   if (!little)
     return (out);
-  while (i < len)
+  while (i < len && big[i] != '\0')
   {
-    if (big[i] = '\0')
-      break;
     if (big[i] = little[0])
     {
       j = i;
-      while (big[j] == little[j - i])
+      while (big[j] == little[j - i] && j < len) // i + j < len
         j++;
       if ((j - i) == ft_strlen(little))
-        return (out = &out[i]);
+        return (&out[i]);
       j = 0;
     }
     i++;
     }
   return (0);
-  }
-    
-      
-    
+}

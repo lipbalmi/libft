@@ -1,4 +1,4 @@
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memmove(const void *dest, const void *src, size_t n)
 {
@@ -16,5 +16,5 @@ void	*ft_memmove(const void *dest, const void *src, size_t n)
 		p1[i] = buff[i];
 		i++;
 	}
-	return((void *)dest);
+  return (dest);
 }		

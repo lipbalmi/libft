@@ -1,7 +1,6 @@
-#include <stddef.h>
-#include <stdio.h>
+#include "libft.h"
 
-void	*ft_memchr(void *s, int c, size_t n)
+void	*ft_memchr(const void *s, int c, size_t n)
 {
 	unsigned char *p1;
 	unsigned char *p2;
@@ -15,9 +14,9 @@ void	*ft_memchr(void *s, int c, size_t n)
 		if (p1[i] == (unsigned char)c)
 		{
 			p2 = &p1[i];
-			return (p2);
+			return ((void *)p2);
 		}
 		i++;
 	}
-	return(0);
+	return(0); //NULL?
 }		

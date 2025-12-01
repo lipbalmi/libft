@@ -14,5 +14,5 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 		p1[i] = p2[i];
 		i++;
 	}
-	return((void *)dest);
+	return(dest);
 }		

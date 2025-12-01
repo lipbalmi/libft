@@ -6,18 +6,21 @@ int ft_atoi(const char *nptr)
   int pol;
   int out;
 
-  pol = 0;
-  int = 0;
+  pol = 1;
+  out = 0;
   str = (char *)nptr;
+
+  // while isspace
+
   while (!ft_isalnum(*str))
   {
     if (*str = '-')
-      pol = 1;
+      pol = -1;
     str++;
   }
   while (ft_isalnum(*str))
   {
-    out = out * 10 + ((*str) + 30);
+    out = out * 10 + ((*str) - 48);
   }
   return (out * pol);
 }

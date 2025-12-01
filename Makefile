@@ -15,7 +15,13 @@ FILES = ft_isalpha.c \
 				ft_strncmp.c \
 				ft_memchr.c \
 				ft_strchr.c \
-				ft_strrchr.c
+				ft_strrchr.c \
+				ft_strlcpy.c \
+				ft_strlcat.c \
+				ft_atoi.c \
+				ft_strnstr.c \
+				ft_strdup.c \
+				ft_calloc.c \
 TEST = lib_ft_test
 MAIN = main.c
 HEADER = libft.h
@@ -31,9 +37,7 @@ all: $(NAME)
 
 re: clean all
 
-retest: clean test
-
-test: $(TEST)
+retest: clean $(TEST)
 
 $(TEST): $(HEADER) $(FILES) $(MAIN)
 	cc $(CFLAGS) -o $(TEST) $(FILES) $(MAIN) -I.

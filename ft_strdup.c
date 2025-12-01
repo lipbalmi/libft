@@ -1,4 +1,4 @@
-#include "ftlib.h"
+#include "libft.h"
 
 char *strdup(const char *s)
 {
@@ -7,9 +7,9 @@ char *strdup(const char *s)
 
   out = 0;
   str_size = ft_strlen(s) + 1;
-  if (!s)
-    return (out);
   out = malloc(str_size);
+  if (!out)
+    return (0);
   str_size = ft_strlcpy(out, s, str_size);
   return (out);
 }

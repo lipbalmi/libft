@@ -1,5 +1,3 @@
-#include <stddef.h>
-#include <stdio.h>
 #include "libft.h"
 
 size_t ft_strlcat(char *dst, const char *src, size_t size)
@@ -12,12 +10,13 @@ size_t ft_strlcat(char *dst, const char *src, size_t size)
   i = 0;
   dst_size = ft_strlen(dst);
   str_size = ft_strlen(src);
+  // write custom strlen that works based on size
   max_cnc = size - dst_size - 1;
 
   if (size <= 0)
-    return (dest_size + str_size);
-  if (size <= dst_size)
-    return (dest_size + str_size);
+    return (dst_size + str_size);
+  if (dstlen >= size)
+    return (size + str_size);
   while (i < max_cnc)
     dst[dst_size + i] = src[i];
   dst[i] = '\0';

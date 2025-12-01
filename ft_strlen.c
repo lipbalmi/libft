@@ -1,4 +1,4 @@
-#include <stddef.h>
+#include "libft.h"
 
 size_t ft_strlen(const char *s)
 {
@@ -8,5 +8,5 @@ size_t ft_strlen(const char *s)
 	while(*s++)
 		size++;
 	return (size);
-}
+}  
 		

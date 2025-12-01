@@ -1364,6 +1364,60 @@ int main(void)
   printf("-------------------------------------------\n\n");
   
   // *************************************************************
+  // ft_strlcpy
+  // *************************************************************
+
+  printf("-------------------------------------------\n");
+  printf("ft_strlcpy Testing:\n");
+  printf("-------------------------------------------\n");
+  
+  char buff[2];
+  char buff[5];
+
+  printf("buffer smaller than str => truncation");
+  test_a = test_a + 2;
+  if (strlen(ft_strrchr(str8, 'a')) == 2)
+  {
+    printf("✅");
+    test_b++;
+  }
+  else
+  {
+    printf("❎");
+  }
+  if (strlen(strrchr(str8, 'a')) == 2)
+  {
+    printf("✅\n");
+    test_b++;
+  }
+  else
+  {
+    printf("❎\n");
+  }
+  
+  printf("buffer bigger than str = copy");
+  test_a = test_a + 2;
+  if (ft_strrchr(str8, 'd') == 0)
+  {
+    printf("✅");
+    test_b++;
+  }
+  else
+  {
+    printf("❎");
+  }
+  if (strrchr(str8, 'd') == 0)
+  {
+    printf("✅\n");
+    test_b++;
+  }
+  else
+  {
+    printf("❎\n");
+  }
+  printf("-------------------------------------------\n\n");
+  
+  // *************************************************************
   // FINAL TEST
   // *************************************************************
   printf("-------------------------------------------\n");
