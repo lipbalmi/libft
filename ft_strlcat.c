@@ -25,7 +25,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	max_cnc = size - dst_size - 1;
 	if (dst_size >= size)
 		return (size + str_size);
-	while (i < max_cnc)
+	while (i < max_cnc && src[i] != '\0')
 	{
 		dst[dst_size + i] = src[i];
 		i++;
