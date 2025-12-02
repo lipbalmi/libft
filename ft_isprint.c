@@ -1,9 +1,21 @@
-#include <libft.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_isprint.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/12/02 11:51:56 by alauer            #+#    #+#             */
+/*   Updated: 2025/12/02 11:51:58 by alauer           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
-int ft_isprint(int c)
+#include "libft.h"
+
+int	ft_isprint(int c)
 {
-  if (c >= 0x20 && c <= 0x7E)
-    return 1;
-  else
-    return 0;
+	if (c >= 0x20 && c <= 0x7E)
+		return (1);
+	else
+		return (0);
 }

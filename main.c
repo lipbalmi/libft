@@ -1371,8 +1371,6 @@ int main(void)
   printf("ft_strlcpy Testing:\n");
   printf("-------------------------------------------\n");
   
-  char buff[2];
-  char buff[5];
 
   printf("buffer smaller than str => truncation");
   test_a = test_a + 2;
