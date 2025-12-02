@@ -6,13 +6,13 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 12:14:00 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/02 12:15:28 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/02 15:29:39 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*strdup(const char *s)
+char	*ft_strdup(const char *s)
 {
 	char	*out;
 	size_t	str_size;

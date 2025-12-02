@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 11:34:30 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/02 11:38:57 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/02 16:23:41 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,15 +20,18 @@ int	ft_atoi(const char *nptr)
 
 	pol = 1;
 	out = 0;
+	if (!*nptr)
+		return (0);
 	str = (char *)nptr;
 	while (ft_isspace(*str))
 		str++;
-	if (*str == '-')
+	if (*str == '-' || *str == '+')
 	{
-		pol = -1;
+		if(*str == '-')
+			pol = -1;
 		str++;
 	}
-	while (ft_isalnum(*str))
+	while (ft_isdigit(*str))
 	{
 		out = out * 10 + ((*str) - 48);
 		str++;

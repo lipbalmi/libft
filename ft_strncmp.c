@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 12:25:19 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/02 12:26:19 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/02 15:25:55 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,20 @@
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	size_t	i;
+	unsigned char	*s3;
+	unsigned char	*s4;
 
-	i = 0;
-	while (i < n && s1[i] != '\0' && s2[i] != '\0')
+	s3 = (unsigned char *)s1;
+	s4 = (unsigned char *)s2;
+	if (n == 0)
+		return (0);
+	while (n && *s3 == *s4)
 	{
-		if (s1[i] == s2[i])
-			i++;
-		else
-			return (s1[i] - s2[i]);
+		s3++;
+		s4++;
+		n--;
+		if (n == 0)
+			return (0);
 	}
-	return (0);
+	return (*s3 - *s4);
 }
