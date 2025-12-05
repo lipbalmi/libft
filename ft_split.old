@@ -1,0 +1,105 @@
+#include <stdio.h>
+#include "libft.h"
+
+char	**parent_alloc(char const *s, char c)
+{
+	char		**out;
+	char const	*cpy;
+	int			n_del;
+	int			ind;
+
+	cpy = ft_strtrim(s, &c);
+	ind = 0;
+	while (cpy[ind])
+	{
+		if (cpy[ind] == c && cpy[ind + 1] != c) && cpy[ind - 1] != c)
+			n_del++;
+		ind++;
+	}
+	printf("%d delimiters counted!\n", n_del);
+	out = ft_calloc(n_del + 1, sizeof(char *));
+	if (!out)
+	{
+		return (NULL);
+		printf("Parent array allocation failed!\n");
+	}
+	printf("Successfully allocated for %d char pointers!\n", n_del + 1);
+	out[n_del] = 0;
+	printf("Parent array ended with Null pointer\n");
+	return (out);
+}
+
+char	*substringer(int id, int size, int pos, const char* string, int del)
+{
+	char	*substring;
+
+	substring = ft_calloc(size, sizeof(char));
+	if (!substring)
+	{
+		printf("Split allocation failed!");
+		return (NULL);
+	}
+	printf(" < = Succesfully allocated %d for substring.\n", size);
+	ft_strlcpy(substring, &string[pos - size + 1], size);
+    printf("Copied %d characters from string[%d] to substring[%d]\n", size - 1, pos - size + 1, id);
+    substring[size] = '\0';
+    printf("Null terminated at substring[%d][%d]\n", id, size);
+    printf("Substring [%d]: %s\n", id, substring);
+	return (substring);
+}
+
+char **ft_split(char const *s, char c)
+{
+	char	**out;
+	char	*strcp;
+	int		i;
+	int		sizer;
+	int		j;
+	
+	out = parent_alloc(s, c);
+	printf("Successfully allocated parent array\n");
+	i = 0;
+	j = 0;
+	sizer = 0;
+	strcp = ft_strtrim(s, &c);
+	while (s[i] != '\0')
+	{
+		if (s[i] == c)
+		if (s[i] == c && s[i + 1] != c && s[i - 1] != c)
+		{
+			printf("Seperator found at %d", i);
+			out[j] = substringer(j, sizer, i, s);
+            j++;
+			sizer = -1;
+		}
+        i++;
+		sizer++;
+    }
+	if (s[i - 1] == c)
+		substringer(j, sizer, i, s);
+	else
+		substringer(j, sizer, i, s);
+    return (out);
+}
+
+int main(int argc, char *argv[])
+{
+	if (argc < 3)
+		return (0);
+	int		k = 0;
+	char	**prnt_ar = ft_split(argv[1], *argv[2]);
+	while (prnt_ar[k])
+	{
+		printf("Substring [%d]: %s\n", k, prnt_ar[k]);
+		k++;
+	}
+	k = 0;
+	while (prnt_ar[k])
+	{
+		free(prnt_ar[k]);
+		k++;
+	}
+	free(prnt_ar[k]);
+	free(prnt_ar);
+	return (1);
+}
