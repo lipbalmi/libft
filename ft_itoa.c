@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 12:03:30 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 14:28:35 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/08 16:08:49 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,9 +30,7 @@ char	*intstrcpy(char *str, int n, int size, int pol)
 
 	i = 0;
 	str[size + pol] = '\0';
-	i = size + pol;
-	if (pol == 0)
-		i--;
+	i = size + pol - 1;
 	while (n > 0)
 	{
 		str[i] = ((n % 10) + 48);
@@ -62,7 +60,7 @@ char	*ft_itoa(int n)
 		pol = 1;
 		cpy *= -1;
 	}
-	size = ft_intlen(n);
+	size = ft_intlen(cpy);
 	out = malloc(size + pol + 1);
 	if (!out)
 		return (0);
@@ -70,7 +68,7 @@ char	*ft_itoa(int n)
 	return (out);
 }
 
-
+/*
 int main(void)
 {
 	char *test;
@@ -100,4 +98,4 @@ int main(void)
 	free(test);
 	return (1);
 }
-
+*/

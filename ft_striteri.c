@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/12/08 12:10:06 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 12:10:07 by alauer           ###   ########.fr       */
+/*   Created: 2025/12/08 12:10:23 by alauer            #+#    #+#             */
+/*   Updated: 2025/12/08 16:27:01 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,34 +19,33 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 	i = 0;
 	while (s[i] != '\0')
 	{
-		f(i, s);
+		f(i, &s[i]);
 		i++;
 	}
-	return ;
 }
 //
-// void	capitalize_first(unsigned int ind, char *s)
+// char	capitalize_first(unsigned int ind, char letter)
 // {
-// 	if (ind == 0 && (s[ind] <= 122 && s[ind] >= 97))
-// 		s[ind] = s[ind] - 32;
-// 	return;
+// 	if (ind == 0 && (letter <= 122 && letter >= 97))
+// 		letter = letter - 32;
+// 	return (letter);
 // }
 //
 //
-// void	lower_first(unsigned int ind, char *s)
+// char	lower_first(unsigned int ind, char letter)
 // {
-// 	if (ind == 0 && (s[ind] <= 90 && s[ind] >= 65))
-// 		s[ind] = s[ind] + 32;
-// 	return;
+// 	if (ind == 0 && (letter <= 90 && letter >= 65))
+// 		letter = letter + 32;
+// 	return (letter);
 // }
-//  //
+// //
 // #include <stdio.h>
 // int	main(void)
 // {
-// 	char string[] = "hello";
-// 	ft_striteri(string, capitalize_first);
+// 	char *string = "hello";
+// 	string = ft_strmapi(string, capitalize_first);
 // 	printf("%s\n", string);
-// 	char string2[] = "HELLO";
-// 	ft_striteri(string2, lower_first);
+// 	char *string2 = "HELLO";
+// 	string2 = ft_strmapi(string2, lower_first);
 // 	printf("%s\n", string2);
 // }

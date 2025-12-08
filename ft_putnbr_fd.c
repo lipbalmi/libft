@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 12:11:34 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 13:09:44 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/08 16:38:26 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,17 @@
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	ft_putstr_fd(ft_itoa(n), fd);
+	char	*string;
+
+	string = ft_itoa(n);
+	ft_putstr_fd(string, fd);
 }
+/*
+int main(void)
+{
+	int test[] = {0, 120, -12};
+	int i = 0;
+	while(i < 3)
+		ft_putnbr_fd(test[i], 1);
+} 
+*/

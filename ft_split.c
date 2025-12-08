@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 12:00:47 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 14:08:56 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/08 15:36:53 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -96,6 +96,7 @@ char	**ft_split(char const *s, char c)
 	out = splitta(out, s, c, subs);
 	return (out);
 }
+
 /*
 int main(int argc, char *argv[])
 {
