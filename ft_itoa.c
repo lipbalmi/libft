@@ -1,4 +1,17 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_itoa.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/12/08 12:03:30 by alauer            #+#    #+#             */
+/*   Updated: 2025/12/08 14:28:35 by alauer           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
+#include <stdio.h>
 
 char	*strintput(char *str, int size)
 {
@@ -8,7 +21,7 @@ char	*strintput(char *str, int size)
 	if (!out)
 		return (0);
 	ft_strlcpy(out, str, size);
-	return(out);
+	return (out);
 }
 
 char	*intstrcpy(char *str, int n, int size, int pol)
@@ -17,19 +30,21 @@ char	*intstrcpy(char *str, int n, int size, int pol)
 
 	i = 0;
 	str[size + pol] = '\0';
-	i = size + pol - 1;
+	i = size + pol;
+	if (pol == 0)
+		i--;
 	while (n > 0)
 	{
-		str[i] = ((n % 10)  + 48);
+		str[i] = ((n % 10) + 48);
 		i--;
 		n /= 10;
 	}
 	if (pol == 1)
-		str[i] = '-';
+		str[0] = '-';
 	return (str);
 }
 
-char 	*ft_itoa(int n)
+char	*ft_itoa(int n)
 {
 	char	*out;
 	int		size;
@@ -50,15 +65,12 @@ char 	*ft_itoa(int n)
 	size = ft_intlen(n);
 	out = malloc(size + pol + 1);
 	if (!out)
-	{
 		return (0);
-	}
 	out = intstrcpy(out, cpy, size, pol);
 	return (out);
 }
 
-/*
-#include <stdio.h>
+
 int main(void)
 {
 	char *test;
@@ -82,6 +94,10 @@ int main(void)
 	test = ft_itoa(test5);
 	printf("%s\n", test);
 	free(test);
+	int	test6 = -19;
+	test = ft_itoa(test6);
+	printf("%s\n", test);
+	free(test);
 	return (1);
 }
-*/
+

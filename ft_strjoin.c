@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/03 12:11:57 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/03 12:55:02 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/08 11:48:12 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	ft_strlcat(out, s2, buff_size);
 	return (out);
 }
-
-int main(int argc, char **argc)
-{
-	
