@@ -40,4 +40,5 @@ int		ft_atoi(const char *nptr);
 char	*ft_strdup(const char *s);
 char	*ft_strnstr(const char *big, const char *little, size_t len);
 void	*ft_calloc(size_t nmemb, size_t size);
+int		ft_intlen(int n);
 #endif

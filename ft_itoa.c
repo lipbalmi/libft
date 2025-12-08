@@ -1,47 +1,64 @@
-#include <stdio.h>
 #include "libft.h"
 
-char *ft_itoa(int n)
+char	*strintput(char *str, int size)
 {
 	char	*out;
-	int		cpy;
-	int		size;
-	int		i;
 
-	cpy = n;
+	out = malloc(size);
+	if (!out)
+		return (0);
+	ft_strlcpy(out, str, size);
+	return(out);
+}
+
+char	*intstrcpy(char *str, int n, int size, int pol)
+{
+	int	i;
+
 	i = 0;
-	if (n < 0)
-		i = 1;
-	// intmin handling
-	while (cpy > 9)
+	str[size + pol] = '\0';
+	i = size + pol - 1;
+	while (n > 0)
 	{
-		size++;
-		cpy = cpy / 10;
+		str[i] = ((n % 10)  + 48);
+		i--;
+		n /= 10;
 	}
-	if (cpy >= 0 && cpy <= 9)
-		size++;
-	printf("%d has %d characters\n", n, size);
-	out = malloc(size + i + 1);
+	if (pol == 1)
+		str[i] = '-';
+	return (str);
+}
+
+char 	*ft_itoa(int n)
+{
+	char	*out;
+	int		size;
+	int		pol;
+	int		cpy;
+
+	pol = 0;
+	cpy = n;
+	if (n == 0)
+		return (strintput("0", 2));
+	if (n == -2147483648)
+		return (strintput("-2147483648", 12));
+	if (n < 0)
+	{
+		pol = 1;
+		cpy *= -1;
+	}
+	size = ft_intlen(n);
+	out = malloc(size + pol + 1);
 	if (!out)
 	{
-		printf("Allocation failed!\n");
 		return (0);
 	}
-	if(i == 1)
-		out[0] = '-';
-	out[size + i] = '\0';
-	cpy = n;
-	while (out[i] != '\0')
-	{
-		if (cpy > 9)
-			out[i] = ((cpy % 10)  - 48);
-		if (cpy >= 0 && cpy <= 9)
-			out[i] = (cpy - 48);
-		i++;
-	}
+	out = intstrcpy(out, cpy, size, pol);
 	return (out);
 }
 
+/*
+#include <stdio.h>
 int main(void)
 {
 	char *test;
@@ -67,5 +84,4 @@ int main(void)
 	free(test);
 	return (1);
 }
-
-
+*/
