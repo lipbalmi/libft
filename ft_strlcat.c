@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 12:21:29 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/02 14:58:23 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/08 17:30:40 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	int		max_cnc;
-	int		i;
+	size_t	max_cnc;
+	size_t	i;
 	size_t	dst_size;
 	size_t	str_size;
 

@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 12:11:42 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/02 12:12:14 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/08 17:15:14 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,15 +15,17 @@
 char	*ft_strchr(const char *s, int c)
 {
 	char	*p1;
+	char	cr;
 
+	cr = (char)c;
 	p1 = (char *)s;
 	while (*p1 != '\0')
 	{
-		if (*p1 == c)
+		if (*p1 == cr)
 			return (p1);
 		p1++;
 	}
-	if (c == '\0')
+	if (cr == '\0')
 		return (p1);
-	return (0);
+	return (NULL);
 }
