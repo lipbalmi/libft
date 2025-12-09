@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/03 12:11:57 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 13:13:46 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/09 11:19:02 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,13 +14,25 @@
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	char	*out;
-	char	*src;
+	char 		*out;
+	char const	*src;
+	size_t		total_cpy_len;
 
-	out = malloc(len + 1);
+	if (ft_strlen(s) <= start)
+	{
+		out = malloc(1);
+		if (!out)
+			return (NULL);
+		return (out);
+	}
+	total_cpy_len = ft_strlen(s) - start;
+	if (total_cpy_len > len)
+		total_cpy_len = len;
+	total_cpy_len++;
+	out = malloc(total_cpy_len);
 	if (!out)
 		return (NULL);
-	src = (char *)&s[start];
-	ft_strlcpy(out, src, len + 1);
+	src = &s[start];
+	ft_strlcpy(out, src, total_cpy_len);
 	return (out);
 }
