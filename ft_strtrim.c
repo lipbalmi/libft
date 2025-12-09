@@ -6,12 +6,11 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 11:49:19 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 14:09:49 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/09 12:28:04 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
@@ -21,21 +20,28 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		buff_size;
 
 	start_index = 0;
-	while (ft_strchr(set, s1[start_index]))
+	while (s1[start_index] && ft_strchr(set, s1[start_index]))
 		start_index++;
-	end_index = ft_strlen(s1);
-	while (ft_strchr(set, s1[end_index]))
+	end_index = ft_strlen(s1) - 1;
+	while (end_index >= start_index && ft_strchr(set, s1[end_index]))
 		end_index--;
+	if (end_index < start_index)
+	{
+		out = malloc(1);
+		if (!out)
+			return (NULL);
+		return (out);
+	}
 	buff_size = end_index - start_index + 2;
 	out = malloc(buff_size);
 	if (!out)
-	{
 		return (NULL);
-	}
 	ft_strlcpy(out, &s1[start_index], buff_size);
 	return (out);
 }
+
 /*
+#include <stdio.h>
 int	main(int argc, char *argv[])
 {
 	if (argc < 4)
