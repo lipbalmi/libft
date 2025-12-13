@@ -13,7 +13,7 @@
 #include "libft.h"
 #include <stdio.h>
 
-char	*strintput(char *str, int size)
+static char	*strintput(char *str, int size)
 {
 	char	*out;
 
@@ -24,7 +24,22 @@ char	*strintput(char *str, int size)
 	return (out);
 }
 
-char	*intstrcpy(char *str, int n, int size, int pol)
+static int	ft_intlen(int n)
+{
+	int	out;
+
+	out = 0;
+	while (n > 9)
+	{
+		out++;
+		n = n / 10;
+	}
+	if (n >= 0 && n <= 9)
+		out++;
+	return (out);
+}
+
+static char	*intstrcpy(char *str, int n, int size, int pol)
 {
 	int	i;
 

@@ -13,7 +13,7 @@
 #include <stdio.h>
 #include "libft.h"
 
-void	cleaner(char **to_clean)
+static void	cleaner(char **to_clean)
 {
 	int	i;
 
@@ -28,7 +28,7 @@ void	cleaner(char **to_clean)
 	free(to_clean);
 }
 
-char	**parent_alloc(char const *str, char del)
+static char	**parent_alloc(char const *str, char del)
 {
 	int		n_subs;
 	int		i;
@@ -57,7 +57,7 @@ char	**parent_alloc(char const *str, char del)
 	return (out);
 }
 
-char	**splitta(char **out, char const *s, char c, int subs)
+static char	**splitta(char **out, char const *s, char c, int subs)
 {
 	int	k;
 	int	l;
