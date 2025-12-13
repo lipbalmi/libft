@@ -17,15 +17,13 @@
 # include <stdlib.h>
 # include <unistd.h>
 
-typedef struct		s_list
+typedef struct s_list
 {
 	void			*content;
 	struct s_list	*next;
 }					t_list;
 
-
 int		ft_isalpha(int c);
-int		ft_isspace(int c);
 int		ft_isalnum(int c);
 int		ft_isdigit(int c);
 int		ft_isascii(int c);
@@ -48,7 +46,6 @@ int		ft_atoi(const char *nptr);
 char	*ft_strdup(const char *s);
 char	*ft_strnstr(const char *big, const char *little, size_t len);
 void	*ft_calloc(size_t nmemb, size_t size);
-int		ft_intlen(int n);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 char	*ft_strjoin(char const *s1, char const *s2);
 char	*ft_strtrim(char const *s1, char const *set);

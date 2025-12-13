@@ -16,7 +16,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*u_ptr;
 
-	u_ptr = 0; 
+	u_ptr = 0;
 	if (!nmemb || !size)
 		return (malloc(0));
 	if (size > (size_t)-1 / nmemb)

@@ -1,7 +1,6 @@
 NAME = libft.a
 FILES = ft_isalpha.c \
 	ft_isalnum.c \
-	ft_isspace.c \
 	ft_isdigit.c \
 	ft_isascii.c \
 	ft_isprint.c \
@@ -23,7 +22,6 @@ FILES = ft_isalpha.c \
 	ft_strnstr.c \
 	ft_strdup.c \
 	ft_calloc.c \
-	ft_intlen.c \
 	ft_substr.c \
 	ft_strjoin.c \
 	ft_strtrim.c \
@@ -35,22 +33,36 @@ FILES = ft_isalpha.c \
 	ft_putstr_fd.c \
 	ft_putendl_fd.c \
 	ft_putnbr_fd.c
+BONUS_FILES = ft_lstnew.c \
+			ft_lstadd_front.c \
+			ft_lstsize.c \
+			ft_lstlast.c \
+			ft_lstadd_back.c \
+			ft_lstdelone.c \
+			ft_lstclear.c \
+			ft_lstiter.c \
+			ft_lstmap.c
 TEST = lib_ft_test
 MAIN = main.c
 HEADER = libft.h
 CC = cc
 O_FILES = $(FILES:.c=.o)
 O_MAIN =  $(MAIN:.c=.o)
+O_BONUS_FILES = $(BONUS_FILES:.c=.o)
 CFLAGS = -Wall -Werror -Wextra
 LIBDIR = libft
 
-.PHONY: all $(NAME) test clean fclean re
+.PHONY: all $(NAME) test clean fclean re bonus
 
 all: $(NAME)
 
 re: clean all
 
 retest: clean test
+
+bonus: $(NAME) $(HEADER) $(FILES)
+	cc $(CFLAGS) -c $(BONUS_FILES) $(FILES) -I.
+	ar rcs $(NAME) $(O_BONUS_FILES)
 
 test: $(HEADER) $(FILES) $(MAIN)
 	cc $(CFLAGS) $(FILES) $(MAIN) -o $(TEST) -I.
@@ -60,7 +72,7 @@ $(NAME): $(HEADER) $(FILES)
 	ar rcs $(NAME) $(O_FILES)
 
 clean:
-	rm -f $(O_FILES) $(O_MAIN)
+	rm -f $(O_FILES) $(O_MAIN) $(O_BONUS_FILES)
 
 fclean:
-	rm -f $(O_FILES) $(NAME) $(O_MAIN)
+	rm -f $(O_FILES) $(NAME) $(O_MAIN) $(O_BONUS_FILES)
