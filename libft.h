@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 11:26:40 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/15 17:34:08 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/15 18:26:29 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -196,15 +196,101 @@ void	*ft_memcpy(void *dest, const void *src, size_t n);
 ///
 /// \param s1 The address of the first string.
 /// \param s2 The address of the second string.
-/// \param n The number of bytes to be compared.
+/// \param n 0 or *s3 - *s4
 ///
 /// Iterates through the strings by decrementing the copy of *n*. If 0 is passed
-/// for *n*, 0 is immediately returned to prevent subtracting non-valid 
+/// for *n*, 0 is immediately returned as it's not guaranteed that **s1[0] - s2[
+/// 0]** is 0. Otherwise iteration goes as long as n is TRUE and the
+/// dereferenced pointers match. While *n* acts as indicator for the # of
+/// iterations pointer arithmetics and dereferencing are used for the
+/// comparison. If *n* is 0 inside the loop, 0 is returned as well. Otherwise
+/// the dereferenced values *s3* and *s4* are subtracted and returned.
+///
 int		ft_strncmp(const char *s1, const char *s2, size_t n);
+///
+/// A function to find a character in the first *n* bytes of the memory area po
+/// inted to by *s*.
+///
+/// \param s The address of the first byte of the memory area to scan.
+/// \param c The character to scan for, passed as integer.
+/// \param n The number of bytes to be searched.
+/// \return A void pointer to the first occurence of the the character or NULL
+/// if the character is not scanned.
+///
+/// *s* is typecast by storing it in an unsigned char variable and making a copy
+/// as return variable. The buffer is scanned with the index compared against
+/// *n*. If the index matches *c* cast as unsigned char, the out copy will be
+/// set to that address and returned, cast as void pointer.
+///
 void	*ft_memchr(const void *s, int c, size_t n);
+///
+/// A function to find a character in the string pointed to by *s*. 
+///
+/// \param s The address of the string.
+/// \param c The character to scan for, passed as integer.
+/// \return A char pointer to the first occurence of the the character or NULL
+/// if the character is not scanned.
+///
+/// The function iterates through the string by pointer arithmetic increments. T
+/// The dereferenced value is compared to *c*. If the increments reach the
+/// terminating byte the pointer is returned. Else NULL is returned.
+///
 char	*ft_strchr(const char *s, int c);
+///
+/// A function to find the last occurence of a character in the string pointed 
+/// to by *s*. 
+///
+/// \param s The address of the string.
+/// \param c The character to scan for, passed as integer.
+/// \return A char pointer to the last occurence of the the character or NULL
+/// if the character is not scanned.
+///
+/// The function iterates through the string by use of indexing. First a copy of
+/// *s* is created to typecast *s* to a non-constant char pointer. The index
+/// variable is set to the len of the copy of *s* - 1 using #ft_strlen. *c*
+/// is also cast as char and in the case it's '\0' the address of *p1[i + 1] is
+/// returned. Then *i* is decremented until it matches 0 or cr, in the first
+/// case 0 is returned else the address of the character occurence.
+///
 char	*ft_strrchr(const char *s, int c);
+///
+/// A function to safely concatenate as much of the string pointed to by *str* t
+/// o the one pointed to by *dst* as possible.
+///
+/// \param dst Address of the destination buffer.
+/// \param src Address of the source buffer.
+/// \param size Size of the destination buffer.
+/// \return The needed size for a successful concatenation. Either *size +
+/// len of str* or *size of dest + size of *src*.
+///
+/// The function first measures the size of each string with #ft_strlen. It then
+/// calculates the maximum concatenation size, which equals to *size - len of
+/// dest - 1* to make space for a terminating byte. If the size of *dst* is
+/// bigger than the one of *src*, there is no space for the terminating byte in
+/// the buffer and *size + length of str* is returned to indicate better space
+/// requirements. Else as long as the index counter is smaller than the maximum
+/// concatenation variable and the source string has not hit the terminator the
+/// copying is executed. Finally a terminating byte is appended to dst and the
+/// successful size *len of dst + len of src* is returned.
+///
 size_t	ft_strlcat(char *dst, const char *src, size_t size);
+///
+/// A function to safely copy as much of the string pointed to by *str* t
+/// o the one pointed to by *dst* as possible.
+///
+/// \param dst Address of the destination buffer.
+/// \param src Address of the source buffer.
+/// \param size Size of the destination buffer.
+/// \return The needed size for a successful copying, aka len of *str*.
+///
+/// The function first measures the size of *src* with #ft_strlen. It then
+/// calculates the maximum copying size, which equals to *size - 1* to guarantee
+/// null termination. If the *size* is 0 or smaller is immediately returns the
+/// len of str to indicate that a bigger buffer is needed. As long as the index
+/// counter is smaller than the maximum copying length and the index is not '\0'
+/// the copying takes place. Then the buffer is NULL terminated and len of *src*
+/// is returned.
+///
 size_t	ft_strlcpy(char *dst, const char *src, size_t size);
 int		ft_atoi(const char *nptr);
 char	*ft_strdup(const char *s);
