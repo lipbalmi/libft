@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstnew.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/12/15 13:52:08 by alauer            #+#    #+#             */
+/*   Updated: 2025/12/15 13:52:09 by alauer           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 #include <stdio.h>
 
@@ -6,7 +18,7 @@ t_list	*ft_lstnew(void *content)
 	t_list	*new;
 
 	new = (t_list *)malloc(sizeof(t_list));
-	if(!new)
+	if (!new)
 		return (NULL);
 	new->content = content;
 	new->next = NULL;
@@ -24,4 +36,3 @@ t_list	*ft_lstnew(void *content)
 	printf("Second Item ID: [%d]\n", *((int *)secItem->content));
 }
 */	
-

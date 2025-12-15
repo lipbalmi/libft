@@ -1,0 +1,27 @@
+\doxysection{ft\+\_\+memmove.\+c File Reference}
+\hypertarget{ft__memmove_8c}{}\label{ft__memmove_8c}\index{ft\_memmove.c@{ft\_memmove.c}}
+{\ttfamily \#include "{}libft.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__memmove_8c_a350e80243bf7ffac0e7c98e81056a0ca}{ft\+\_\+memmove}} (const void \texorpdfstring{$\ast$}{*}dest, const void \texorpdfstring{$\ast$}{*}src, size\+\_\+t n)
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{ft__memmove_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{ft__memmove_8c_a350e80243bf7ffac0e7c98e81056a0ca}\index{ft\_memmove.c@{ft\_memmove.c}!ft\_memmove@{ft\_memmove}}
+\index{ft\_memmove@{ft\_memmove}!ft\_memmove.c@{ft\_memmove.c}}
+\doxysubsubsection{\texorpdfstring{ft\_memmove()}{ft\_memmove()}}
+{\footnotesize\ttfamily \label{ft__memmove_8c_a350e80243bf7ffac0e7c98e81056a0ca} 
+void \texorpdfstring{$\ast$}{*} ft\+\_\+memmove (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{dest}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
+
+A function to copy the first {\itshape n} bytes at buffers at {\itshape s1} and {\itshape s2}. 
+\begin{DoxyParams}{Parameters}
+{\em \texorpdfstring{$\ast$}{*}s1} & A void pointer storing the address of buffer one.\\
+\hline
+{\em n} & The size of the buffer passed as unsigned long (size\+\_\+t).\\
+\hline
+\end{DoxyParams}
+Iterates through the buffer by comparing a {\bfseries{size\+\_\+t m}} against {\itshape n}. In each step sets the individual addresses to \textquotesingle{}\textbackslash{}0\textquotesingle{}. 

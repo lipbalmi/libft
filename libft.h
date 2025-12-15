@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 11:26:40 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/08 13:09:21 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/15 17:34:08 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,25 +17,189 @@
 # include <stdlib.h>
 # include <unistd.h>
 
+///
+/// \struct t_list 
+/// brief A generalized linked list struct called s_list, typedef as t_list.
+/// \var t_list::content
+/// A void pointer pointing to the address of data to use as 
+/// content for our list node.
+/// \var t_list::next
+/// A t_list pointer to the address of the next node.
+/// 
 typedef struct s_list
 {
 	void			*content;
 	struct s_list	*next;
 }					t_list;
 
+///
+/// A function to check if a character is alphabetical.
+///
+/// \param c A character passed as an integer.
+/// \return Returns 0 if character is not alphabetical and 1 if it is.
+///
+/// Checks via the common ASCII 7-bit character encoding according to ISO 646 as
+/// on most systems.
+///
 int		ft_isalpha(int c);
+///
+/// A function to check if a character is alphanumerical.
+///
+/// \param c A character passed as an integer.
+/// \return Returns 0 if character is not alphanumerical and 1 if it is.
+///
+/// Checks via the common ASCII 7-bit character encoding according to ISO 646 as
+/// on most systems.
+///
 int		ft_isalnum(int c);
+///
+/// A function to check if a character is a digit.
+///
+/// \param c A character passed as an integer.
+/// \return Returns 0 if character is not a digit and 1 if it is.
+///
+/// Checks via the common ASCII 7-bit character encoding according to ISO 646 as
+/// on most systems.
+///
 int		ft_isdigit(int c);
+///
+/// A function to check if a character is in the common ASCII 7-bit encoding.
+///
+/// \param c A character passed as an integer.
+/// \return Returns 0 if character is not in the common ASCII table and 1 if it
+///  is.
+///
+/// Checks via the common ASCII 7-bit character encoding according to ISO 646 as
+/// on most systems.
+///
 int		ft_isascii(int c);
+///
+/// A function to check if a character is printable.
+///
+/// \param c A character passed as an integer.
+/// \return Returns 0 if character is not printable and 1 if it is.
+///
+/// Checks via the common ASCII 7-bit character encoding according to ISO 646 as
+/// on most systems.
+///
 int		ft_isprint(int c);
+///
+/// A function to convert a character to lowercase if it's in uppercase.
+///
+/// \param c A character passed as an integer.
+/// \return Returns the character as integer, converted or not.
+///
+/// Adds 0x20 to the character's integer value if it is between 0x41 and 0x5A.
+///
 int		ft_tolower(int c);
+///
+/// A function to convert a character to uppercase if it's in lowercase.
+///
+/// \param c A character passed as an integer.
+/// \return Returns the character as integer, converted or not.
+///
+/// Subtracts 0x20 to the character's integer value if it is between 0x61 and 0x
+/// 7A.
+///
 int		ft_toupper(int c);
+///
+/// A function to fill the first n bytes in a memory area with a copies of a cho
+/// sen character.
+///
+/// \param *s A void pointer storing the address of the buffer to be filled
+/// .
+/// \param c The character to fill the buffer with, passed as integer.
+/// \param n The size of the buffer passed as unsigned long (size_t).
+/// \return A void pointer storing the address of the buffer.
+///
+/// Typecasts the address at *s* by storing it in an **unsigned char cp**.
+/// Iterates through the buffer by comparing a **size_t m** against *n*. In each 
+/// step sets the individual addresses to c. Returns the input pointer.
+///
 void	*ft_memset(void *s, int c, size_t n);
+///
+/// A function to fill the first n bytes in a memory area with zeros terminators
+/// .
+///
+/// \param *s A void pointer storing the address of the buffer to be filled
+/// .
+/// \param n How many bytes of data to overwrite.
+///
+/// Iterates through the buffer by comparing a **size_t m** against *n*. In each 
+/// step sets the individual addresses to '\0'.
+///
 void	ft_bzero(void *s, size_t n);
+///
+/// A function to compare the first *n* bytes from the buffer at *s1* to *s2*.
+/// 
+///
+/// \param *s1 A void pointer storing the address of the first buffer.
+/// \param *s2 A void pointer storing the address of the second buffer.
+/// \param n The number of bytes to be compared.
+/// \return Returns 0 if equal. A negative value if s2 is bigger and a positive
+/// if s1 is bigger. The number is calculated by subtracting the first
+/// non-matching character from s2 from the counterpart of s1.
+///
+/// Typecasts *s1* and *s2* as **unsigned chars** to read byte by byte, by stori
+/// ng them in new variables *p1* and *p2*. Then runs a counter *size_t i*
+/// against *n*, continues forward if the indices match, subtracts values and
+/// returns in case they don't. If the iteration successfully runs *n* times 0
+/// is returned.
+///
 int		ft_memcmp(const void *s1, const void *s2, size_t n);
+///
+/// A function to copy the first *n* bytes from the buffer at *src* to *dest*.
+/// 
+///
+/// \param *dest A void pointer storing the address of the destination buffer.
+/// \param *src A void pointer storing the address of the source buffer.
+/// \param n The number of bytes to be copied.
+/// \return Returns a void pointer to the address of the source buffer.
+///
+/// Typecasts *s1* and *s2* as **unsigned chars** to read byte by byte, by stori
+/// ng them in new variables *p1* and *p2*.
+/// The copying takes place by iterating through the buffer and setting and
+/// assigning the respective indices.
+/// If the *dest* pointer stores a bigger address than *src* and *src* + *n* wo
+/// uld result in a bigger address than *dest* it is assumed that the buffers o
+/// verlap. In that case the iteration is done in reverse (*i* is set to n and 
+/// decreased to 0).
+///
 void	*ft_memmove(const void *dest, const void *src, size_t n);
+///
+/// A function to measure the length of the string pointed to by *s* in bytes.
+///
+/// \param s A pointer to a constant string of characters.
+/// \return The length of the string in bytes.
+///
+/// Iterates through the string using pointer arithmetics to iterate the pointer
+/// parameter copy of *s* forward until it's FALSE ('\0').
+/// Increments a **size_t** size variable every tick and returns it at the end.
+///
 size_t	ft_strlen(const char *s);
+///
+/// A function to copy the first *n* bytes from the buffer at *src* to *dest*.
+/// 
+///
+/// \param dest A void pointer storing the address of the destination buffer.
+/// \param src A void pointer storing the address of the source buffer.
+/// \param n The number of bytes to be copied.
+/// \return Returns a void pointer to the address of the source buffer.
+///
+/// The copying takes place by iterating through the buffer and setting and
+/// assigning the respective indices. It is assumed they don't overlap.
+/// Typecasts *s1* and *s2* as **unsigned chars** to read byte by byte, by stori
+/// ng them in new variables *p1* and *p2*.
+///
 void	*ft_memcpy(void *dest, const void *src, size_t n);
+/// A function to compare the first *n* bytes of the strings at *s1* and *s2*.
+///
+/// \param s1 The address of the first string.
+/// \param s2 The address of the second string.
+/// \param n The number of bytes to be compared.
+///
+/// Iterates through the strings by decrementing the copy of *n*. If 0 is passed
+/// for *n*, 0 is immediately returned to prevent subtracting non-valid 
 int		ft_strncmp(const char *s1, const char *s2, size_t n);
 void	*ft_memchr(const void *s, int c, size_t n);
 char	*ft_strchr(const char *s, int c);

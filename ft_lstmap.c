@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstmap.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/12/15 13:51:44 by alauer            #+#    #+#             */
+/*   Updated: 2025/12/15 13:51:46 by alauer           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void*))
@@ -15,10 +27,10 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void*))
 	{
 		new_content = f(current->content);
 		tmp = ft_lstnew(new_content);
-		if(!tmp)
+		if (!tmp)
 		{
-			if(new_content)
-					del(new_content);
+			if (new_content)
+				del(new_content);
 			ft_lstclear(&out, del);
 			return (NULL);
 		}

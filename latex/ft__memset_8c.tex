@@ -1,0 +1,34 @@
+\doxysection{ft\+\_\+memset.\+c File Reference}
+\hypertarget{ft__memset_8c}{}\label{ft__memset_8c}\index{ft\_memset.c@{ft\_memset.c}}
+{\ttfamily \#include "{}libft.\+h"{}}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__memset_8c_a557de65a3f3e16f953f5dae59cdb6106}{ft\+\_\+memset}} (void \texorpdfstring{$\ast$}{*}s, int c, size\+\_\+t n)
+\end{DoxyCompactItemize}
+
+
+\label{doc-func-members}
+\Hypertarget{ft__memset_8c_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{ft__memset_8c_a557de65a3f3e16f953f5dae59cdb6106}\index{ft\_memset.c@{ft\_memset.c}!ft\_memset@{ft\_memset}}
+\index{ft\_memset@{ft\_memset}!ft\_memset.c@{ft\_memset.c}}
+\doxysubsubsection{\texorpdfstring{ft\_memset()}{ft\_memset()}}
+{\footnotesize\ttfamily \label{ft__memset_8c_a557de65a3f3e16f953f5dae59cdb6106} 
+void \texorpdfstring{$\ast$}{*} ft\+\_\+memset (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{c}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
+
+A function to fill the first n bytes in a memory area with a copies of a cho sen character.
+
+
+\begin{DoxyParams}{Parameters}
+{\em \texorpdfstring{$\ast$}{*}s} & A void pointer storing the address of the buffer to be filled\\
+\hline
+{\em c} & The character to fill the buffer with, passed as integer. \\
+\hline
+{\em n} & The size of the buffer passed as unsigned long (size\+\_\+t). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A void pointer storing the address of the buffer.
+\end{DoxyReturn}
+Typecasts the address at {\itshape s} by storing it in an {\bfseries{unsigned char cp}}. Iterates through the buffer by comparing a {\bfseries{size\+\_\+t m}} against {\itshape n}. In each step sets the individual addresses to c. Returns the input pointer. 

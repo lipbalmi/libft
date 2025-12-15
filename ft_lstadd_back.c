@@ -1,15 +1,27 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/12/15 13:49:13 by alauer            #+#    #+#             */
+/*   Updated: 2025/12/15 13:49:16 by alauer           ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
-void ft_lstadd_back(t_list **lst, t_list *new)
+void	ft_lstadd_back(t_list **lst, t_list *new)
 {
 	t_list	*tmp;
 
 	if (!lst || !new)
-		return;
-	if(*lst == NULL)
+		return ;
+	if (*lst == NULL)
 	{
 		*lst = new;
-		return;
+		return ;
 	}
 	tmp = ft_lstlast(*lst);
 	tmp->next = new;
