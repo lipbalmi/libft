@@ -60,16 +60,12 @@ re: clean all
 
 retest: clean test
 
-bonus: $(NAME) $(HEADER) $(FILES)
-	cc $(CFLAGS) -c $(BONUS_FILES) $(FILES) -I.
-	ar rcs $(NAME) $(O_BONUS_FILES)
-
 test: $(HEADER) $(FILES) $(MAIN)
 	cc $(CFLAGS) $(FILES) $(MAIN) -o $(TEST) -I.
 
-$(NAME): $(HEADER) $(FILES) 
-	cc $(CFLAGS) -c $(FILES) -I.
-	ar rcs $(NAME) $(O_FILES)
+$(NAME): $(HEADER) $(FILES) $(BONUS_FILES) 
+	cc $(CFLAGS) -c $(FILES) $(BONUS_FILES) -I.
+	ar rcs $(NAME) $(O_FILES) $(O_BONUS_FILES)
 
 clean:
 	rm -f $(O_FILES) $(O_MAIN) $(O_BONUS_FILES)

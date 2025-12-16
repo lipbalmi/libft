@@ -100,8 +100,6 @@ void \mbox{\hyperlink{libft_8h_a1888c62a89ec3d206f2ed4590f4a021d}{ft\+\_\+lstite
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{libft_8h_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{libft_8h_add42b4526258474611c3a359785f84eb}\index{libft.h@{libft.h}!ft\_atoi@{ft\_atoi}}
 \index{ft\_atoi@{ft\_atoi}!libft.h@{libft.h}}
@@ -109,7 +107,17 @@ void \mbox{\hyperlink{libft_8h_a1888c62a89ec3d206f2ed4590f4a021d}{ft\+\_\+lstite
 {\footnotesize\ttfamily \label{libft_8h_add42b4526258474611c3a359785f84eb} 
 int ft\+\_\+atoi (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{nptr}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a5937ab0d08e31d0e3e4a16ec71e293a1}\index{libft.h@{libft.h}!ft\_bzero@{ft\_bzero}}
+A function that takes a string and converts the first sequence of digits found into an integer.
+
+
+\begin{DoxyParams}{Parameters}
+{\em nptr} & A pointer to the string to look for digits in. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The sequence of digits found in the string or NULL.
+\end{DoxyReturn}
+The atoi function begins with a validity check for the string and returns 0 if it is empty. It then scans the string for leading spaces defined according to the isspace function and skips those. Aftwards it tests for a possible polarity sign and sets a integer to be positive or negative based on the result. The main logic occurs by iterating through the rest of the string with pointer increments, as long as the index is a digit. It would then convert it to the integer value by subtracting 48 and adding it to the integer \texorpdfstring{$\ast$}{*} 10. In any case the result is multiplied with the polarity and returned. \Hypertarget{libft_8h_a5937ab0d08e31d0e3e4a16ec71e293a1}\index{libft.h@{libft.h}!ft\_bzero@{ft\_bzero}}
 \index{ft\_bzero@{ft\_bzero}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_bzero()}{ft\_bzero()}}
 {\footnotesize\ttfamily \label{libft_8h_a5937ab0d08e31d0e3e4a16ec71e293a1} 
@@ -119,7 +127,7 @@ A function to fill the first n bytes in a memory area with zeros terminators
 \begin{DoxyParams}{Parameters}
 {\em \texorpdfstring{$\ast$}{*}s} & A void pointer storing the address of the buffer to be filled\\
 \hline
-{\em n} & The size of the buffer passed as unsigned long (size\+\_\+t).\\
+{\em n} & How many bytes of data to overwrite.\\
 \hline
 \end{DoxyParams}
 Iterates through the buffer by comparing a {\bfseries{size\+\_\+t m}} against {\itshape n}. In each step sets the individual addresses to \textquotesingle{}\textbackslash{}0\textquotesingle{}. \Hypertarget{libft_8h_a55cb9602200ccf92a7f43e58c6ee2679}\index{libft.h@{libft.h}!ft\_calloc@{ft\_calloc}}
@@ -128,7 +136,19 @@ Iterates through the buffer by comparing a {\bfseries{size\+\_\+t m}} against {\
 {\footnotesize\ttfamily \label{libft_8h_a55cb9602200ccf92a7f43e58c6ee2679} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+calloc (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{nmemb}{, }\item[{size\+\_\+t}]{size}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a9c2c3821ea43ebdf97de07b123503f8b}\index{libft.h@{libft.h}!ft\_isalnum@{ft\_isalnum}}
+A function to allocate memory for a number of members of a specific type and filling it with 0.
+
+
+\begin{DoxyParams}{Parameters}
+{\em nmemb} & The number of members of the buffer to be created. \\
+\hline
+{\em size} & The size of the members to be allocated for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the newly created buffer, a unique freeable pointer if empty input is passed or NULL.
+\end{DoxyReturn}
+The ft\+\_\+calloc function first checks for validity of the input and returns a freeable unique pointer if empty input is passed. It then checks if the multiplication of {\itshape nmemb \texorpdfstring{$\ast$}{*} size} might result in an overflow, by checking if size is bigger than {\itshape (size\+\_\+t)-\/1 / nmemb}. This definition of the SIZE\+\_\+\+T\+\_\+\+MAX allows for portable handling of the overflow. If an overflow is possible it returns NULL. If everything checks out it uses malloc to allocate {\itshape nmemb \texorpdfstring{$\ast$}{*} size}. If the allocation fails 0 is returned. It then uses \doxylink{libft_8h_a557de65a3f3e16f953f5dae59cdb6106}{ft\+\_\+memset} to fill the newly allocated buffer with zeros and returns it\textquotesingle{}s address. \Hypertarget{libft_8h_a9c2c3821ea43ebdf97de07b123503f8b}\index{libft.h@{libft.h}!ft\_isalnum@{ft\_isalnum}}
 \index{ft\_isalnum@{ft\_isalnum}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_isalnum()}{ft\_isalnum()}}
 {\footnotesize\ttfamily \label{libft_8h_a9c2c3821ea43ebdf97de07b123503f8b} 
@@ -214,92 +234,240 @@ Checks via the common ASCII 7-\/bit character encoding according to ISO 646 as o
 {\footnotesize\ttfamily \label{libft_8h_a8a6ea3765dfd826eabfc00d36e28ea38} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+itoa (\begin{DoxyParamCaption}\item[{int}]{n}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a4c10e88fffc3c9467eb16e6debd227a4}\index{libft.h@{libft.h}!ft\_lstadd\_back@{ft\_lstadd\_back}}
+A function to turn an convert an integer into it\textquotesingle{}s string representation.
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & The integer to be converted. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The string representation of {\itshape n} or NULL if allocation fails.
+\end{DoxyReturn}
+The function starts by handling overflow and 0 input values. It uses a helper function to print out literal hardcoded strings in those cases. Afterwards it proceeds to check for the polarity of the integer. A flag is set for a negative value and the {\itshape n} converted to a positive number. It\textquotesingle{}s length is then measured using integer division. The result is malloc\textquotesingle{}d with an extra byte for the null terminator, and one more if the polarity flag is set. If allocation fails NULL is returned. The terminating byte is set first and then the integer is broken apart using integer division and converted by adding 48. The strings is iterated in reverse and the numbers assigned. If the polarity flag is checked a \textquotesingle{}-\/\textquotesingle{} character is added in front. The newly created string is returned. \Hypertarget{libft_8h_a4c10e88fffc3c9467eb16e6debd227a4}\index{libft.h@{libft.h}!ft\_lstadd\_back@{ft\_lstadd\_back}}
 \index{ft\_lstadd\_back@{ft\_lstadd\_back}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstadd\_back()}{ft\_lstadd\_back()}}
 {\footnotesize\ttfamily \label{libft_8h_a4c10e88fffc3c9467eb16e6debd227a4} 
 void ft\+\_\+lstadd\+\_\+back (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{new}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a0195e4eb88fad15717ed90524ac15771}\index{libft.h@{libft.h}!ft\_lstadd\_front@{ft\_lstadd\_front}}
+A function to add a node to the back of a list.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A pointer to the address of the current head of a list. \\
+\hline
+{\em new} & The new node to be appended.\\
+\hline
+\end{DoxyParams}
+The function first checks the validity of the input. If {\itshape lst} or {\itshape new} is 0 is returns. If {\itshape lst} is NULL is is set to new and the program stops. Otherwise the output of \doxylink{libft_8h_aed5f9b5ecc45235a7b7cf9d4b24e43dc}{ft\+\_\+lstlast} on {\itshape lst} is stored and the next member is set to {\itshape new}; \Hypertarget{libft_8h_a0195e4eb88fad15717ed90524ac15771}\index{libft.h@{libft.h}!ft\_lstadd\_front@{ft\_lstadd\_front}}
 \index{ft\_lstadd\_front@{ft\_lstadd\_front}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstadd\_front()}{ft\_lstadd\_front()}}
 {\footnotesize\ttfamily \label{libft_8h_a0195e4eb88fad15717ed90524ac15771} 
 void ft\+\_\+lstadd\+\_\+front (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{new}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a6e900cfaea2857bbf490f3105e38da93}\index{libft.h@{libft.h}!ft\_lstclear@{ft\_lstclear}}
+A function to add a node ahead of a list.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A pointer to the address of the current head node of a list. \\
+\hline
+{\em new} & A pointer to the node to be added as new head.\\
+\hline
+\end{DoxyParams}
+The next member of {\itshape new} is assigned to {\itshape lst}. The address of the new head is then stored in the double pointer representing the head {\itshape lst}. \Hypertarget{libft_8h_a6e900cfaea2857bbf490f3105e38da93}\index{libft.h@{libft.h}!ft\_lstclear@{ft\_lstclear}}
 \index{ft\_lstclear@{ft\_lstclear}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstclear()}{ft\_lstclear()}}
 {\footnotesize\ttfamily \label{libft_8h_a6e900cfaea2857bbf490f3105e38da93} 
 void ft\+\_\+lstclear (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{del~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_ac2b881501f9ee2f3ed5718f6d9ebee7c}\index{libft.h@{libft.h}!ft\_lstdelone@{ft\_lstdelone}}
+A function to delete a node and all following lists and the corresponding content from a \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A pointer to the address of a node of the list \\
+\hline
+{\em del} & The function to delete the content of the node\\
+\hline
+\end{DoxyParams}
+The function first does input validation. If {\itshape lst} or {\itshape del} is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the next member, deletes the data pointed to by content if existing with {\itshape del} and frees the node. It then sets the address stored previously as next node to operate on. Finally it sets {\itshape lst} to NULL. \Hypertarget{libft_8h_ac2b881501f9ee2f3ed5718f6d9ebee7c}\index{libft.h@{libft.h}!ft\_lstdelone@{ft\_lstdelone}}
 \index{ft\_lstdelone@{ft\_lstdelone}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstdelone()}{ft\_lstdelone()}}
 {\footnotesize\ttfamily \label{libft_8h_ac2b881501f9ee2f3ed5718f6d9ebee7c} 
 void ft\+\_\+lstdelone (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{del~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a1888c62a89ec3d206f2ed4590f4a021d}\index{libft.h@{libft.h}!ft\_lstiter@{ft\_lstiter}}
+A function to free one and only one node and delete it\textquotesingle{}s content from a \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & The address of the node to delete. \\
+\hline
+{\em del} & The function to delete the content.\\
+\hline
+\end{DoxyParams}
+The function first does input validation. If {\itshape lst} or {\itshape del} is FALSE it stops the program. Otherwise it calls {\itshape del} on the content member and then frees the node with free. \Hypertarget{libft_8h_a1888c62a89ec3d206f2ed4590f4a021d}\index{libft.h@{libft.h}!ft\_lstiter@{ft\_lstiter}}
 \index{ft\_lstiter@{ft\_lstiter}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstiter()}{ft\_lstiter()}}
 {\footnotesize\ttfamily \label{libft_8h_a1888c62a89ec3d206f2ed4590f4a021d} 
 void ft\+\_\+lstiter (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{f~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_aed5f9b5ecc45235a7b7cf9d4b24e43dc}\index{libft.h@{libft.h}!ft\_lstlast@{ft\_lstlast}}
+A function to apply function {\itshape f} to each content of each node in {\itshape lst}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & The list to be worked on. \\
+\hline
+{\em f} & The function to be applied.\\
+\hline
+\end{DoxyParams}
+The function first does input validation. If {\itshape lst} or {\itshape f} is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the list and iterates through it. It applies {\itshape f} to the content and changes to the node at the stored address. \Hypertarget{libft_8h_aed5f9b5ecc45235a7b7cf9d4b24e43dc}\index{libft.h@{libft.h}!ft\_lstlast@{ft\_lstlast}}
 \index{ft\_lstlast@{ft\_lstlast}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstlast()}{ft\_lstlast()}}
 {\footnotesize\ttfamily \label{libft_8h_aed5f9b5ecc45235a7b7cf9d4b24e43dc} 
 \mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*} ft\+\_\+lstlast (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a8198d1837ffbba05823f5e85afebf9c6}\index{libft.h@{libft.h}!ft\_lstmap@{ft\_lstmap}}
+A function to return the last node of a list.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A node of the list, that the last node is to be returned from. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the last node of the given list or NULL for invalid input.
+\end{DoxyReturn}
+The function first checks if the input is valid. If it\textquotesingle{}s empty NULL is returned. It then iterates through the list as long as the nodes next member is TRUE. The first time it\textquotesingle{}s not it returns. \Hypertarget{libft_8h_a8198d1837ffbba05823f5e85afebf9c6}\index{libft.h@{libft.h}!ft\_lstmap@{ft\_lstmap}}
 \index{ft\_lstmap@{ft\_lstmap}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstmap()}{ft\_lstmap()}}
 {\footnotesize\ttfamily \label{libft_8h_a8198d1837ffbba05823f5e85afebf9c6} 
 \mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*} ft\+\_\+lstmap (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void \texorpdfstring{$\ast$}{*}(\texorpdfstring{$\ast$}{*}}]{f~}{)(void \texorpdfstring{$\ast$}{*}), }\item[{void(\texorpdfstring{$\ast$}{*}}]{del~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a8fe4ea6f56f5a2a75ee13d97416b60ed}\index{libft.h@{libft.h}!ft\_lstnew@{ft\_lstnew}}
+A function to apply function {\itshape f} to each content of each node in {\itshape lst}. A new list is created with the changed content and returned.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & The list to be worked on. \\
+\hline
+{\em f} & The function to be applied. \\
+\hline
+{\em del} & A function to clear content, if allocation fails. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The new list, or NULL if node creation fails.
+\end{DoxyReturn}
+The function first does input validation. If {\itshape lst} or {\itshape del} or {\itshape f} is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the list and iterates through it. It applies {\itshape f} to the content and creates a new node with \doxylink{libft_8h_a8fe4ea6f56f5a2a75ee13d97416b60ed}{ft\+\_\+lstnew} and the modified content. If the node creation fails, it deletes the stored content and clears the new list with \doxylink{libft_8h_a6e900cfaea2857bbf490f3105e38da93}{ft\+\_\+lstclear} and returns NULL. If the creation is succesful, \doxylink{libft_8h_a4c10e88fffc3c9467eb16e6debd227a4}{ft\+\_\+lstadd\+\_\+back} is called to append the new node and the focus is changed to the node at the temporarily stored address. \Hypertarget{libft_8h_a8fe4ea6f56f5a2a75ee13d97416b60ed}\index{libft.h@{libft.h}!ft\_lstnew@{ft\_lstnew}}
 \index{ft\_lstnew@{ft\_lstnew}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstnew()}{ft\_lstnew()}}
 {\footnotesize\ttfamily \label{libft_8h_a8fe4ea6f56f5a2a75ee13d97416b60ed} 
 \mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*} ft\+\_\+lstnew (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{content}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a9da614988ac99446db9df99d2c773fc1}\index{libft.h@{libft.h}!ft\_lstsize@{ft\_lstsize}}
+A function to create a new node for the linked list \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em content} & The address of the data to act as content for the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the new node or NULL on failed allocation.
+\end{DoxyReturn}
+The function malloc\textquotesingle{}s space for a \doxylink{structt__list}{t\+\_\+list} and casts the return value to a \doxylink{structt__list}{t\+\_\+list} pointer. If the allocation is failed, NULL is returned. {\itshape content} is assigned to the structs content member and NULL to the next member. A pointer to the new node is returned.\Hypertarget{libft_8h_a9da614988ac99446db9df99d2c773fc1}\index{libft.h@{libft.h}!ft\_lstsize@{ft\_lstsize}}
 \index{ft\_lstsize@{ft\_lstsize}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_lstsize()}{ft\_lstsize()}}
 {\footnotesize\ttfamily \label{libft_8h_a9da614988ac99446db9df99d2c773fc1} 
 int ft\+\_\+lstsize (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_abf633e8e48a8afbe61947f61de5ac695}\index{libft.h@{libft.h}!ft\_memchr@{ft\_memchr}}
+A function to measure the length of a linked list of type \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A node to measure the list from. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The size of the list as an integer.
+\end{DoxyReturn}
+The function makes a copy of the list and then increases a counter as many times as it can be set to it\textquotesingle{}s next member without it being NULL (the list terminator). It then returns the counter variable. \Hypertarget{libft_8h_abf633e8e48a8afbe61947f61de5ac695}\index{libft.h@{libft.h}!ft\_memchr@{ft\_memchr}}
 \index{ft\_memchr@{ft\_memchr}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_memchr()}{ft\_memchr()}}
 {\footnotesize\ttfamily \label{libft_8h_abf633e8e48a8afbe61947f61de5ac695} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+memchr (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{c}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a08f665a1828c402f2ffe2e2187f135fc}\index{libft.h@{libft.h}!ft\_memcmp@{ft\_memcmp}}
+A function to find a character in the first {\itshape n} bytes of the memory area po inted to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the first byte of the memory area to scan. \\
+\hline
+{\em c} & The character to scan for, passed as integer. \\
+\hline
+{\em n} & The number of bytes to be searched. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A void pointer to the first occurence of the the character or NULL if the character is not scanned.
+\end{DoxyReturn}
+{\itshape s} is typecast by storing it in an unsigned char variable and making a copy as return variable. The buffer is scanned with the index compared against {\itshape n}. If the index matches {\itshape c} cast as unsigned char, the out copy will be set to that address and returned, cast as void pointer. \Hypertarget{libft_8h_a08f665a1828c402f2ffe2e2187f135fc}\index{libft.h@{libft.h}!ft\_memcmp@{ft\_memcmp}}
 \index{ft\_memcmp@{ft\_memcmp}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_memcmp()}{ft\_memcmp()}}
 {\footnotesize\ttfamily \label{libft_8h_a08f665a1828c402f2ffe2e2187f135fc} 
 int ft\+\_\+memcmp (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{s2}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a41a6f05af30cf85ff63a08e383826322}\index{libft.h@{libft.h}!ft\_memcpy@{ft\_memcpy}}
+A function to compare the first {\itshape n} bytes from the buffer at {\itshape s1} to {\itshape s2}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em \texorpdfstring{$\ast$}{*}s1} & A void pointer storing the address of the first buffer. \\
+\hline
+{\em \texorpdfstring{$\ast$}{*}s2} & A void pointer storing the address of the second buffer. \\
+\hline
+{\em n} & The number of bytes to be compared. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Returns 0 if equal. A negative value if s2 is bigger and a positive if s1 is bigger. The number is calculated by subtracting the first non-\/matching character from s2 from the counterpart of s1.
+\end{DoxyReturn}
+Typecasts {\itshape s1} and {\itshape s2} as {\bfseries{unsigned chars}} to read byte by byte, by stori ng them in new variables {\itshape p1} and {\itshape p2}. Then runs a counter {\itshape size\+\_\+t i} against {\itshape n}, continues forward if the indices match, subtracts values and returns in case they don\textquotesingle{}t. If the iteration successfully runs {\itshape n} times 0 is returned. \Hypertarget{libft_8h_a41a6f05af30cf85ff63a08e383826322}\index{libft.h@{libft.h}!ft\_memcpy@{ft\_memcpy}}
 \index{ft\_memcpy@{ft\_memcpy}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_memcpy()}{ft\_memcpy()}}
 {\footnotesize\ttfamily \label{libft_8h_a41a6f05af30cf85ff63a08e383826322} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+memcpy (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{dest}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a350e80243bf7ffac0e7c98e81056a0ca}\index{libft.h@{libft.h}!ft\_memmove@{ft\_memmove}}
+A function to copy the first {\itshape n} bytes from the buffer at {\itshape src} to {\itshape dest}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dest} & A void pointer storing the address of the destination buffer. \\
+\hline
+{\em src} & A void pointer storing the address of the source buffer. \\
+\hline
+{\em n} & The number of bytes to be copied. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Returns a void pointer to the address of the source buffer.
+\end{DoxyReturn}
+The copying takes place by iterating through the buffer and setting and assigning the respective indices. It is assumed they don\textquotesingle{}t overlap. Typecasts {\itshape s1} and {\itshape s2} as {\bfseries{unsigned chars}} to read byte by byte, by stori ng them in new variables {\itshape p1} and {\itshape p2}. \Hypertarget{libft_8h_a350e80243bf7ffac0e7c98e81056a0ca}\index{libft.h@{libft.h}!ft\_memmove@{ft\_memmove}}
 \index{ft\_memmove@{ft\_memmove}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_memmove()}{ft\_memmove()}}
 {\footnotesize\ttfamily \label{libft_8h_a350e80243bf7ffac0e7c98e81056a0ca} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+memmove (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{dest}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
-A function to copy the first {\itshape n} bytes at buffers at {\itshape s1} and {\itshape s2}. 
+A function to copy the first {\itshape n} bytes from the buffer at {\itshape src} to {\itshape dest}.
+
+
 \begin{DoxyParams}{Parameters}
-{\em \texorpdfstring{$\ast$}{*}s1} & A void pointer storing the address of buffer one.\\
+{\em \texorpdfstring{$\ast$}{*}dest} & A void pointer storing the address of the destination buffer. \\
 \hline
-{\em n} & The size of the buffer passed as unsigned long (size\+\_\+t).\\
+{\em \texorpdfstring{$\ast$}{*}src} & A void pointer storing the address of the source buffer. \\
+\hline
+{\em n} & The number of bytes to be copied. \\
 \hline
 \end{DoxyParams}
-Iterates through the buffer by comparing a {\bfseries{size\+\_\+t m}} against {\itshape n}. In each step sets the individual addresses to \textquotesingle{}\textbackslash{}0\textquotesingle{}. \Hypertarget{libft_8h_a557de65a3f3e16f953f5dae59cdb6106}\index{libft.h@{libft.h}!ft\_memset@{ft\_memset}}
+\begin{DoxyReturn}{Returns}
+Returns a void pointer to the address of the source buffer.
+\end{DoxyReturn}
+Typecasts {\itshape s1} and {\itshape s2} as {\bfseries{unsigned chars}} to read byte by byte, by stori ng them in new variables {\itshape p1} and {\itshape p2}. The copying takes place by iterating through the buffer and setting and assigning the respective indices. If the {\itshape dest} pointer stores a bigger address than {\itshape src} and {\itshape src} + {\itshape n} wo uld result in a bigger address than {\itshape dest} it is assumed that the buffers o verlap. In that case the iteration is done in reverse ({\itshape i} is set to n and decreased to 0). \Hypertarget{libft_8h_a557de65a3f3e16f953f5dae59cdb6106}\index{libft.h@{libft.h}!ft\_memset@{ft\_memset}}
 \index{ft\_memset@{ft\_memset}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_memset()}{ft\_memset()}}
 {\footnotesize\ttfamily \label{libft_8h_a557de65a3f3e16f953f5dae59cdb6106} 
@@ -325,109 +493,318 @@ Typecasts the address at {\itshape s} by storing it in an {\bfseries{unsigned ch
 {\footnotesize\ttfamily \label{libft_8h_a8ee15a511946c1397bd2bdea4aed6aee} 
 void ft\+\_\+putchar\+\_\+fd (\begin{DoxyParamCaption}\item[{char}]{c}{, }\item[{int}]{fd}{}\end{DoxyParamCaption})}
 
+A function to print a single character {\itshape c} to file descriptor {\itshape fd}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em c} & The character to be printed. \\
+\hline
+{\em fd} & The file descriptor to be printed to. \\
+\hline
+\end{DoxyParams}
 \Hypertarget{libft_8h_aeb112152acfc553d58d61a5df38afcde}\index{libft.h@{libft.h}!ft\_putendl\_fd@{ft\_putendl\_fd}}
 \index{ft\_putendl\_fd@{ft\_putendl\_fd}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_putendl\_fd()}{ft\_putendl\_fd()}}
 {\footnotesize\ttfamily \label{libft_8h_aeb112152acfc553d58d61a5df38afcde} 
 void ft\+\_\+putendl\+\_\+fd (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{fd}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a63cc0aec12256d125d3f85e472280972}\index{libft.h@{libft.h}!ft\_putnbr\_fd@{ft\_putnbr\_fd}}
+A function to print a string pointed to by {\itshape s} followed by a newline to file descriptor {\itshape fd}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be printed. \\
+\hline
+{\em fd} & The file descriptor to be printed to.\\
+\hline
+\end{DoxyParams}
+The function iterates through the string and uses \doxylink{libft_8h_a8ee15a511946c1397bd2bdea4aed6aee}{ft\+\_\+putchar\+\_\+fd} to print the individual characters. It then uses the same function to put a \textquotesingle{}\textbackslash{}0\textquotesingle{}. \Hypertarget{libft_8h_a63cc0aec12256d125d3f85e472280972}\index{libft.h@{libft.h}!ft\_putnbr\_fd@{ft\_putnbr\_fd}}
 \index{ft\_putnbr\_fd@{ft\_putnbr\_fd}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_putnbr\_fd()}{ft\_putnbr\_fd()}}
 {\footnotesize\ttfamily \label{libft_8h_a63cc0aec12256d125d3f85e472280972} 
 void ft\+\_\+putnbr\+\_\+fd (\begin{DoxyParamCaption}\item[{int}]{n}{, }\item[{int}]{fd}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_acefce9ac519f8f8b7d3fde33dbafe469}\index{libft.h@{libft.h}!ft\_putstr\_fd@{ft\_putstr\_fd}}
+A function to print the string representation of an integer {\itshape n} to the file descriptor {\itshape fd}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & The integer to be represented. \\
+\hline
+{\em fd} & The file descriptor to be printed to.\\
+\hline
+\end{DoxyParams}
+The function calls \doxylink{libft_8h_a8a6ea3765dfd826eabfc00d36e28ea38}{ft\+\_\+itoa} to convert the integer {\itshape n} to it\textquotesingle{}s string representation and then uses \doxylink{libft_8h_acefce9ac519f8f8b7d3fde33dbafe469}{ft\+\_\+putstr\+\_\+fd} to print it. \Hypertarget{libft_8h_acefce9ac519f8f8b7d3fde33dbafe469}\index{libft.h@{libft.h}!ft\_putstr\_fd@{ft\_putstr\_fd}}
 \index{ft\_putstr\_fd@{ft\_putstr\_fd}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_putstr\_fd()}{ft\_putstr\_fd()}}
 {\footnotesize\ttfamily \label{libft_8h_acefce9ac519f8f8b7d3fde33dbafe469} 
 void ft\+\_\+putstr\+\_\+fd (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{fd}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_aa65c9de65051c8c589286cf133c4a1f4}\index{libft.h@{libft.h}!ft\_split@{ft\_split}}
+A function to print a string pointed to by {\itshape s} to file descriptor {\itshape fd}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be printed. \\
+\hline
+{\em fd} & The file descriptor to be printed to.\\
+\hline
+\end{DoxyParams}
+The function iterates through the string and uses \doxylink{libft_8h_a8ee15a511946c1397bd2bdea4aed6aee}{ft\+\_\+putchar\+\_\+fd} to print the individual characters. \Hypertarget{libft_8h_aa65c9de65051c8c589286cf133c4a1f4}\index{libft.h@{libft.h}!ft\_split@{ft\_split}}
 \index{ft\_split@{ft\_split}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_split()}{ft\_split()}}
 {\footnotesize\ttfamily \label{libft_8h_aa65c9de65051c8c589286cf133c4a1f4} 
 char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} ft\+\_\+split (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{char}]{c}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_aa6d0c2d180f32ee585485e1a1ce3d55d}\index{libft.h@{libft.h}!ft\_strchr@{ft\_strchr}}
+A function to split {\itshape s1} into multiple substrings using the delimiter {\itshape c}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be split. \\
+\hline
+{\em c} & The delimiting character. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+An array of pointers to the newly split strings or NULL if allocation fails.
+\end{DoxyReturn}
+The function first calls a helper function taking both parameters to allocate space for the parent array. For this it iterates through the string and counts the number of substrings, skipping {\itshape c} along. It then allocates this number of char \texorpdfstring{$\ast$}{*} pointers plus an extra one for the terminating NULL pointer. If allocation fails, NULL is returned. The newly allocated array of pointers is then returned.
+
+The function then proceeds to another helper function taking the new buffer buffer and the original string, as well as {\itshape c}. Using double iteration again it looks for a substring then allocates memory using malloc for its measured length and copies the string over using \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy}. This time however if allocation fails, a special cleaner function is called to free all instances of copied strings before the freed allocation. Only after that is 0 returned. The newly split Array is finally returned. \Hypertarget{libft_8h_aa6d0c2d180f32ee585485e1a1ce3d55d}\index{libft.h@{libft.h}!ft\_strchr@{ft\_strchr}}
 \index{ft\_strchr@{ft\_strchr}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strchr()}{ft\_strchr()}}
 {\footnotesize\ttfamily \label{libft_8h_aa6d0c2d180f32ee585485e1a1ce3d55d} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strchr (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{c}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_aebe73f27c70c56ac5053f860ef5436c9}\index{libft.h@{libft.h}!ft\_strdup@{ft\_strdup}}
+A function to find a character in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string. \\
+\hline
+{\em c} & The character to scan for, passed as integer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A char pointer to the first occurence of the the character or NULL if the character is not scanned.
+\end{DoxyReturn}
+The function iterates through the string by pointer arithmetic increments. T The dereferenced value is compared to {\itshape c}. If the increments reach the terminating byte the pointer is returned. Else NULL is returned. \Hypertarget{libft_8h_aebe73f27c70c56ac5053f860ef5436c9}\index{libft.h@{libft.h}!ft\_strdup@{ft\_strdup}}
 \index{ft\_strdup@{ft\_strdup}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strdup()}{ft\_strdup()}}
 {\footnotesize\ttfamily \label{libft_8h_aebe73f27c70c56ac5053f860ef5436c9} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strdup (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_ada722cffd2c6c8169ae339afd0f9763c}\index{libft.h@{libft.h}!ft\_striteri@{ft\_striteri}}
+A function to duplicate a string with variable length.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be duplicated. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the duplication buffer.
+\end{DoxyReturn}
+The function starts by measuring the length of the string using \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}, adding an extra byte for the null terminator and then allocating as much space with malloc. It accounts for failed allocations and then utilizes \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} with the allocated buffer size to copy the original string over. It is then returned. \Hypertarget{libft_8h_ada722cffd2c6c8169ae339afd0f9763c}\index{libft.h@{libft.h}!ft\_striteri@{ft\_striteri}}
 \index{ft\_striteri@{ft\_striteri}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_striteri()}{ft\_striteri()}}
 {\footnotesize\ttfamily \label{libft_8h_ada722cffd2c6c8169ae339afd0f9763c} 
 void ft\+\_\+striteri (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{f~}{)(unsigned int, char \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a91e6e3e428bcc9f2291b700e1829b82b}\index{libft.h@{libft.h}!ft\_strjoin@{ft\_strjoin}}
+A function to apply function {\itshape f} to all characters in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be handled. \\
+\hline
+{\em f} & The address of the function to be applied. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the transformed string.
+\end{DoxyReturn}
+The string is then being iterated and the function applied to every index. Finally, the copy is returned. \Hypertarget{libft_8h_a91e6e3e428bcc9f2291b700e1829b82b}\index{libft.h@{libft.h}!ft\_strjoin@{ft\_strjoin}}
 \index{ft\_strjoin@{ft\_strjoin}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strjoin()}{ft\_strjoin()}}
 {\footnotesize\ttfamily \label{libft_8h_a91e6e3e428bcc9f2291b700e1829b82b} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strjoin (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{char const \texorpdfstring{$\ast$}{*}}]{s2}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a5ec5cb64412b189edcc4c4bd56183f54}\index{libft.h@{libft.h}!ft\_strlcat@{ft\_strlcat}}
+A function to join the strings at {\itshape s1} and {\itshape s2} together.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s1} & Address of the first string to be joined. \\
+\hline
+{\em s2} & Address of the second string to be joined. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the joined string buffer or NULL on allocation failure.
+\end{DoxyReturn}
+The function allocates space for a buffer of the combined len of the input buffers, measured with \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen} and an extra byte for a terminating byte. If allocation fails it returns NULL. It then uses \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} to copy {\itshape s1} to the buffer and \doxylink{libft_8h_a5ec5cb64412b189edcc4c4bd56183f54}{ft\+\_\+strlcat} to then concatenate {\itshape s2}. Finally it returns a pointer to the newly joined string. \Hypertarget{libft_8h_a5ec5cb64412b189edcc4c4bd56183f54}\index{libft.h@{libft.h}!ft\_strlcat@{ft\_strlcat}}
 \index{ft\_strlcat@{ft\_strlcat}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strlcat()}{ft\_strlcat()}}
 {\footnotesize\ttfamily \label{libft_8h_a5ec5cb64412b189edcc4c4bd56183f54} 
 size\+\_\+t ft\+\_\+strlcat (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{dst}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{size}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}\index{libft.h@{libft.h}!ft\_strlcpy@{ft\_strlcpy}}
+A function to safely concatenate as much of the string pointed to by {\itshape str} t o the one pointed to by {\itshape dst} as possible.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dst} & Address of the destination buffer. \\
+\hline
+{\em src} & Address of the source buffer. \\
+\hline
+{\em size} & Size of the destination buffer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The needed size for a successful concatenation. Either {\itshape size + len of str} or {\itshape size of dest + size of \texorpdfstring{$\ast$}{*}src}.
+\end{DoxyReturn}
+The function first measures the size of each string with \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}. It then calculates the maximum concatenation size, which equals to {\itshape size -\/ len of dest -\/ 1} to make space for a terminating byte. If the size of {\itshape dst} is bigger than the one of {\itshape src}, there is no space for the terminating byte in the buffer and {\itshape size + length of str} is returned to indicate better space requirements. Else as long as the index counter is smaller than the maximum concatenation variable and the source string has not hit the terminator the copying is executed. Finally a terminating byte is appended to dst and the successful size {\itshape len of dst + len of src} is returned. \Hypertarget{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}\index{libft.h@{libft.h}!ft\_strlcpy@{ft\_strlcpy}}
 \index{ft\_strlcpy@{ft\_strlcpy}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strlcpy()}{ft\_strlcpy()}}
 {\footnotesize\ttfamily \label{libft_8h_aa053827b3a2ea3d0118783d6fb59d178} 
 size\+\_\+t ft\+\_\+strlcpy (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{dst}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{size}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}\index{libft.h@{libft.h}!ft\_strlen@{ft\_strlen}}
+A function to safely copy as much of the string pointed to by {\itshape str} t o the one pointed to by {\itshape dst} as possible.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dst} & Address of the destination buffer. \\
+\hline
+{\em src} & Address of the source buffer. \\
+\hline
+{\em size} & Size of the destination buffer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The needed size for a successful copying, aka len of {\itshape str}.
+\end{DoxyReturn}
+The function first measures the size of {\itshape src} with \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}. It then calculates the maximum copying size, which equals to {\itshape size -\/ 1} to guarantee null termination. If the {\itshape size} is 0 or smaller is immediately returns the len of str to indicate that a bigger buffer is needed. As long as the index counter is smaller than the maximum copying length and the index is not \textquotesingle{}\textbackslash{}0\textquotesingle{} the copying takes place. Then the buffer is NULL terminated and len of {\itshape src} is returned. \Hypertarget{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}\index{libft.h@{libft.h}!ft\_strlen@{ft\_strlen}}
 \index{ft\_strlen@{ft\_strlen}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strlen()}{ft\_strlen()}}
 {\footnotesize\ttfamily \label{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a} 
 size\+\_\+t ft\+\_\+strlen (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a668b60557bfc9d60c2d3ccda8afadf49}\index{libft.h@{libft.h}!ft\_strmapi@{ft\_strmapi}}
+A function to measure the length of the string pointed to by {\itshape s} in bytes.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & A pointer to a constant string of characters. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The length of the string in bytes.
+\end{DoxyReturn}
+Iterates through the string using pointer arithmetics to iterate the pointer parameter copy of {\itshape s} forward until it\textquotesingle{}s FALSE (\textquotesingle{}\textbackslash{}0\textquotesingle{}). Increments a {\bfseries{size\+\_\+t}} size variable every tick and returns it at the end. \Hypertarget{libft_8h_a668b60557bfc9d60c2d3ccda8afadf49}\index{libft.h@{libft.h}!ft\_strmapi@{ft\_strmapi}}
 \index{ft\_strmapi@{ft\_strmapi}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strmapi()}{ft\_strmapi()}}
 {\footnotesize\ttfamily \label{libft_8h_a668b60557bfc9d60c2d3ccda8afadf49} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strmapi (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{char(\texorpdfstring{$\ast$}{*}}]{f~}{)(unsigned int, char)}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a9d2fe792187aa4ed08e5864fb2c4d6dc}\index{libft.h@{libft.h}!ft\_strncmp@{ft\_strncmp}}
+A function to apply function {\itshape f} to all characters in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be handled. \\
+\hline
+{\em f} & The address of the function to be applied. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the transformed string.
+\end{DoxyReturn}
+A duplicate of the string is being made, in case it\textquotesingle{}s in write-\/protected memory. The copy is then being iterated and the function applied to every index. Finally, the copy is returned. \Hypertarget{libft_8h_a9d2fe792187aa4ed08e5864fb2c4d6dc}\index{libft.h@{libft.h}!ft\_strncmp@{ft\_strncmp}}
 \index{ft\_strncmp@{ft\_strncmp}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strncmp()}{ft\_strncmp()}}
 {\footnotesize\ttfamily \label{libft_8h_a9d2fe792187aa4ed08e5864fb2c4d6dc} 
 int ft\+\_\+strncmp (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{s2}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a14b236fa10c117b080df2de058d2078d}\index{libft.h@{libft.h}!ft\_strnstr@{ft\_strnstr}}
+A function to compare the first {\itshape n} bytes of the strings at {\itshape s1} and {\itshape s2}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s1} & The address of the first string. \\
+\hline
+{\em s2} & The address of the second string. \\
+\hline
+{\em n} & 0 or \texorpdfstring{$\ast$}{*}s3 -\/ \texorpdfstring{$\ast$}{*}s4\\
+\hline
+\end{DoxyParams}
+Iterates through the strings by decrementing the copy of {\itshape n}. If 0 is passed for {\itshape n}, 0 is immediately returned as it\textquotesingle{}s not guaranteed that {\bfseries{s1\mbox{[}0\mbox{]} -\/ s2\mbox{[} 0\mbox{]}}} is 0. Otherwise iteration goes as long as n is TRUE and the dereferenced pointers match. While {\itshape n} acts as indicator for the \# of iterations pointer arithmetics and dereferencing are used for the comparison. If {\itshape n} is 0 inside the loop, 0 is returned as well. Otherwise the dereferenced values {\itshape s3} and {\itshape s4} are subtracted and returned. \Hypertarget{libft_8h_a14b236fa10c117b080df2de058d2078d}\index{libft.h@{libft.h}!ft\_strnstr@{ft\_strnstr}}
 \index{ft\_strnstr@{ft\_strnstr}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strnstr()}{ft\_strnstr()}}
 {\footnotesize\ttfamily \label{libft_8h_a14b236fa10c117b080df2de058d2078d} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strnstr (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{big}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{little}{, }\item[{size\+\_\+t}]{len}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a49c260cf80f9997975d6f3ec74ead582}\index{libft.h@{libft.h}!ft\_strrchr@{ft\_strrchr}}
+A function to search for the occurence of string {\itshape little} in the string {\itshape big} searching a maximum of {\itshape len} characters.
+
+
+\begin{DoxyParams}{Parameters}
+{\em big} & The address of the big string to be searched. \\
+\hline
+{\em little} & The adresss of the little string to be found. \\
+\hline
+{\em len} & The maximum length of bytes to be searched. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the address of the first occurence of {\itshape little} in big or 0, or {\itshape big} is {\itshape little} is empty.
+\end{DoxyReturn}
+The function first checks if the little string empty. In this case {\itshape big} is retuend in full. Otherwise the function proceeds to a double iteration as long as the first index variable or its sum with the second remain smaller than {\itshape len}. If in the second iteration it runs into the null byte it assumes {\itshape little} to be found and returns a pointer to it\textquotesingle{}s first character. However if {\itshape little} is not found, it returns 0. \Hypertarget{libft_8h_a49c260cf80f9997975d6f3ec74ead582}\index{libft.h@{libft.h}!ft\_strrchr@{ft\_strrchr}}
 \index{ft\_strrchr@{ft\_strrchr}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strrchr()}{ft\_strrchr()}}
 {\footnotesize\ttfamily \label{libft_8h_a49c260cf80f9997975d6f3ec74ead582} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strrchr (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{c}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a60352c5b39fab08469b3e28131a79e25}\index{libft.h@{libft.h}!ft\_strtrim@{ft\_strtrim}}
+A function to find the last occurence of a character in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string. \\
+\hline
+{\em c} & The character to scan for, passed as integer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A char pointer to the last occurence of the the character or NULL if the character is not scanned.
+\end{DoxyReturn}
+The function iterates through the string by use of indexing. First a copy of {\itshape s} is created to typecast {\itshape s} to a non-\/constant char pointer. The index variable is set to the len of the copy of {\itshape s} -\/ 1 using \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}. {\itshape c} is also cast as char and in the case it\textquotesingle{}s \textquotesingle{}\textbackslash{}0\textquotesingle{} the address of {\itshape p1\mbox{[}i + 1\mbox{]} is returned. Then \texorpdfstring{$\ast$}{*}i} is decremented until it matches 0 or cr, in the first case 0 is returned else the address of the character occurence. \Hypertarget{libft_8h_a60352c5b39fab08469b3e28131a79e25}\index{libft.h@{libft.h}!ft\_strtrim@{ft\_strtrim}}
 \index{ft\_strtrim@{ft\_strtrim}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_strtrim()}{ft\_strtrim()}}
 {\footnotesize\ttfamily \label{libft_8h_a60352c5b39fab08469b3e28131a79e25} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strtrim (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{char const \texorpdfstring{$\ast$}{*}}]{set}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_a78c402cbf3d55b1374693c3b7d34f71d}\index{libft.h@{libft.h}!ft\_substr@{ft\_substr}}
+A function to trim the characters from {\itshape set} from the start and end of {\itshape s1}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s1} & The address of the string to be trimmed. \\
+\hline
+{\em set} & The address of a sequence of characters to be trimmed off. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+NULL on allocation failure or a pointer to the newly trimmed string.
+\end{DoxyReturn}
+The function checks for occurences of a character from {\itshape set in the beginning of \texorpdfstring{$\ast$}{*}s1 using \doxylink{libft_8h_aa6d0c2d180f32ee585485e1a1ce3d55d}{ft\+\_\+strchr} and counts up a start index variable every time. It then does the same for a end index variable initially set to \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen} of \texorpdfstring{$\ast$}{*}s1} -\/ 1. If the end index is smaller than the start index it is assumed that the indices overlap. This may be the case if {\itshape set = s1}. A unique freeable buffer is allocated in this case and passed returned. If the allocation fails 0 is returned. Otherwise the new trimmed buffer size is calculated by subtracting the start index from end index and 2 extra bytes, one to account for indexing and one for the null byte. The trimmed string is copied over using \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} with the start index and buffer size. The trimmed buffer is returned as end result. \Hypertarget{libft_8h_a78c402cbf3d55b1374693c3b7d34f71d}\index{libft.h@{libft.h}!ft\_substr@{ft\_substr}}
 \index{ft\_substr@{ft\_substr}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_substr()}{ft\_substr()}}
 {\footnotesize\ttfamily \label{libft_8h_a78c402cbf3d55b1374693c3b7d34f71d} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+substr (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{unsigned int}]{start}{, }\item[{size\+\_\+t}]{len}{}\end{DoxyParamCaption})}
 
-\Hypertarget{libft_8h_ab86e5297914753b6c82d7e3c3020ce17}\index{libft.h@{libft.h}!ft\_tolower@{ft\_tolower}}
+A function to extract a subtract from the index {\itshape start} and length of {\itshape len} out of {\itshape s} to a newly allocated buffer.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The string for the substring to be extracted from. \\
+\hline
+{\em start} & The starting index of the substring. \\
+\hline
+{\em len} & The length of the substring. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the new substring buffer, NULL on allocation failure.
+\end{DoxyReturn}
+This function utilizes \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen} for length measurements. The function first checks if the length of {\itshape s} is smaller or equals {\itshape start}, which indicates that there is not enough space is available for the substring or a faulty start index was provided. In this case it returns a freeable empty buffer or NULL if the allocation fails. Otherwise it calculates the total copying length by subtracting {\itshape start} from the length of {\itshape s}. If it finds that the result is bigger than {\itshape len} its gets truncated to {\itshape len}. This ensures only the actual substring length is copied and no empty allocation takes place even if len is bigger than the actual substring or it is incomplete. It also protects against running off the string. This total length is then malloced, returning NULL if the allocation fails. If it is succesful \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} is used to copy the substring. A pointer to it\textquotesingle{}s address is finally returned. \Hypertarget{libft_8h_ab86e5297914753b6c82d7e3c3020ce17}\index{libft.h@{libft.h}!ft\_tolower@{ft\_tolower}}
 \index{ft\_tolower@{ft\_tolower}!libft.h@{libft.h}}
 \doxysubsubsection{\texorpdfstring{ft\_tolower()}{ft\_tolower()}}
 {\footnotesize\ttfamily \label{libft_8h_ab86e5297914753b6c82d7e3c3020ce17} 

@@ -8,8 +8,6 @@ void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__memmove_8c_a350e80243bf7ffa
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__memmove_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__memmove_8c_a350e80243bf7ffac0e7c98e81056a0ca}\index{ft\_memmove.c@{ft\_memmove.c}!ft\_memmove@{ft\_memmove}}
 \index{ft\_memmove@{ft\_memmove}!ft\_memmove.c@{ft\_memmove.c}}
@@ -17,11 +15,18 @@ void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__memmove_8c_a350e80243bf7ffa
 {\footnotesize\ttfamily \label{ft__memmove_8c_a350e80243bf7ffac0e7c98e81056a0ca} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+memmove (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{dest}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
-A function to copy the first {\itshape n} bytes at buffers at {\itshape s1} and {\itshape s2}. 
+A function to copy the first {\itshape n} bytes from the buffer at {\itshape src} to {\itshape dest}.
+
+
 \begin{DoxyParams}{Parameters}
-{\em \texorpdfstring{$\ast$}{*}s1} & A void pointer storing the address of buffer one.\\
+{\em \texorpdfstring{$\ast$}{*}dest} & A void pointer storing the address of the destination buffer. \\
 \hline
-{\em n} & The size of the buffer passed as unsigned long (size\+\_\+t).\\
+{\em \texorpdfstring{$\ast$}{*}src} & A void pointer storing the address of the source buffer. \\
+\hline
+{\em n} & The number of bytes to be copied. \\
 \hline
 \end{DoxyParams}
-Iterates through the buffer by comparing a {\bfseries{size\+\_\+t m}} against {\itshape n}. In each step sets the individual addresses to \textquotesingle{}\textbackslash{}0\textquotesingle{}. 
+\begin{DoxyReturn}{Returns}
+Returns a void pointer to the address of the source buffer.
+\end{DoxyReturn}
+Typecasts {\itshape s1} and {\itshape s2} as {\bfseries{unsigned chars}} to read byte by byte, by stori ng them in new variables {\itshape p1} and {\itshape p2}. The copying takes place by iterating through the buffer and setting and assigning the respective indices. If the {\itshape dest} pointer stores a bigger address than {\itshape src} and {\itshape src} + {\itshape n} wo uld result in a bigger address than {\itshape dest} it is assumed that the buffers o verlap. In that case the iteration is done in reverse ({\itshape i} is set to n and decreased to 0). 

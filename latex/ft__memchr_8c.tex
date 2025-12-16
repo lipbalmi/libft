@@ -8,8 +8,6 @@ void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__memchr_8c_abf633e8e48a8afbe
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__memchr_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__memchr_8c_abf633e8e48a8afbe61947f61de5ac695}\index{ft\_memchr.c@{ft\_memchr.c}!ft\_memchr@{ft\_memchr}}
 \index{ft\_memchr@{ft\_memchr}!ft\_memchr.c@{ft\_memchr.c}}
@@ -17,3 +15,18 @@ void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__memchr_8c_abf633e8e48a8afbe
 {\footnotesize\ttfamily \label{ft__memchr_8c_abf633e8e48a8afbe61947f61de5ac695} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+memchr (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{c}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
+A function to find a character in the first {\itshape n} bytes of the memory area po inted to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the first byte of the memory area to scan. \\
+\hline
+{\em c} & The character to scan for, passed as integer. \\
+\hline
+{\em n} & The number of bytes to be searched. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A void pointer to the first occurence of the the character or NULL if the character is not scanned.
+\end{DoxyReturn}
+{\itshape s} is typecast by storing it in an unsigned char variable and making a copy as return variable. The buffer is scanned with the index compared against {\itshape n}. If the index matches {\itshape c} cast as unsigned char, the out copy will be set to that address and returned, cast as void pointer. 

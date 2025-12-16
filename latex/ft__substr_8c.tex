@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__substr_8c_a78c402cbf3d55b13
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__substr_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__substr_8c_a78c402cbf3d55b1374693c3b7d34f71d}\index{ft\_substr.c@{ft\_substr.c}!ft\_substr@{ft\_substr}}
 \index{ft\_substr@{ft\_substr}!ft\_substr.c@{ft\_substr.c}}
@@ -17,3 +15,18 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__substr_8c_a78c402cbf3d55b13
 {\footnotesize\ttfamily \label{ft__substr_8c_a78c402cbf3d55b1374693c3b7d34f71d} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+substr (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{unsigned int}]{start}{, }\item[{size\+\_\+t}]{len}{}\end{DoxyParamCaption})}
 
+A function to extract a subtract from the index {\itshape start} and length of {\itshape len} out of {\itshape s} to a newly allocated buffer.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The string for the substring to be extracted from. \\
+\hline
+{\em start} & The starting index of the substring. \\
+\hline
+{\em len} & The length of the substring. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the new substring buffer, NULL on allocation failure.
+\end{DoxyReturn}
+This function utilizes \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen} for length measurements. The function first checks if the length of {\itshape s} is smaller or equals {\itshape start}, which indicates that there is not enough space is available for the substring or a faulty start index was provided. In this case it returns a freeable empty buffer or NULL if the allocation fails. Otherwise it calculates the total copying length by subtracting {\itshape start} from the length of {\itshape s}. If it finds that the result is bigger than {\itshape len} its gets truncated to {\itshape len}. This ensures only the actual substring length is copied and no empty allocation takes place even if len is bigger than the actual substring or it is incomplete. It also protects against running off the string. This total length is then malloced, returning NULL if the allocation fails. If it is succesful \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} is used to copy the substring. A pointer to it\textquotesingle{}s address is finally returned. 

@@ -8,8 +8,6 @@ size\+\_\+t \mbox{\hyperlink{ft__strlcat_8c_a5ec5cb64412b189edcc4c4bd56183f54}{f
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strlcat_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strlcat_8c_a5ec5cb64412b189edcc4c4bd56183f54}\index{ft\_strlcat.c@{ft\_strlcat.c}!ft\_strlcat@{ft\_strlcat}}
 \index{ft\_strlcat@{ft\_strlcat}!ft\_strlcat.c@{ft\_strlcat.c}}
@@ -17,3 +15,18 @@ size\+\_\+t \mbox{\hyperlink{ft__strlcat_8c_a5ec5cb64412b189edcc4c4bd56183f54}{f
 {\footnotesize\ttfamily \label{ft__strlcat_8c_a5ec5cb64412b189edcc4c4bd56183f54} 
 size\+\_\+t ft\+\_\+strlcat (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{dst}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{size}{}\end{DoxyParamCaption})}
 
+A function to safely concatenate as much of the string pointed to by {\itshape str} t o the one pointed to by {\itshape dst} as possible.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dst} & Address of the destination buffer. \\
+\hline
+{\em src} & Address of the source buffer. \\
+\hline
+{\em size} & Size of the destination buffer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The needed size for a successful concatenation. Either {\itshape size + len of str} or {\itshape size of dest + size of \texorpdfstring{$\ast$}{*}src}.
+\end{DoxyReturn}
+The function first measures the size of each string with \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}. It then calculates the maximum concatenation size, which equals to {\itshape size -\/ len of dest -\/ 1} to make space for a terminating byte. If the size of {\itshape dst} is bigger than the one of {\itshape src}, there is no space for the terminating byte in the buffer and {\itshape size + length of str} is returned to indicate better space requirements. Else as long as the index counter is smaller than the maximum concatenation variable and the source string has not hit the terminator the copying is executed. Finally a terminating byte is appended to dst and the successful size {\itshape len of dst + len of src} is returned. 

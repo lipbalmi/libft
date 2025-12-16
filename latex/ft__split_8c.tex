@@ -9,8 +9,6 @@ char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__s
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__split_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__split_8c_aa65c9de65051c8c589286cf133c4a1f4}\index{ft\_split.c@{ft\_split.c}!ft\_split@{ft\_split}}
 \index{ft\_split@{ft\_split}!ft\_split.c@{ft\_split.c}}
@@ -18,3 +16,18 @@ char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__s
 {\footnotesize\ttfamily \label{ft__split_8c_aa65c9de65051c8c589286cf133c4a1f4} 
 char \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} ft\+\_\+split (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{char}]{c}{}\end{DoxyParamCaption})}
 
+A function to split {\itshape s1} into multiple substrings using the delimiter {\itshape c}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be split. \\
+\hline
+{\em c} & The delimiting character. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+An array of pointers to the newly split strings or NULL if allocation fails.
+\end{DoxyReturn}
+The function first calls a helper function taking both parameters to allocate space for the parent array. For this it iterates through the string and counts the number of substrings, skipping {\itshape c} along. It then allocates this number of char \texorpdfstring{$\ast$}{*} pointers plus an extra one for the terminating NULL pointer. If allocation fails, NULL is returned. The newly allocated array of pointers is then returned.
+
+The function then proceeds to another helper function taking the new buffer buffer and the original string, as well as {\itshape c}. Using double iteration again it looks for a substring then allocates memory using malloc for its measured length and copies the string over using \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy}. This time however if allocation fails, a special cleaner function is called to free all instances of copied strings before the freed allocation. Only after that is 0 returned. The newly split Array is finally returned. 

@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strjoin_8c_a91e6e3e428bcc9f
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strjoin_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strjoin_8c_a91e6e3e428bcc9f2291b700e1829b82b}\index{ft\_strjoin.c@{ft\_strjoin.c}!ft\_strjoin@{ft\_strjoin}}
 \index{ft\_strjoin@{ft\_strjoin}!ft\_strjoin.c@{ft\_strjoin.c}}
@@ -17,3 +15,16 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strjoin_8c_a91e6e3e428bcc9f
 {\footnotesize\ttfamily \label{ft__strjoin_8c_a91e6e3e428bcc9f2291b700e1829b82b} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strjoin (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{char const \texorpdfstring{$\ast$}{*}}]{s2}{}\end{DoxyParamCaption})}
 
+A function to join the strings at {\itshape s1} and {\itshape s2} together.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s1} & Address of the first string to be joined. \\
+\hline
+{\em s2} & Address of the second string to be joined. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the joined string buffer or NULL on allocation failure.
+\end{DoxyReturn}
+The function allocates space for a buffer of the combined len of the input buffers, measured with \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen} and an extra byte for a terminating byte. If allocation fails it returns NULL. It then uses \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} to copy {\itshape s1} to the buffer and \doxylink{libft_8h_a5ec5cb64412b189edcc4c4bd56183f54}{ft\+\_\+strlcat} to then concatenate {\itshape s2}. Finally it returns a pointer to the newly joined string. 

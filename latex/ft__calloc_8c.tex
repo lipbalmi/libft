@@ -8,8 +8,6 @@ void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__calloc_8c_a55cb9602200ccf92
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__calloc_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__calloc_8c_a55cb9602200ccf92a7f43e58c6ee2679}\index{ft\_calloc.c@{ft\_calloc.c}!ft\_calloc@{ft\_calloc}}
 \index{ft\_calloc@{ft\_calloc}!ft\_calloc.c@{ft\_calloc.c}}
@@ -17,3 +15,16 @@ void \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__calloc_8c_a55cb9602200ccf92
 {\footnotesize\ttfamily \label{ft__calloc_8c_a55cb9602200ccf92a7f43e58c6ee2679} 
 void \texorpdfstring{$\ast$}{*} ft\+\_\+calloc (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{nmemb}{, }\item[{size\+\_\+t}]{size}{}\end{DoxyParamCaption})}
 
+A function to allocate memory for a number of members of a specific type and filling it with 0.
+
+
+\begin{DoxyParams}{Parameters}
+{\em nmemb} & The number of members of the buffer to be created. \\
+\hline
+{\em size} & The size of the members to be allocated for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the newly created buffer, a unique freeable pointer if empty input is passed or NULL.
+\end{DoxyReturn}
+The ft\+\_\+calloc function first checks for validity of the input and returns a freeable unique pointer if empty input is passed. It then checks if the multiplication of {\itshape nmemb \texorpdfstring{$\ast$}{*} size} might result in an overflow, by checking if size is bigger than {\itshape (size\+\_\+t)-\/1 / nmemb}. This definition of the SIZE\+\_\+\+T\+\_\+\+MAX allows for portable handling of the overflow. If an overflow is possible it returns NULL. If everything checks out it uses malloc to allocate {\itshape nmemb \texorpdfstring{$\ast$}{*} size}. If the allocation fails 0 is returned. It then uses \doxylink{libft_8h_a557de65a3f3e16f953f5dae59cdb6106}{ft\+\_\+memset} to fill the newly allocated buffer with zeros and returns it\textquotesingle{}s address. 

@@ -8,8 +8,6 @@ int \mbox{\hyperlink{ft__atoi_8c_add42b4526258474611c3a359785f84eb}{ft\+\_\+atoi
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__atoi_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__atoi_8c_add42b4526258474611c3a359785f84eb}\index{ft\_atoi.c@{ft\_atoi.c}!ft\_atoi@{ft\_atoi}}
 \index{ft\_atoi@{ft\_atoi}!ft\_atoi.c@{ft\_atoi.c}}
@@ -17,3 +15,14 @@ int \mbox{\hyperlink{ft__atoi_8c_add42b4526258474611c3a359785f84eb}{ft\+\_\+atoi
 {\footnotesize\ttfamily \label{ft__atoi_8c_add42b4526258474611c3a359785f84eb} 
 int ft\+\_\+atoi (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{nptr}{}\end{DoxyParamCaption})}
 
+A function that takes a string and converts the first sequence of digits found into an integer.
+
+
+\begin{DoxyParams}{Parameters}
+{\em nptr} & A pointer to the string to look for digits in. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The sequence of digits found in the string or NULL.
+\end{DoxyReturn}
+The atoi function begins with a validity check for the string and returns 0 if it is empty. It then scans the string for leading spaces defined according to the isspace function and skips those. Aftwards it tests for a possible polarity sign and sets a integer to be positive or negative based on the result. The main logic occurs by iterating through the rest of the string with pointer increments, as long as the index is a digit. It would then convert it to the integer value by subtracting 48 and adding it to the integer \texorpdfstring{$\ast$}{*} 10. In any case the result is multiplied with the polarity and returned. 

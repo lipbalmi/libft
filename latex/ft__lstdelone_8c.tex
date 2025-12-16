@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__lstdelone_8c_ac2b881501f9ee2f3ed5718f6d9ebee7c}{ft\+\_
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstdelone_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstdelone_8c_ac2b881501f9ee2f3ed5718f6d9ebee7c}\index{ft\_lstdelone.c@{ft\_lstdelone.c}!ft\_lstdelone@{ft\_lstdelone}}
 \index{ft\_lstdelone@{ft\_lstdelone}!ft\_lstdelone.c@{ft\_lstdelone.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__lstdelone_8c_ac2b881501f9ee2f3ed5718f6d9ebee7c}{ft\+\_
 {\footnotesize\ttfamily \label{ft__lstdelone_8c_ac2b881501f9ee2f3ed5718f6d9ebee7c} 
 void ft\+\_\+lstdelone (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{del~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
+A function to free one and only one node and delete it\textquotesingle{}s content from a \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & The address of the node to delete. \\
+\hline
+{\em del} & The function to delete the content.\\
+\hline
+\end{DoxyParams}
+The function first does input validation. If {\itshape lst} or {\itshape del} is FALSE it stops the program. Otherwise it calls {\itshape del} on the content member and then frees the node with free. 

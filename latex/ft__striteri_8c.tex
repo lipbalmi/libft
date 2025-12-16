@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__striteri_8c_ada722cffd2c6c8169ae339afd0f9763c}{ft\+\_\
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__striteri_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__striteri_8c_ada722cffd2c6c8169ae339afd0f9763c}\index{ft\_striteri.c@{ft\_striteri.c}!ft\_striteri@{ft\_striteri}}
 \index{ft\_striteri@{ft\_striteri}!ft\_striteri.c@{ft\_striteri.c}}
@@ -17,3 +15,16 @@ void \mbox{\hyperlink{ft__striteri_8c_ada722cffd2c6c8169ae339afd0f9763c}{ft\+\_\
 {\footnotesize\ttfamily \label{ft__striteri_8c_ada722cffd2c6c8169ae339afd0f9763c} 
 void ft\+\_\+striteri (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{f~}{)(unsigned int, char \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
+A function to apply function {\itshape f} to all characters in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be handled. \\
+\hline
+{\em f} & The address of the function to be applied. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the transformed string.
+\end{DoxyReturn}
+The string is then being iterated and the function applied to every index. Finally, the copy is returned. 

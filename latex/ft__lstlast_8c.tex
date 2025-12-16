@@ -8,8 +8,6 @@
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstlast_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstlast_8c_aed5f9b5ecc45235a7b7cf9d4b24e43dc}\index{ft\_lstlast.c@{ft\_lstlast.c}!ft\_lstlast@{ft\_lstlast}}
 \index{ft\_lstlast@{ft\_lstlast}!ft\_lstlast.c@{ft\_lstlast.c}}
@@ -17,3 +15,14 @@
 {\footnotesize\ttfamily \label{ft__lstlast_8c_aed5f9b5ecc45235a7b7cf9d4b24e43dc} 
 \mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*} ft\+\_\+lstlast (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{}\end{DoxyParamCaption})}
 
+A function to return the last node of a list.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A node of the list, that the last node is to be returned from. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the last node of the given list or NULL for invalid input.
+\end{DoxyReturn}
+The function first checks if the input is valid. If it\textquotesingle{}s empty NULL is returned. It then iterates through the list as long as the nodes next member is TRUE. The first time it\textquotesingle{}s not it returns. 

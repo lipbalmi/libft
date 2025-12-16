@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strrchr_8c_a49c260cf80f9997
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strrchr_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strrchr_8c_a49c260cf80f9997975d6f3ec74ead582}\index{ft\_strrchr.c@{ft\_strrchr.c}!ft\_strrchr@{ft\_strrchr}}
 \index{ft\_strrchr@{ft\_strrchr}!ft\_strrchr.c@{ft\_strrchr.c}}
@@ -17,3 +15,16 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strrchr_8c_a49c260cf80f9997
 {\footnotesize\ttfamily \label{ft__strrchr_8c_a49c260cf80f9997975d6f3ec74ead582} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strrchr (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{c}{}\end{DoxyParamCaption})}
 
+A function to find the last occurence of a character in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string. \\
+\hline
+{\em c} & The character to scan for, passed as integer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A char pointer to the last occurence of the the character or NULL if the character is not scanned.
+\end{DoxyReturn}
+The function iterates through the string by use of indexing. First a copy of {\itshape s} is created to typecast {\itshape s} to a non-\/constant char pointer. The index variable is set to the len of the copy of {\itshape s} -\/ 1 using \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}. {\itshape c} is also cast as char and in the case it\textquotesingle{}s \textquotesingle{}\textbackslash{}0\textquotesingle{} the address of {\itshape p1\mbox{[}i + 1\mbox{]} is returned. Then \texorpdfstring{$\ast$}{*}i} is decremented until it matches 0 or cr, in the first case 0 is returned else the address of the character occurence. 

@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__lstadd__front_8c_a0195e4eb88fad15717ed90524ac15771}{ft
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstadd__front_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstadd__front_8c_a0195e4eb88fad15717ed90524ac15771}\index{ft\_lstadd\_front.c@{ft\_lstadd\_front.c}!ft\_lstadd\_front@{ft\_lstadd\_front}}
 \index{ft\_lstadd\_front@{ft\_lstadd\_front}!ft\_lstadd\_front.c@{ft\_lstadd\_front.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__lstadd__front_8c_a0195e4eb88fad15717ed90524ac15771}{ft
 {\footnotesize\ttfamily \label{ft__lstadd__front_8c_a0195e4eb88fad15717ed90524ac15771} 
 void ft\+\_\+lstadd\+\_\+front (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{new}{}\end{DoxyParamCaption})}
 
+A function to add a node ahead of a list.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A pointer to the address of the current head node of a list. \\
+\hline
+{\em new} & A pointer to the node to be added as new head.\\
+\hline
+\end{DoxyParams}
+The next member of {\itshape new} is assigned to {\itshape lst}. The address of the new head is then stored in the double pointer representing the head {\itshape lst}. 

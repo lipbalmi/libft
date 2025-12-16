@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="structt__list" kind="struct" language="C++" prot="public">
+    <compoundname>t_list</compoundname>
+    <includes refid="libft_8h" local="no">libft.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structt__list_1ac86b167b6f57d2973900500923a80e0f" prot="public" static="no" mutable="no">
+        <type>void *</type>
+        <definition>void* t_list::content</definition>
+        <argsstring></argsstring>
+        <name>content</name>
+        <qualifiedname>t_list::content</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A void pointer pointing to the address of data to use as content for our list node. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="31" column="5" bodyfile="libft.h" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structt__list_1adacf627f51993123ef84e6faaf77c581" prot="public" static="no" mutable="no">
+        <type>struct s_list *</type>
+        <definition>struct s_list* t_list::next</definition>
+        <argsstring></argsstring>
+        <name>next</name>
+        <qualifiedname>t_list::next</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A <ref refid="structt__list" kindref="compound">t_list</ref> pointer to the address of the next node. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="32" column="13" bodyfile="libft.h" bodystart="32" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>brief A generalized linked list struct called s_list, typedef as <ref refid="structt__list" kindref="compound">t_list</ref>. </para>
+    </detaileddescription>
+    <location file="libft.h" line="29" column="1" bodyfile="libft.h" bodystart="30" bodyend="33"/>
+    <listofallmembers>
+      <member refid="structt__list_1ac86b167b6f57d2973900500923a80e0f" prot="public" virt="non-virtual"><scope>t_list</scope><name>content</name></member>
+      <member refid="structt__list_1adacf627f51993123ef84e6faaf77c581" prot="public" virt="non-virtual"><scope>t_list</scope><name>next</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

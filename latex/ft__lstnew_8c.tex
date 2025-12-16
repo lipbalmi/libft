@@ -9,8 +9,6 @@
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstnew_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstnew_8c_a8fe4ea6f56f5a2a75ee13d97416b60ed}\index{ft\_lstnew.c@{ft\_lstnew.c}!ft\_lstnew@{ft\_lstnew}}
 \index{ft\_lstnew@{ft\_lstnew}!ft\_lstnew.c@{ft\_lstnew.c}}
@@ -18,3 +16,14 @@
 {\footnotesize\ttfamily \label{ft__lstnew_8c_a8fe4ea6f56f5a2a75ee13d97416b60ed} 
 \mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*} ft\+\_\+lstnew (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{content}{}\end{DoxyParamCaption})}
 
+A function to create a new node for the linked list \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em content} & The address of the data to act as content for the node. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the new node or NULL on failed allocation.
+\end{DoxyReturn}
+The function malloc\textquotesingle{}s space for a \doxylink{structt__list}{t\+\_\+list} and casts the return value to a \doxylink{structt__list}{t\+\_\+list} pointer. If the allocation is failed, NULL is returned. {\itshape content} is assigned to the structs content member and NULL to the next member. A pointer to the new node is returned.

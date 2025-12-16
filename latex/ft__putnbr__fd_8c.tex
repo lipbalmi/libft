@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__putnbr__fd_8c_a63cc0aec12256d125d3f85e472280972}{ft\+\
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__putnbr__fd_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__putnbr__fd_8c_a63cc0aec12256d125d3f85e472280972}\index{ft\_putnbr\_fd.c@{ft\_putnbr\_fd.c}!ft\_putnbr\_fd@{ft\_putnbr\_fd}}
 \index{ft\_putnbr\_fd@{ft\_putnbr\_fd}!ft\_putnbr\_fd.c@{ft\_putnbr\_fd.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__putnbr__fd_8c_a63cc0aec12256d125d3f85e472280972}{ft\+\
 {\footnotesize\ttfamily \label{ft__putnbr__fd_8c_a63cc0aec12256d125d3f85e472280972} 
 void ft\+\_\+putnbr\+\_\+fd (\begin{DoxyParamCaption}\item[{int}]{n}{, }\item[{int}]{fd}{}\end{DoxyParamCaption})}
 
+A function to print the string representation of an integer {\itshape n} to the file descriptor {\itshape fd}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & The integer to be represented. \\
+\hline
+{\em fd} & The file descriptor to be printed to.\\
+\hline
+\end{DoxyParams}
+The function calls \doxylink{libft_8h_a8a6ea3765dfd826eabfc00d36e28ea38}{ft\+\_\+itoa} to convert the integer {\itshape n} to it\textquotesingle{}s string representation and then uses \doxylink{libft_8h_acefce9ac519f8f8b7d3fde33dbafe469}{ft\+\_\+putstr\+\_\+fd} to print it. 

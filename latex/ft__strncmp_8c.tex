@@ -8,8 +8,6 @@ int \mbox{\hyperlink{ft__strncmp_8c_a9d2fe792187aa4ed08e5864fb2c4d6dc}{ft\+\_\+s
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strncmp_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strncmp_8c_a9d2fe792187aa4ed08e5864fb2c4d6dc}\index{ft\_strncmp.c@{ft\_strncmp.c}!ft\_strncmp@{ft\_strncmp}}
 \index{ft\_strncmp@{ft\_strncmp}!ft\_strncmp.c@{ft\_strncmp.c}}
@@ -17,3 +15,15 @@ int \mbox{\hyperlink{ft__strncmp_8c_a9d2fe792187aa4ed08e5864fb2c4d6dc}{ft\+\_\+s
 {\footnotesize\ttfamily \label{ft__strncmp_8c_a9d2fe792187aa4ed08e5864fb2c4d6dc} 
 int ft\+\_\+strncmp (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{s2}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
+A function to compare the first {\itshape n} bytes of the strings at {\itshape s1} and {\itshape s2}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s1} & The address of the first string. \\
+\hline
+{\em s2} & The address of the second string. \\
+\hline
+{\em n} & 0 or \texorpdfstring{$\ast$}{*}s3 -\/ \texorpdfstring{$\ast$}{*}s4\\
+\hline
+\end{DoxyParams}
+Iterates through the strings by decrementing the copy of {\itshape n}. If 0 is passed for {\itshape n}, 0 is immediately returned as it\textquotesingle{}s not guaranteed that {\bfseries{s1\mbox{[}0\mbox{]} -\/ s2\mbox{[} 0\mbox{]}}} is 0. Otherwise iteration goes as long as n is TRUE and the dereferenced pointers match. While {\itshape n} acts as indicator for the \# of iterations pointer arithmetics and dereferencing are used for the comparison. If {\itshape n} is 0 inside the loop, 0 is returned as well. Otherwise the dereferenced values {\itshape s3} and {\itshape s4} are subtracted and returned. 

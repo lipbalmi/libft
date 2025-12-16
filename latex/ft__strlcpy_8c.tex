@@ -8,8 +8,6 @@ size\+\_\+t \mbox{\hyperlink{ft__strlcpy_8c_aa053827b3a2ea3d0118783d6fb59d178}{f
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strlcpy_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strlcpy_8c_aa053827b3a2ea3d0118783d6fb59d178}\index{ft\_strlcpy.c@{ft\_strlcpy.c}!ft\_strlcpy@{ft\_strlcpy}}
 \index{ft\_strlcpy@{ft\_strlcpy}!ft\_strlcpy.c@{ft\_strlcpy.c}}
@@ -17,3 +15,18 @@ size\+\_\+t \mbox{\hyperlink{ft__strlcpy_8c_aa053827b3a2ea3d0118783d6fb59d178}{f
 {\footnotesize\ttfamily \label{ft__strlcpy_8c_aa053827b3a2ea3d0118783d6fb59d178} 
 size\+\_\+t ft\+\_\+strlcpy (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{dst}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{src}{, }\item[{size\+\_\+t}]{size}{}\end{DoxyParamCaption})}
 
+A function to safely copy as much of the string pointed to by {\itshape str} t o the one pointed to by {\itshape dst} as possible.
+
+
+\begin{DoxyParams}{Parameters}
+{\em dst} & Address of the destination buffer. \\
+\hline
+{\em src} & Address of the source buffer. \\
+\hline
+{\em size} & Size of the destination buffer. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The needed size for a successful copying, aka len of {\itshape str}.
+\end{DoxyReturn}
+The function first measures the size of {\itshape src} with \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}. It then calculates the maximum copying size, which equals to {\itshape size -\/ 1} to guarantee null termination. If the {\itshape size} is 0 or smaller is immediately returns the len of str to indicate that a bigger buffer is needed. As long as the index counter is smaller than the maximum copying length and the index is not \textquotesingle{}\textbackslash{}0\textquotesingle{} the copying takes place. Then the buffer is NULL terminated and len of {\itshape src} is returned. 

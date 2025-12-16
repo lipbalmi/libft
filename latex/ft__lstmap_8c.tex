@@ -8,8 +8,6 @@
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstmap_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstmap_8c_a8198d1837ffbba05823f5e85afebf9c6}\index{ft\_lstmap.c@{ft\_lstmap.c}!ft\_lstmap@{ft\_lstmap}}
 \index{ft\_lstmap@{ft\_lstmap}!ft\_lstmap.c@{ft\_lstmap.c}}
@@ -17,3 +15,18 @@
 {\footnotesize\ttfamily \label{ft__lstmap_8c_a8198d1837ffbba05823f5e85afebf9c6} 
 \mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*} ft\+\_\+lstmap (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void \texorpdfstring{$\ast$}{*}(\texorpdfstring{$\ast$}{*}}]{f~}{)(void \texorpdfstring{$\ast$}{*}), }\item[{void(\texorpdfstring{$\ast$}{*}}]{del~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
+A function to apply function {\itshape f} to each content of each node in {\itshape lst}. A new list is created with the changed content and returned.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & The list to be worked on. \\
+\hline
+{\em f} & The function to be applied. \\
+\hline
+{\em del} & A function to clear content, if allocation fails. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The new list, or NULL if node creation fails.
+\end{DoxyReturn}
+The function first does input validation. If {\itshape lst} or {\itshape del} or {\itshape f} is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the list and iterates through it. It applies {\itshape f} to the content and creates a new node with \doxylink{libft_8h_a8fe4ea6f56f5a2a75ee13d97416b60ed}{ft\+\_\+lstnew} and the modified content. If the node creation fails, it deletes the stored content and clears the new list with \doxylink{libft_8h_a6e900cfaea2857bbf490f3105e38da93}{ft\+\_\+lstclear} and returns NULL. If the creation is succesful, \doxylink{libft_8h_a4c10e88fffc3c9467eb16e6debd227a4}{ft\+\_\+lstadd\+\_\+back} is called to append the new node and the focus is changed to the node at the temporarily stored address. 

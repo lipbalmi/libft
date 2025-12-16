@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strdup_8c_aebe73f27c70c56ac
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strdup_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strdup_8c_aebe73f27c70c56ac5053f860ef5436c9}\index{ft\_strdup.c@{ft\_strdup.c}!ft\_strdup@{ft\_strdup}}
 \index{ft\_strdup@{ft\_strdup}!ft\_strdup.c@{ft\_strdup.c}}
@@ -17,3 +15,14 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strdup_8c_aebe73f27c70c56ac
 {\footnotesize\ttfamily \label{ft__strdup_8c_aebe73f27c70c56ac5053f860ef5436c9} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strdup (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})}
 
+A function to duplicate a string with variable length.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be duplicated. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the duplication buffer.
+\end{DoxyReturn}
+The function starts by measuring the length of the string using \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen}, adding an extra byte for the null terminator and then allocating as much space with malloc. It accounts for failed allocations and then utilizes \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} with the allocated buffer size to copy the original string over. It is then returned. 

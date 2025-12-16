@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strmapi_8c_a668b60557bfc9d6
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strmapi_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strmapi_8c_a668b60557bfc9d60c2d3ccda8afadf49}\index{ft\_strmapi.c@{ft\_strmapi.c}!ft\_strmapi@{ft\_strmapi}}
 \index{ft\_strmapi@{ft\_strmapi}!ft\_strmapi.c@{ft\_strmapi.c}}
@@ -17,3 +15,16 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strmapi_8c_a668b60557bfc9d6
 {\footnotesize\ttfamily \label{ft__strmapi_8c_a668b60557bfc9d60c2d3ccda8afadf49} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strmapi (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{char(\texorpdfstring{$\ast$}{*}}]{f~}{)(unsigned int, char)}\end{DoxyParamCaption})}
 
+A function to apply function {\itshape f} to all characters in the string pointed to by {\itshape s}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be handled. \\
+\hline
+{\em f} & The address of the function to be applied. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the transformed string.
+\end{DoxyReturn}
+A duplicate of the string is being made, in case it\textquotesingle{}s in write-\/protected memory. The copy is then being iterated and the function applied to every index. Finally, the copy is returned. 

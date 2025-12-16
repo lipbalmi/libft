@@ -1,0 +1,2170 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.13.2" xml:lang="en-US">
+  <compounddef id="libft_8h" kind="file" language="C++">
+    <compoundname>libft.h</compoundname>
+    <includes local="no">stddef.h</includes>
+    <includes local="no">string.h</includes>
+    <includes local="no">stdlib.h</includes>
+    <includes local="no">unistd.h</includes>
+    <includedby refid="ft__atoi_8c" local="yes">ft_atoi.c</includedby>
+    <includedby refid="ft__bzero_8c" local="yes">ft_bzero.c</includedby>
+    <includedby refid="ft__calloc_8c" local="yes">ft_calloc.c</includedby>
+    <includedby refid="ft__isalnum_8c" local="yes">ft_isalnum.c</includedby>
+    <includedby refid="ft__isalpha_8c" local="yes">ft_isalpha.c</includedby>
+    <includedby refid="ft__isascii_8c" local="yes">ft_isascii.c</includedby>
+    <includedby refid="ft__isdigit_8c" local="yes">ft_isdigit.c</includedby>
+    <includedby refid="ft__isprint_8c" local="yes">ft_isprint.c</includedby>
+    <includedby refid="ft__itoa_8c" local="yes">ft_itoa.c</includedby>
+    <includedby refid="ft__lstadd__back_8c" local="yes">ft_lstadd_back.c</includedby>
+    <includedby refid="ft__lstadd__front_8c" local="yes">ft_lstadd_front.c</includedby>
+    <includedby refid="ft__lstclear_8c" local="yes">ft_lstclear.c</includedby>
+    <includedby refid="ft__lstdelone_8c" local="yes">ft_lstdelone.c</includedby>
+    <includedby refid="ft__lstiter_8c" local="yes">ft_lstiter.c</includedby>
+    <includedby refid="ft__lstlast_8c" local="yes">ft_lstlast.c</includedby>
+    <includedby refid="ft__lstmap_8c" local="yes">ft_lstmap.c</includedby>
+    <includedby refid="ft__lstnew_8c" local="yes">ft_lstnew.c</includedby>
+    <includedby refid="ft__lstsize_8c" local="yes">ft_lstsize.c</includedby>
+    <includedby refid="ft__memchr_8c" local="yes">ft_memchr.c</includedby>
+    <includedby refid="ft__memcmp_8c" local="yes">ft_memcmp.c</includedby>
+    <includedby refid="ft__memmove_8c" local="yes">ft_memmove.c</includedby>
+    <includedby refid="ft__memset_8c" local="yes">ft_memset.c</includedby>
+    <includedby refid="ft__putchar__fd_8c" local="yes">ft_putchar_fd.c</includedby>
+    <includedby refid="ft__putendl__fd_8c" local="yes">ft_putendl_fd.c</includedby>
+    <includedby refid="ft__putnbr__fd_8c" local="yes">ft_putnbr_fd.c</includedby>
+    <includedby refid="ft__putstr__fd_8c" local="yes">ft_putstr_fd.c</includedby>
+    <includedby refid="ft__split_8c" local="yes">ft_split.c</includedby>
+    <includedby refid="ft__strchr_8c" local="yes">ft_strchr.c</includedby>
+    <includedby refid="ft__strdup_8c" local="yes">ft_strdup.c</includedby>
+    <includedby refid="ft__striteri_8c" local="yes">ft_striteri.c</includedby>
+    <includedby refid="ft__strjoin_8c" local="yes">ft_strjoin.c</includedby>
+    <includedby refid="ft__strlcat_8c" local="yes">ft_strlcat.c</includedby>
+    <includedby refid="ft__strlcpy_8c" local="yes">ft_strlcpy.c</includedby>
+    <includedby refid="ft__strlen_8c" local="yes">ft_strlen.c</includedby>
+    <includedby refid="ft__strmapi_8c" local="yes">ft_strmapi.c</includedby>
+    <includedby refid="ft__strncmp_8c" local="yes">ft_strncmp.c</includedby>
+    <includedby refid="ft__strnstr_8c" local="yes">ft_strnstr.c</includedby>
+    <includedby refid="ft__strrchr_8c" local="yes">ft_strrchr.c</includedby>
+    <includedby refid="ft__strtrim_8c" local="yes">ft_strtrim.c</includedby>
+    <includedby refid="ft__substr_8c" local="yes">ft_substr.c</includedby>
+    <includedby refid="ft__tolower_8c" local="yes">ft_tolower.c</includedby>
+    <includedby refid="ft__toupper_8c" local="yes">ft_toupper.c</includedby>
+    <includedby refid="main_8c" local="yes">main.c</includedby>
+    <incdepgraph>
+      <node id="1">
+        <label>libft.h</label>
+        <link refid="libft_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>stddef.h</label>
+      </node>
+      <node id="4">
+        <label>stdlib.h</label>
+      </node>
+      <node id="3">
+        <label>string.h</label>
+      </node>
+      <node id="5">
+        <label>unistd.h</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>ft_atoi.c</label>
+        <link refid="ft__atoi_8c"/>
+      </node>
+      <node id="3">
+        <label>ft_bzero.c</label>
+        <link refid="ft__bzero_8c"/>
+      </node>
+      <node id="4">
+        <label>ft_calloc.c</label>
+        <link refid="ft__calloc_8c"/>
+      </node>
+      <node id="5">
+        <label>ft_isalnum.c</label>
+        <link refid="ft__isalnum_8c"/>
+      </node>
+      <node id="6">
+        <label>ft_isalpha.c</label>
+        <link refid="ft__isalpha_8c"/>
+      </node>
+      <node id="7">
+        <label>ft_isascii.c</label>
+        <link refid="ft__isascii_8c"/>
+      </node>
+      <node id="8">
+        <label>ft_isdigit.c</label>
+        <link refid="ft__isdigit_8c"/>
+      </node>
+      <node id="9">
+        <label>ft_isprint.c</label>
+        <link refid="ft__isprint_8c"/>
+      </node>
+      <node id="10">
+        <label>ft_itoa.c</label>
+        <link refid="ft__itoa_8c"/>
+      </node>
+      <node id="11">
+        <label>ft_lstadd_back.c</label>
+        <link refid="ft__lstadd__back_8c"/>
+      </node>
+      <node id="12">
+        <label>ft_lstadd_front.c</label>
+        <link refid="ft__lstadd__front_8c"/>
+      </node>
+      <node id="13">
+        <label>ft_lstclear.c</label>
+        <link refid="ft__lstclear_8c"/>
+      </node>
+      <node id="14">
+        <label>ft_lstdelone.c</label>
+        <link refid="ft__lstdelone_8c"/>
+      </node>
+      <node id="15">
+        <label>ft_lstiter.c</label>
+        <link refid="ft__lstiter_8c"/>
+      </node>
+      <node id="16">
+        <label>ft_lstlast.c</label>
+        <link refid="ft__lstlast_8c"/>
+      </node>
+      <node id="17">
+        <label>ft_lstmap.c</label>
+        <link refid="ft__lstmap_8c"/>
+      </node>
+      <node id="18">
+        <label>ft_lstnew.c</label>
+        <link refid="ft__lstnew_8c"/>
+      </node>
+      <node id="19">
+        <label>ft_lstsize.c</label>
+        <link refid="ft__lstsize_8c"/>
+      </node>
+      <node id="20">
+        <label>ft_memchr.c</label>
+        <link refid="ft__memchr_8c"/>
+      </node>
+      <node id="21">
+        <label>ft_memcmp.c</label>
+        <link refid="ft__memcmp_8c"/>
+      </node>
+      <node id="22">
+        <label>ft_memmove.c</label>
+        <link refid="ft__memmove_8c"/>
+      </node>
+      <node id="23">
+        <label>ft_memset.c</label>
+        <link refid="ft__memset_8c"/>
+      </node>
+      <node id="24">
+        <label>ft_putchar_fd.c</label>
+        <link refid="ft__putchar__fd_8c"/>
+      </node>
+      <node id="25">
+        <label>ft_putendl_fd.c</label>
+        <link refid="ft__putendl__fd_8c"/>
+      </node>
+      <node id="26">
+        <label>ft_putnbr_fd.c</label>
+        <link refid="ft__putnbr__fd_8c"/>
+      </node>
+      <node id="27">
+        <label>ft_putstr_fd.c</label>
+        <link refid="ft__putstr__fd_8c"/>
+      </node>
+      <node id="28">
+        <label>ft_split.c</label>
+        <link refid="ft__split_8c"/>
+      </node>
+      <node id="29">
+        <label>ft_strchr.c</label>
+        <link refid="ft__strchr_8c"/>
+      </node>
+      <node id="30">
+        <label>ft_strdup.c</label>
+        <link refid="ft__strdup_8c"/>
+      </node>
+      <node id="31">
+        <label>ft_striteri.c</label>
+        <link refid="ft__striteri_8c"/>
+      </node>
+      <node id="32">
+        <label>ft_strjoin.c</label>
+        <link refid="ft__strjoin_8c"/>
+      </node>
+      <node id="33">
+        <label>ft_strlcat.c</label>
+        <link refid="ft__strlcat_8c"/>
+      </node>
+      <node id="34">
+        <label>ft_strlcpy.c</label>
+        <link refid="ft__strlcpy_8c"/>
+      </node>
+      <node id="35">
+        <label>ft_strlen.c</label>
+        <link refid="ft__strlen_8c"/>
+      </node>
+      <node id="36">
+        <label>ft_strmapi.c</label>
+        <link refid="ft__strmapi_8c"/>
+      </node>
+      <node id="37">
+        <label>ft_strncmp.c</label>
+        <link refid="ft__strncmp_8c"/>
+      </node>
+      <node id="38">
+        <label>ft_strnstr.c</label>
+        <link refid="ft__strnstr_8c"/>
+      </node>
+      <node id="39">
+        <label>ft_strrchr.c</label>
+        <link refid="ft__strrchr_8c"/>
+      </node>
+      <node id="40">
+        <label>ft_strtrim.c</label>
+        <link refid="ft__strtrim_8c"/>
+      </node>
+      <node id="41">
+        <label>ft_substr.c</label>
+        <link refid="ft__substr_8c"/>
+      </node>
+      <node id="42">
+        <label>ft_tolower.c</label>
+        <link refid="ft__tolower_8c"/>
+      </node>
+      <node id="43">
+        <label>ft_toupper.c</label>
+        <link refid="ft__toupper_8c"/>
+      </node>
+      <node id="1">
+        <label>libft.h</label>
+        <link refid="libft_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
+        </childnode>
+        <childnode refid="34" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
+        </childnode>
+        <childnode refid="36" relation="include">
+        </childnode>
+        <childnode refid="37" relation="include">
+        </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
+        <childnode refid="39" relation="include">
+        </childnode>
+        <childnode refid="40" relation="include">
+        </childnode>
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+      </node>
+      <node id="44">
+        <label>main.c</label>
+        <link refid="main_8c"/>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="structt__list" prot="public">t_list</innerclass>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="libft_8h_1ac283963beaa3b8c7d09b78851cda297e" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_isalpha</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_isalpha</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to check if a character is alphabetical.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 if character is not alphabetical and 1 if it is.</para>
+</simplesect>
+Checks via the common ASCII 7-bit character encoding according to ISO 646 as on most systems. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="44" column="4" bodyfile="ft_isalpha.c" bodystart="15" bodyend="21" declfile="libft.h" declline="44" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a9c2c3821ea43ebdf97de07b123503f8b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_isalnum</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_isalnum</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to check if a character is alphanumerical.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 if character is not alphanumerical and 1 if it is.</para>
+</simplesect>
+Checks via the common ASCII 7-bit character encoding according to ISO 646 as on most systems. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="54" column="4" bodyfile="ft_isalnum.c" bodystart="15" bodyend="21" declfile="libft.h" declline="54" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a2cf15b8a1a277d1e2ce3654101a2003d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_isdigit</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_isdigit</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to check if a character is a digit.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 if character is not a digit and 1 if it is.</para>
+</simplesect>
+Checks via the common ASCII 7-bit character encoding according to ISO 646 as on most systems. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="64" column="4" bodyfile="ft_isdigit.c" bodystart="15" bodyend="21" declfile="libft.h" declline="64" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1abf60ddbec6479540e81f3648cf71f1f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_isascii</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_isascii</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to check if a character is in the common ASCII 7-bit encoding.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 if character is not in the common ASCII table and 1 if it is.</para>
+</simplesect>
+Checks via the common ASCII 7-bit character encoding according to ISO 646 as on most systems. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="75" column="4" bodyfile="ft_isascii.c" bodystart="15" bodyend="21" declfile="libft.h" declline="75" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1abcdba69692f21146aeea5b3d59b7d0ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_isprint</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_isprint</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to check if a character is printable.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 if character is not printable and 1 if it is.</para>
+</simplesect>
+Checks via the common ASCII 7-bit character encoding according to ISO 646 as on most systems. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="85" column="4" bodyfile="ft_isprint.c" bodystart="15" bodyend="21" declfile="libft.h" declline="85" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1ab86e5297914753b6c82d7e3c3020ce17" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_tolower</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_tolower</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to convert a character to lowercase if it&apos;s in uppercase.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns the character as integer, converted or not.</para>
+</simplesect>
+Adds 0x20 to the character&apos;s integer value if it is between 0x41 and 0x5A. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="94" column="4" bodyfile="ft_tolower.c" bodystart="14" bodyend="25" declfile="libft.h" declline="94" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aef116be7b5bceafff4b59f20a4433d12" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_toupper</definition>
+        <argsstring>(int c)</argsstring>
+        <name>ft_toupper</name>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to convert a character to uppercase if it&apos;s in lowercase.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A character passed as an integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns the character as integer, converted or not.</para>
+</simplesect>
+Subtracts 0x20 to the character&apos;s integer value if it is between 0x61 and 0x 7A. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="104" column="4" bodyfile="ft_toupper.c" bodystart="15" bodyend="25" declfile="libft.h" declline="104" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a557de65a3f3e16f953f5dae59cdb6106" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * ft_memset</definition>
+        <argsstring>(void *s, int c, size_t n)</argsstring>
+        <name>ft_memset</name>
+        <param>
+          <type>void *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to fill the first n bytes in a memory area with a copies of a cho sen character.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>*s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the buffer to be filled</para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character to fill the buffer with, passed as integer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The size of the buffer passed as unsigned long (size_t). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A void pointer storing the address of the buffer.</para>
+</simplesect>
+Typecasts the address at <emphasis>s</emphasis> by storing it in an <bold>unsigned char cp</bold>. Iterates through the buffer by comparing a <bold>size_t m</bold> against <emphasis>n</emphasis>. In each step sets the individual addresses to c. Returns the input pointer. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="119" column="5" bodyfile="ft_memset.c" bodystart="15" bodyend="28" declfile="libft.h" declline="119" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a5937ab0d08e31d0e3e4a16ec71e293a1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_bzero</definition>
+        <argsstring>(void *s, size_t n)</argsstring>
+        <name>ft_bzero</name>
+        <param>
+          <type>void *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to fill the first n bytes in a memory area with zeros terminators <parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>*s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the buffer to be filled</para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>How many bytes of data to overwrite.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Iterates through the buffer by comparing a <bold>size_t m</bold> against <emphasis>n</emphasis>. In each step sets the individual addresses to &apos;\0&apos;. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="131" column="5" bodyfile="ft_bzero.c" bodystart="15" bodyend="26" declfile="libft.h" declline="131" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a08f665a1828c402f2ffe2e2187f135fc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_memcmp</definition>
+        <argsstring>(const void *s1, const void *s2, size_t n)</argsstring>
+        <name>ft_memcmp</name>
+        <param>
+          <type>const void *</type>
+          <declname>s1</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>s2</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to compare the first <emphasis>n</emphasis> bytes from the buffer at <emphasis>s1</emphasis> to <emphasis>s2</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>*s1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the first buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>*s2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the second buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of bytes to be compared. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns 0 if equal. A negative value if s2 is bigger and a positive if s1 is bigger. The number is calculated by subtracting the first non-matching character from s2 from the counterpart of s1.</para>
+</simplesect>
+Typecasts <emphasis>s1</emphasis> and <emphasis>s2</emphasis> as <bold>unsigned chars</bold> to read byte by byte, by stori ng them in new variables <emphasis>p1</emphasis> and <emphasis>p2</emphasis>. Then runs a counter <emphasis>size_t i</emphasis> against <emphasis>n</emphasis>, continues forward if the indices match, subtracts values and returns in case they don&apos;t. If the iteration successfully runs <emphasis>n</emphasis> times 0 is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="149" column="4" bodyfile="ft_memcmp.c" bodystart="15" bodyend="32" declfile="libft.h" declline="149" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a350e80243bf7ffac0e7c98e81056a0ca" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * ft_memmove</definition>
+        <argsstring>(const void *dest, const void *src, size_t n)</argsstring>
+        <name>ft_memmove</name>
+        <param>
+          <type>const void *</type>
+          <declname>dest</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to copy the first <emphasis>n</emphasis> bytes from the buffer at <emphasis>src</emphasis> to <emphasis>dest</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>*dest</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the destination buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>*src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the source buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of bytes to be copied. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns a void pointer to the address of the source buffer.</para>
+</simplesect>
+Typecasts <emphasis>s1</emphasis> and <emphasis>s2</emphasis> as <bold>unsigned chars</bold> to read byte by byte, by stori ng them in new variables <emphasis>p1</emphasis> and <emphasis>p2</emphasis>. The copying takes place by iterating through the buffer and setting and assigning the respective indices. If the <emphasis>dest</emphasis> pointer stores a bigger address than <emphasis>src</emphasis> and <emphasis>src</emphasis> + <emphasis>n</emphasis> wo uld result in a bigger address than <emphasis>dest</emphasis> it is assumed that the buffers o verlap. In that case the iteration is done in reverse (<emphasis>i</emphasis> is set to n and decreased to 0). </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="168" column="5" bodyfile="ft_memmove.c" bodystart="15" bodyend="42" declfile="libft.h" declline="168" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t ft_strlen</definition>
+        <argsstring>(const char *s)</argsstring>
+        <name>ft_strlen</name>
+        <param>
+          <type>const char *</type>
+          <declname>s</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to measure the length of the string pointed to by <emphasis>s</emphasis> in bytes.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to a constant string of characters. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The length of the string in bytes.</para>
+</simplesect>
+Iterates through the string using pointer arithmetics to iterate the pointer parameter copy of <emphasis>s</emphasis> forward until it&apos;s FALSE (&apos;\0&apos;). Increments a <bold>size_t</bold> size variable every tick and returns it at the end. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="179" column="7" bodyfile="ft_strlen.c" bodystart="15" bodyend="23" declfile="libft.h" declline="179" declcolumn="7"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a41a6f05af30cf85ff63a08e383826322" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * ft_memcpy</definition>
+        <argsstring>(void *dest, const void *src, size_t n)</argsstring>
+        <name>ft_memcpy</name>
+        <param>
+          <type>void *</type>
+          <declname>dest</declname>
+        </param>
+        <param>
+          <type>const void *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to copy the first <emphasis>n</emphasis> bytes from the buffer at <emphasis>src</emphasis> to <emphasis>dest</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dest</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the destination buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A void pointer storing the address of the source buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of bytes to be copied. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Returns a void pointer to the address of the source buffer.</para>
+</simplesect>
+The copying takes place by iterating through the buffer and setting and assigning the respective indices. It is assumed they don&apos;t overlap. Typecasts <emphasis>s1</emphasis> and <emphasis>s2</emphasis> as <bold>unsigned chars</bold> to read byte by byte, by stori ng them in new variables <emphasis>p1</emphasis> and <emphasis>p2</emphasis>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="194" column="5" bodyfile="ft_memcpy.c" bodystart="15" bodyend="30" declfile="libft.h" declline="194" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a9d2fe792187aa4ed08e5864fb2c4d6dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_strncmp</definition>
+        <argsstring>(const char *s1, const char *s2, size_t n)</argsstring>
+        <name>ft_strncmp</name>
+        <param>
+          <type>const char *</type>
+          <declname>s1</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>s2</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to compare the first <emphasis>n</emphasis> bytes of the strings at <emphasis>s1</emphasis> and <emphasis>s2</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the first string. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>s2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the second string. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>0 or *s3 - *s4</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Iterates through the strings by decrementing the copy of <emphasis>n</emphasis>. If 0 is passed for <emphasis>n</emphasis>, 0 is immediately returned as it&apos;s not guaranteed that <bold>s1[0] - s2[ 0]</bold> is 0. Otherwise iteration goes as long as n is TRUE and the dereferenced pointers match. While <emphasis>n</emphasis> acts as indicator for the # of iterations pointer arithmetics and dereferencing are used for the comparison. If <emphasis>n</emphasis> is 0 inside the loop, 0 is returned as well. Otherwise the dereferenced values <emphasis>s3</emphasis> and <emphasis>s4</emphasis> are subtracted and returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="209" column="4" bodyfile="ft_strncmp.c" bodystart="15" bodyend="33" declfile="libft.h" declline="209" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1abf633e8e48a8afbe61947f61de5ac695" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * ft_memchr</definition>
+        <argsstring>(const void *s, int c, size_t n)</argsstring>
+        <name>ft_memchr</name>
+        <param>
+          <type>const void *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to find a character in the first <emphasis>n</emphasis> bytes of the memory area po inted to by <emphasis>s</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the first byte of the memory area to scan. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character to scan for, passed as integer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of bytes to be searched. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A void pointer to the first occurence of the the character or NULL if the character is not scanned.</para>
+</simplesect>
+<emphasis>s</emphasis> is typecast by storing it in an unsigned char variable and making a copy as return variable. The buffer is scanned with the index compared against <emphasis>n</emphasis>. If the index matches <emphasis>c</emphasis> cast as unsigned char, the out copy will be set to that address and returned, cast as void pointer. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="225" column="5" bodyfile="ft_memchr.c" bodystart="15" bodyend="34" declfile="libft.h" declline="225" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aa6d0c2d180f32ee585485e1a1ce3d55d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strchr</definition>
+        <argsstring>(const char *s, int c)</argsstring>
+        <name>ft_strchr</name>
+        <param>
+          <type>const char *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to find a character in the string pointed to by <emphasis>s</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character to scan for, passed as integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A char pointer to the first occurence of the the character or NULL if the character is not scanned.</para>
+</simplesect>
+The function iterates through the string by pointer arithmetic increments. T The dereferenced value is compared to <emphasis>c</emphasis>. If the increments reach the terminating byte the pointer is returned. Else NULL is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="238" column="5" bodyfile="ft_strchr.c" bodystart="15" bodyend="31" declfile="libft.h" declline="238" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a49c260cf80f9997975d6f3ec74ead582" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strrchr</definition>
+        <argsstring>(const char *s, int c)</argsstring>
+        <name>ft_strrchr</name>
+        <param>
+          <type>const char *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to find the last occurence of a character in the string pointed to by <emphasis>s</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character to scan for, passed as integer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A char pointer to the last occurence of the the character or NULL if the character is not scanned.</para>
+</simplesect>
+The function iterates through the string by use of indexing. First a copy of <emphasis>s</emphasis> is created to typecast <emphasis>s</emphasis> to a non-constant char pointer. The index variable is set to the len of the copy of <emphasis>s</emphasis> - 1 using <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref>. <emphasis>c</emphasis> is also cast as char and in the case it&apos;s &apos;\0&apos; the address of <emphasis>p1[i + 1] is returned. Then *i</emphasis> is decremented until it matches 0 or cr, in the first case 0 is returned else the address of the character occurence. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="255" column="5" bodyfile="ft_strrchr.c" bodystart="15" bodyend="35" declfile="libft.h" declline="255" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a5ec5cb64412b189edcc4c4bd56183f54" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t ft_strlcat</definition>
+        <argsstring>(char *dst, const char *src, size_t size)</argsstring>
+        <name>ft_strlcat</name>
+        <param>
+          <type>char *</type>
+          <declname>dst</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to safely concatenate as much of the string pointed to by <emphasis>str</emphasis> t o the one pointed to by <emphasis>dst</emphasis> as possible.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the destination buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the source buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the destination buffer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The needed size for a successful concatenation. Either <emphasis>size + len of str</emphasis> or <emphasis>size of dest + size of *src</emphasis>.</para>
+</simplesect>
+The function first measures the size of each string with <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref>. It then calculates the maximum concatenation size, which equals to <emphasis>size - len of dest - 1</emphasis> to make space for a terminating byte. If the size of <emphasis>dst</emphasis> is bigger than the one of <emphasis>src</emphasis>, there is no space for the terminating byte in the buffer and <emphasis>size + length of str</emphasis> is returned to indicate better space requirements. Else as long as the index counter is smaller than the maximum concatenation variable and the source string has not hit the terminator the copying is executed. Finally a terminating byte is appended to dst and the successful size <emphasis>len of dst + len of src</emphasis> is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="276" column="7" bodyfile="ft_strlcat.c" bodystart="15" bodyend="35" declfile="libft.h" declline="276" declcolumn="7"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>size_t</type>
+        <definition>size_t ft_strlcpy</definition>
+        <argsstring>(char *dst, const char *src, size_t size)</argsstring>
+        <name>ft_strlcpy</name>
+        <param>
+          <type>char *</type>
+          <declname>dst</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>src</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to safely copy as much of the string pointed to by <emphasis>str</emphasis> t o the one pointed to by <emphasis>dst</emphasis> as possible.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the destination buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>src</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the source buffer. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Size of the destination buffer. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The needed size for a successful copying, aka len of <emphasis>str</emphasis>.</para>
+</simplesect>
+The function first measures the size of <emphasis>src</emphasis> with <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref>. It then calculates the maximum copying size, which equals to <emphasis>size - 1</emphasis> to guarantee null termination. If the <emphasis>size</emphasis> is 0 or smaller is immediately returns the len of str to indicate that a bigger buffer is needed. As long as the index counter is smaller than the maximum copying length and the index is not &apos;\0&apos; the copying takes place. Then the buffer is NULL terminated and len of <emphasis>src</emphasis> is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="294" column="7" bodyfile="ft_strlcpy.c" bodystart="15" bodyend="33" declfile="libft.h" declline="294" declcolumn="7"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1add42b4526258474611c3a359785f84eb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_atoi</definition>
+        <argsstring>(const char *nptr)</argsstring>
+        <name>ft_atoi</name>
+        <param>
+          <type>const char *</type>
+          <declname>nptr</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function that takes a string and converts the first sequence of digits found into an integer.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>nptr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the string to look for digits in. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The sequence of digits found in the string or NULL.</para>
+</simplesect>
+The atoi function begins with a validity check for the string and returns 0 if it is empty. It then scans the string for leading spaces defined according to the isspace function and skips those. Aftwards it tests for a possible polarity sign and sets a integer to be positive or negative based on the result. The main logic occurs by iterating through the rest of the string with pointer increments, as long as the index is a digit. It would then convert it to the integer value by subtracting 48 and adding it to the integer * 10. In any case the result is multiplied with the polarity and returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="312" column="4" bodyfile="ft_atoi.c" bodystart="23" bodyend="48" declfile="libft.h" declline="312" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aebe73f27c70c56ac5053f860ef5436c9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strdup</definition>
+        <argsstring>(const char *s)</argsstring>
+        <name>ft_strdup</name>
+        <param>
+          <type>const char *</type>
+          <declname>s</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to duplicate a string with variable length.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be duplicated. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the duplication buffer.</para>
+</simplesect>
+The function starts by measuring the length of the string using <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref>, adding an extra byte for the null terminator and then allocating as much space with malloc. It accounts for failed allocations and then utilizes <ref refid="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" kindref="member">ft_strlcpy</ref> with the allocated buffer size to copy the original string over. It is then returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="325" column="5" bodyfile="ft_strdup.c" bodystart="15" bodyend="27" declfile="libft.h" declline="325" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a14b236fa10c117b080df2de058d2078d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strnstr</definition>
+        <argsstring>(const char *big, const char *little, size_t len)</argsstring>
+        <name>ft_strnstr</name>
+        <param>
+          <type>const char *</type>
+          <declname>big</declname>
+        </param>
+        <param>
+          <type>const char *</type>
+          <declname>little</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to search for the occurence of string <emphasis>little</emphasis> in the string <emphasis>big</emphasis> searching a maximum of <emphasis>len</emphasis> characters.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>big</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the big string to be searched. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>little</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The adresss of the little string to be found. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The maximum length of bytes to be searched. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the address of the first occurence of <emphasis>little</emphasis> in big or 0, or <emphasis>big</emphasis> is <emphasis>little</emphasis> is empty.</para>
+</simplesect>
+The function first checks if the little string empty. In this case <emphasis>big</emphasis> is retuend in full. Otherwise the function proceeds to a double iteration as long as the first index variable or its sum with the second remain smaller than <emphasis>len</emphasis>. If in the second iteration it runs into the null byte it assumes <emphasis>little</emphasis> to be found and returns a pointer to it&apos;s first character. However if <emphasis>little</emphasis> is not found, it returns 0. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="343" column="5" bodyfile="ft_strnstr.c" bodystart="15" bodyend="41" declfile="libft.h" declline="343" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a55cb9602200ccf92a7f43e58c6ee2679" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void *</type>
+        <definition>void * ft_calloc</definition>
+        <argsstring>(size_t nmemb, size_t size)</argsstring>
+        <name>ft_calloc</name>
+        <param>
+          <type>size_t</type>
+          <declname>nmemb</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to allocate memory for a number of members of a specific type and filling it with 0.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>nmemb</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The number of members of the buffer to be created. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>size</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The size of the members to be allocated for. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the newly created buffer, a unique freeable pointer if empty input is passed or NULL.</para>
+</simplesect>
+The ft_calloc function first checks for validity of the input and returns a freeable unique pointer if empty input is passed. It then checks if the multiplication of <emphasis>nmemb * size</emphasis> might result in an overflow, by checking if size is bigger than <emphasis>(size_t)-1 / nmemb</emphasis>. This definition of the SIZE_T_MAX allows for portable handling of the overflow. If an overflow is possible it returns NULL. If everything checks out it uses malloc to allocate <emphasis>nmemb * size</emphasis>. If the allocation fails 0 is returned. It then uses <ref refid="libft_8h_1a557de65a3f3e16f953f5dae59cdb6106" kindref="member">ft_memset</ref> to fill the newly allocated buffer with zeros and returns it&apos;s address. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="363" column="5" bodyfile="ft_calloc.c" bodystart="15" bodyend="29" declfile="libft.h" declline="363" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a78c402cbf3d55b1374693c3b7d34f71d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_substr</definition>
+        <argsstring>(char const *s, unsigned int start, size_t len)</argsstring>
+        <name>ft_substr</name>
+        <param>
+          <type>char const *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>unsigned int</type>
+          <declname>start</declname>
+        </param>
+        <param>
+          <type>size_t</type>
+          <declname>len</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to extract a subtract from the index <emphasis>start</emphasis> and length of <emphasis>len</emphasis> out of <emphasis>s</emphasis> to a newly allocated buffer.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The string for the substring to be extracted from. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>start</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The starting index of the substring. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>len</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The length of the substring. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the new substring buffer, NULL on allocation failure.</para>
+</simplesect>
+This function utilizes <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref> for length measurements. The function first checks if the length of <emphasis>s</emphasis> is smaller or equals <emphasis>start</emphasis>, which indicates that there is not enough space is available for the substring or a faulty start index was provided. In this case it returns a freeable empty buffer or NULL if the allocation fails. Otherwise it calculates the total copying length by subtracting <emphasis>start</emphasis> from the length of <emphasis>s</emphasis>. If it finds that the result is bigger than <emphasis>len</emphasis> its gets truncated to <emphasis>len</emphasis>. This ensures only the actual substring length is copied and no empty allocation takes place even if len is bigger than the actual substring or it is incomplete. It also protects against running off the string. This total length is then malloced, returning NULL if the allocation fails. If it is succesful <ref refid="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" kindref="member">ft_strlcpy</ref> is used to copy the substring. A pointer to it&apos;s address is finally returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="388" column="5" bodyfile="ft_substr.c" bodystart="15" bodyend="38" declfile="libft.h" declline="388" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a91e6e3e428bcc9f2291b700e1829b82b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strjoin</definition>
+        <argsstring>(char const *s1, char const *s2)</argsstring>
+        <name>ft_strjoin</name>
+        <param>
+          <type>char const *</type>
+          <declname>s1</declname>
+        </param>
+        <param>
+          <type>char const *</type>
+          <declname>s2</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to join the strings at <emphasis>s1</emphasis> and <emphasis>s2</emphasis> together.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the first string to be joined. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>s2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Address of the second string to be joined. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the joined string buffer or NULL on allocation failure.</para>
+</simplesect>
+The function allocates space for a buffer of the combined len of the input buffers, measured with <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref> and an extra byte for a terminating byte. If allocation fails it returns NULL. It then uses <ref refid="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" kindref="member">ft_strlcpy</ref> to copy <emphasis>s1</emphasis> to the buffer and <ref refid="libft_8h_1a5ec5cb64412b189edcc4c4bd56183f54" kindref="member">ft_strlcat</ref> to then concatenate <emphasis>s2</emphasis>. Finally it returns a pointer to the newly joined string. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="403" column="5" bodyfile="ft_strjoin.c" bodystart="15" bodyend="27" declfile="libft.h" declline="403" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a60352c5b39fab08469b3e28131a79e25" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strtrim</definition>
+        <argsstring>(char const *s1, char const *set)</argsstring>
+        <name>ft_strtrim</name>
+        <param>
+          <type>char const *</type>
+          <declname>s1</declname>
+        </param>
+        <param>
+          <type>char const *</type>
+          <declname>set</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to trim the characters from <emphasis>set</emphasis> from the start and end of <emphasis>s1</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be trimmed. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>set</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of a sequence of characters to be trimmed off. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>NULL on allocation failure or a pointer to the newly trimmed string.</para>
+</simplesect>
+The function checks for occurences of a character from <emphasis>set in the beginning of *s1 using <ref refid="libft_8h_1aa6d0c2d180f32ee585485e1a1ce3d55d" kindref="member">ft_strchr</ref> and counts up a start index variable every time. It then does the same for a end index variable initially set to <ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref> of *s1</emphasis> - 1. If the end index is smaller than the start index it is assumed that the indices overlap. This may be the case if <emphasis>set = s1</emphasis>. A unique freeable buffer is allocated in this case and passed returned. If the allocation fails 0 is returned. Otherwise the new trimmed buffer size is calculated by subtracting the start index from end index and 2 extra bytes, one to account for indexing and one for the null byte. The trimmed string is copied over using <ref refid="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" kindref="member">ft_strlcpy</ref> with the start index and buffer size. The trimmed buffer is returned as end result. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="426" column="5" bodyfile="ft_strtrim.c" bodystart="15" bodyend="41" declfile="libft.h" declline="426" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aa65c9de65051c8c589286cf133c4a1f4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char **</type>
+        <definition>char ** ft_split</definition>
+        <argsstring>(char const *s, char c)</argsstring>
+        <name>ft_split</name>
+        <param>
+          <type>char const *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>char</type>
+          <declname>c</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to split <emphasis>s1</emphasis> into multiple substrings using the delimiter <emphasis>c</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be split. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The delimiting character. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>An array of pointers to the newly split strings or NULL if allocation fails.</para>
+</simplesect>
+The function first calls a helper function taking both parameters to allocate space for the parent array. For this it iterates through the string and counts the number of substrings, skipping <emphasis>c</emphasis> along. It then allocates this number of char * pointers plus an extra one for the terminating NULL pointer. If allocation fails, NULL is returned. The newly allocated array of pointers is then returned.</para>
+<para>The function then proceeds to another helper function taking the new buffer buffer and the original string, as well as <emphasis>c</emphasis>. Using double iteration again it looks for a substring then allocates memory using malloc for its measured length and copies the string over using <ref refid="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" kindref="member">ft_strlcpy</ref>. This time however if allocation fails, a special cleaner function is called to free all instances of copied strings before the freed allocation. Only after that is 0 returned. The newly split Array is finally returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="451" column="5" bodyfile="ft_split.c" bodystart="89" bodyend="98" declfile="libft.h" declline="451" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a8a6ea3765dfd826eabfc00d36e28ea38" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_itoa</definition>
+        <argsstring>(int n)</argsstring>
+        <name>ft_itoa</name>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to turn an convert an integer into it&apos;s string representation.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The integer to be converted. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The string representation of <emphasis>n</emphasis> or NULL if allocation fails.</para>
+</simplesect>
+The function starts by handling overflow and 0 input values. It uses a helper function to print out literal hardcoded strings in those cases. Afterwards it proceeds to check for the polarity of the integer. A flag is set for a negative value and the <emphasis>n</emphasis> converted to a positive number. It&apos;s length is then measured using integer division. The result is malloc&apos;d with an extra byte for the null terminator, and one more if the polarity flag is set. If allocation fails NULL is returned. The terminating byte is set first and then the integer is broken apart using integer division and converted by adding 48. The strings is iterated in reverse and the numbers assigned. If the polarity flag is checked a &apos;-&apos; character is added in front. The newly created string is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="472" column="5" bodyfile="ft_itoa.c" bodystart="60" bodyend="84" declfile="libft.h" declline="472" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a668b60557bfc9d60c2d3ccda8afadf49" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>char *</type>
+        <definition>char * ft_strmapi</definition>
+        <argsstring>(char const *s, char(*f)(unsigned int, char))</argsstring>
+        <name>ft_strmapi</name>
+        <param>
+          <type>char const *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>char(*)(unsigned int, char)</type>
+          <declname>f</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to apply function <emphasis>f</emphasis> to all characters in the string pointed to by <emphasis>s</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be handled. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>f</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the function to be applied. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the transformed string.</para>
+</simplesect>
+A duplicate of the string is being made, in case it&apos;s in write-protected memory. The copy is then being iterated and the function applied to every index. Finally, the copy is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="485" column="5" bodyfile="ft_strmapi.c" bodystart="15" bodyend="28" declfile="libft.h" declline="485" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1ada722cffd2c6c8169ae339afd0f9763c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_striteri</definition>
+        <argsstring>(char *s, void(*f)(unsigned int, char *))</argsstring>
+        <name>ft_striteri</name>
+        <param>
+          <type>char *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>void(*)(unsigned int, char *)</type>
+          <declname>f</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to apply function <emphasis>f</emphasis> to all characters in the string pointed to by <emphasis>s</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be handled. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>f</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the function to be applied. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the transformed string.</para>
+</simplesect>
+The string is then being iterated and the function applied to every index. Finally, the copy is returned. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="497" column="5" bodyfile="ft_striteri.c" bodystart="15" bodyend="25" declfile="libft.h" declline="497" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a8ee15a511946c1397bd2bdea4aed6aee" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_putchar_fd</definition>
+        <argsstring>(char c, int fd)</argsstring>
+        <name>ft_putchar_fd</name>
+        <param>
+          <type>char</type>
+          <declname>c</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>fd</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to print a single character <emphasis>c</emphasis> to file descriptor <emphasis>fd</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>c</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character to be printed. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The file descriptor to be printed to. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="504" column="5" bodyfile="ft_putchar_fd.c" bodystart="15" bodyend="18" declfile="libft.h" declline="504" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1acefce9ac519f8f8b7d3fde33dbafe469" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_putstr_fd</definition>
+        <argsstring>(char *s, int fd)</argsstring>
+        <name>ft_putstr_fd</name>
+        <param>
+          <type>char *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>fd</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to print a string pointed to by <emphasis>s</emphasis> to file descriptor <emphasis>fd</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be printed. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The file descriptor to be printed to.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function iterates through the string and uses <ref refid="libft_8h_1a8ee15a511946c1397bd2bdea4aed6aee" kindref="member">ft_putchar_fd</ref> to print the individual characters. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="514" column="5" bodyfile="ft_putstr_fd.c" bodystart="15" bodyend="25" declfile="libft.h" declline="514" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aeb112152acfc553d58d61a5df38afcde" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_putendl_fd</definition>
+        <argsstring>(char *s, int fd)</argsstring>
+        <name>ft_putendl_fd</name>
+        <param>
+          <type>char *</type>
+          <declname>s</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>fd</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to print a string pointed to by <emphasis>s</emphasis> followed by a newline to file descriptor <emphasis>fd</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>s</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the string to be printed. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The file descriptor to be printed to.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function iterates through the string and uses <ref refid="libft_8h_1a8ee15a511946c1397bd2bdea4aed6aee" kindref="member">ft_putchar_fd</ref> to print the individual characters. It then uses the same function to put a &apos;\0&apos;. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="525" column="5" bodyfile="ft_putendl_fd.c" bodystart="15" bodyend="22" declfile="libft.h" declline="525" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a63cc0aec12256d125d3f85e472280972" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_putnbr_fd</definition>
+        <argsstring>(int n, int fd)</argsstring>
+        <name>ft_putnbr_fd</name>
+        <param>
+          <type>int</type>
+          <declname>n</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>fd</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to print the string representation of an integer <emphasis>n</emphasis> to the file descriptor <emphasis>fd</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>n</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The integer to be represented. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>fd</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The file descriptor to be printed to.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function calls <ref refid="libft_8h_1a8a6ea3765dfd826eabfc00d36e28ea38" kindref="member">ft_itoa</ref> to convert the integer <emphasis>n</emphasis> to it&apos;s string representation and then uses <ref refid="libft_8h_1acefce9ac519f8f8b7d3fde33dbafe469" kindref="member">ft_putstr_fd</ref> to print it. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="536" column="5" bodyfile="ft_putnbr_fd.c" bodystart="15" bodyend="21" declfile="libft.h" declline="536" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a8fe4ea6f56f5a2a75ee13d97416b60ed" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+        <definition>t_list * ft_lstnew</definition>
+        <argsstring>(void *content)</argsstring>
+        <name>ft_lstnew</name>
+        <param>
+          <type>void *</type>
+          <declname>content</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to create a new node for the linked list <ref refid="structt__list" kindref="compound">t_list</ref>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>content</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the data to act as content for the node. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the new node or NULL on failed allocation.</para>
+</simplesect>
+The function malloc&apos;s space for a <ref refid="structt__list" kindref="compound">t_list</ref> and casts the return value to a <ref refid="structt__list" kindref="compound">t_list</ref> pointer. If the allocation is failed, NULL is returned. <emphasis>content</emphasis> is assigned to the structs content member and NULL to the next member. A pointer to the new node is returned.</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="549" column="7" bodyfile="ft_lstnew.c" bodystart="16" bodyend="26" declfile="libft.h" declline="549" declcolumn="7"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a0195e4eb88fad15717ed90524ac15771" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_lstadd_front</definition>
+        <argsstring>(t_list **lst, t_list *new)</argsstring>
+        <name>ft_lstadd_front</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> **</type>
+          <declname>lst</declname>
+        </param>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>new</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to add a node ahead of a list.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the address of the current head node of a list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>new</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the node to be added as new head.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The next member of <emphasis>new</emphasis> is assigned to <emphasis>lst</emphasis>. The address of the new head is then stored in the double pointer representing the head <emphasis>lst</emphasis>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="559" column="5" bodyfile="ft_lstadd_front.c" bodystart="15" bodyend="19" declfile="libft.h" declline="559" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a9da614988ac99446db9df99d2c773fc1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>int</type>
+        <definition>int ft_lstsize</definition>
+        <argsstring>(t_list *lst)</argsstring>
+        <name>ft_lstsize</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>lst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to measure the length of a linked list of type <ref refid="structt__list" kindref="compound">t_list</ref>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A node to measure the list from. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The size of the list as an integer.</para>
+</simplesect>
+The function makes a copy of the list and then increases a counter as many times as it can be set to it&apos;s next member without it being NULL (the list terminator). It then returns the counter variable. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="571" column="4" bodyfile="ft_lstsize.c" bodystart="16" bodyend="29" declfile="libft.h" declline="571" declcolumn="4"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1aed5f9b5ecc45235a7b7cf9d4b24e43dc" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+        <definition>t_list * ft_lstlast</definition>
+        <argsstring>(t_list *lst)</argsstring>
+        <name>ft_lstlast</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>lst</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to return the last node of a list.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A node of the list, that the last node is to be returned from. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A pointer to the last node of the given list or NULL for invalid input.</para>
+</simplesect>
+The function first checks if the input is valid. If it&apos;s empty NULL is returned. It then iterates through the list as long as the nodes next member is TRUE. The first time it&apos;s not it returns. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="583" column="7" bodyfile="ft_lstlast.c" bodystart="15" bodyend="24" declfile="libft.h" declline="583" declcolumn="7"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a4c10e88fffc3c9467eb16e6debd227a4" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_lstadd_back</definition>
+        <argsstring>(t_list **lst, t_list *new)</argsstring>
+        <name>ft_lstadd_back</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> **</type>
+          <declname>lst</declname>
+        </param>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>new</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to add a node to the back of a list.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the address of the current head of a list. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>new</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new node to be appended.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function first checks the validity of the input. If <emphasis>lst</emphasis> or <emphasis>new</emphasis> is 0 is returns. If <emphasis>lst</emphasis> is NULL is is set to new and the program stops. Otherwise the output of <ref refid="libft_8h_1aed5f9b5ecc45235a7b7cf9d4b24e43dc" kindref="member">ft_lstlast</ref> on <emphasis>lst</emphasis> is stored and the next member is set to <emphasis>new</emphasis>; </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="595" column="5" bodyfile="ft_lstadd_back.c" bodystart="15" bodyend="28" declfile="libft.h" declline="595" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1ac2b881501f9ee2f3ed5718f6d9ebee7c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_lstdelone</definition>
+        <argsstring>(t_list *lst, void(*del)(void *))</argsstring>
+        <name>ft_lstdelone</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>lst</declname>
+        </param>
+        <param>
+          <type>void(*)(void *)</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to free one and only one node and delete it&apos;s content from a <ref refid="structt__list" kindref="compound">t_list</ref>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The address of the node to delete. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>del</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The function to delete the content.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function first does input validation. If <emphasis>lst</emphasis> or <emphasis>del</emphasis> is FALSE it stops the program. Otherwise it calls <emphasis>del</emphasis> on the content member and then frees the node with free. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="607" column="5" bodyfile="ft_lstdelone.c" bodystart="15" bodyend="21" declfile="libft.h" declline="607" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a6e900cfaea2857bbf490f3105e38da93" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_lstclear</definition>
+        <argsstring>(t_list **lst, void(*del)(void *))</argsstring>
+        <name>ft_lstclear</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> **</type>
+          <declname>lst</declname>
+        </param>
+        <param>
+          <type>void(*)(void *)</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to delete a node and all following lists and the corresponding content from a <ref refid="structt__list" kindref="compound">t_list</ref>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A pointer to the address of a node of the list </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>del</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The function to delete the content of the node</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function first does input validation. If <emphasis>lst</emphasis> or <emphasis>del</emphasis> is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the next member, deletes the data pointed to by content if existing with <emphasis>del</emphasis> and frees the node. It then sets the address stored previously as next node to operate on. Finally it sets <emphasis>lst</emphasis> to NULL. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="622" column="5" bodyfile="ft_lstclear.c" bodystart="15" bodyend="32" declfile="libft.h" declline="622" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a1888c62a89ec3d206f2ed4590f4a021d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ft_lstiter</definition>
+        <argsstring>(t_list *lst, void(*f)(void *))</argsstring>
+        <name>ft_lstiter</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>lst</declname>
+        </param>
+        <param>
+          <type>void(*)(void *)</type>
+          <declname>f</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to apply function <emphasis>f</emphasis> to each content of each node in <emphasis>lst</emphasis>.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The list to be worked on. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>f</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The function to be applied.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+The function first does input validation. If <emphasis>lst</emphasis> or <emphasis>f</emphasis> is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the list and iterates through it. It applies <emphasis>f</emphasis> to the content and changes to the node at the stored address. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="635" column="5" bodyfile="ft_lstiter.c" bodystart="15" bodyend="27" declfile="libft.h" declline="635" declcolumn="5"/>
+      </memberdef>
+      <memberdef kind="function" id="libft_8h_1a8198d1837ffbba05823f5e85afebf9c6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+        <definition>t_list * ft_lstmap</definition>
+        <argsstring>(t_list *lst, void *(*f)(void *), void(*del)(void *))</argsstring>
+        <name>ft_lstmap</name>
+        <param>
+          <type><ref refid="structt__list" kindref="compound">t_list</ref> *</type>
+          <declname>lst</declname>
+        </param>
+        <param>
+          <type>void *(*)(void *)</type>
+          <declname>f</declname>
+        </param>
+        <param>
+          <type>void(*)(void *)</type>
+          <declname>del</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>A function to apply function <emphasis>f</emphasis> to each content of each node in <emphasis>lst</emphasis>. A new list is created with the changed content and returned.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>lst</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The list to be worked on. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>f</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The function to be applied. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>del</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A function to clear content, if allocation fails. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The new list, or NULL if node creation fails.</para>
+</simplesect>
+The function first does input validation. If <emphasis>lst</emphasis> or <emphasis>del</emphasis> or <emphasis>f</emphasis> is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the list and iterates through it. It applies <emphasis>f</emphasis> to the content and creates a new node with <ref refid="libft_8h_1a8fe4ea6f56f5a2a75ee13d97416b60ed" kindref="member">ft_lstnew</ref> and the modified content. If the node creation fails, it deletes the stored content and clears the new list with <ref refid="libft_8h_1a6e900cfaea2857bbf490f3105e38da93" kindref="member">ft_lstclear</ref> and returns NULL. If the creation is succesful, <ref refid="libft_8h_1a4c10e88fffc3c9467eb16e6debd227a4" kindref="member">ft_lstadd_back</ref> is called to append the new node and the focus is changed to the node at the temporarily stored address. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="libft.h" line="656" column="7" bodyfile="ft_lstmap.c" bodystart="15" bodyend="41" declfile="libft.h" declline="656" declcolumn="7"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="comment">/*<sp/>**************************************************************************<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:::<sp/><sp/><sp/><sp/><sp/><sp/>::::::::<sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/>libft.h<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>:+:<sp/><sp/><sp/><sp/><sp/><sp/>:+:<sp/><sp/><sp/><sp/>:+:<sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+:+<sp/>+:+<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+:+<sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/>By:<sp/>alauer<sp/>&lt;alauer@student.42berlin.de&gt;<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+#+<sp/><sp/>+:+<sp/><sp/><sp/><sp/><sp/><sp/><sp/>+#+<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>+#+#+#+#+#+<sp/><sp/><sp/>+#+<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/>Created:<sp/>2025/12/02<sp/>11:26:40<sp/>by<sp/>alauer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>#+#<sp/><sp/><sp/><sp/>#+#<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/>Updated:<sp/>2025/12/15<sp/>18:26:29<sp/>by<sp/>alauer<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>###<sp/><sp/><sp/>########.fr<sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="comment">/*<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="comment">/*<sp/>**************************************************************************<sp/>*/</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#ifndef<sp/>LIBFT_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>define<sp/>LIBFT_H</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>include<sp/>&lt;stddef.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>include<sp/>&lt;string.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>include<sp/>&lt;stdlib.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="18"><highlight class="normal"></highlight><highlight class="preprocessor">#<sp/>include<sp/>&lt;unistd.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="19"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="structt__list" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">typedef</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">s_list</highlight></codeline>
+<codeline lineno="30"><highlight class="normal">{</highlight></codeline>
+<codeline lineno="31" refid="structt__list_1ac86b167b6f57d2973900500923a80e0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>*<ref refid="structt__list_1ac86b167b6f57d2973900500923a80e0f" kindref="member">content</ref>;</highlight></codeline>
+<codeline lineno="32" refid="structt__list_1adacf627f51993123ef84e6faaf77c581" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal">s_list<sp/><sp/><sp/>*<ref refid="structt__list_1adacf627f51993123ef84e6faaf77c581" kindref="member">next</ref>;</highlight></codeline>
+<codeline lineno="33"><highlight class="normal">}<sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="structt__list" kindref="compound">t_list</ref>;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"></highlight></codeline>
+<codeline lineno="44"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1ac283963beaa3b8c7d09b78851cda297e" kindref="member">ft_isalpha</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a9c2c3821ea43ebdf97de07b123503f8b" kindref="member">ft_isalnum</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a2cf15b8a1a277d1e2ce3654101a2003d" kindref="member">ft_isdigit</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="75"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1abf60ddbec6479540e81f3648cf71f1f4" kindref="member">ft_isascii</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="85"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1abcdba69692f21146aeea5b3d59b7d0ca" kindref="member">ft_isprint</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="94"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1ab86e5297914753b6c82d7e3c3020ce17" kindref="member">ft_tolower</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="104"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1aef116be7b5bceafff4b59f20a4433d12" kindref="member">ft_toupper</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="119"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a557de65a3f3e16f953f5dae59cdb6106" kindref="member">ft_memset</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="131"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a5937ab0d08e31d0e3e4a16ec71e293a1" kindref="member">ft_bzero</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="149"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a08f665a1828c402f2ffe2e2187f135fc" kindref="member">ft_memcmp</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*s1,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*s2,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="168"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a350e80243bf7ffac0e7c98e81056a0ca" kindref="member">ft_memmove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dest,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*src,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="179"><highlight class="normal"></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><sp/><ref refid="libft_8h_1abbb8c6c4ed85d892e7f1509f65f5768a" kindref="member">ft_strlen</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s);</highlight></codeline>
+<codeline lineno="194"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a41a6f05af30cf85ff63a08e383826322" kindref="member">ft_memcpy</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*dest,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*src,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="209"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a9d2fe792187aa4ed08e5864fb2c4d6dc" kindref="member">ft_strncmp</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s1,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s2,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="225"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1abf633e8e48a8afbe61947f61de5ac695" kindref="member">ft_memchr</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="238"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1aa6d0c2d180f32ee585485e1a1ce3d55d" kindref="member">ft_strchr</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="255"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a49c260cf80f9997975d6f3ec74ead582" kindref="member">ft_strrchr</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="276"><highlight class="normal"></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><sp/><ref refid="libft_8h_1a5ec5cb64412b189edcc4c4bd56183f54" kindref="member">ft_strlcat</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*dst,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*src,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
+<codeline lineno="294"><highlight class="normal"></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/><sp/><ref refid="libft_8h_1aa053827b3a2ea3d0118783d6fb59d178" kindref="member">ft_strlcpy</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*dst,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*src,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
+<codeline lineno="312"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1add42b4526258474611c3a359785f84eb" kindref="member">ft_atoi</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*nptr);</highlight></codeline>
+<codeline lineno="325"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1aebe73f27c70c56ac5053f860ef5436c9" kindref="member">ft_strdup</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s);</highlight></codeline>
+<codeline lineno="343"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a14b236fa10c117b080df2de058d2078d" kindref="member">ft_strnstr</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*big,<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*little,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="363"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a55cb9602200ccf92a7f43e58c6ee2679" kindref="member">ft_calloc</ref>(</highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>nmemb,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>size);</highlight></codeline>
+<codeline lineno="388"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a78c402cbf3d55b1374693c3b7d34f71d" kindref="member">ft_substr</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>start,<sp/></highlight><highlight class="keywordtype">size_t</highlight><highlight class="normal"><sp/>len);</highlight></codeline>
+<codeline lineno="403"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a91e6e3e428bcc9f2291b700e1829b82b" kindref="member">ft_strjoin</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*s1,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*s2);</highlight></codeline>
+<codeline lineno="426"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a60352c5b39fab08469b3e28131a79e25" kindref="member">ft_strtrim</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*s1,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*set);</highlight></codeline>
+<codeline lineno="451"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>**<ref refid="libft_8h_1aa65c9de65051c8c589286cf133c4a1f4" kindref="member">ft_split</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>c);</highlight></codeline>
+<codeline lineno="472"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a8a6ea3765dfd826eabfc00d36e28ea38" kindref="member">ft_itoa</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>n);</highlight></codeline>
+<codeline lineno="485"><highlight class="normal"></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/><sp/><sp/><sp/>*<ref refid="libft_8h_1a668b60557bfc9d60c2d3ccda8afadf49" kindref="member">ft_strmapi</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>(*f)(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">));</highlight></codeline>
+<codeline lineno="497"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1ada722cffd2c6c8169ae339afd0f9763c" kindref="member">ft_striteri</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*f)(</highlight><highlight class="keywordtype">unsigned</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal">*));</highlight></codeline>
+<codeline lineno="504"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a8ee15a511946c1397bd2bdea4aed6aee" kindref="member">ft_putchar_fd</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>c,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>fd);</highlight></codeline>
+<codeline lineno="514"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1acefce9ac519f8f8b7d3fde33dbafe469" kindref="member">ft_putstr_fd</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>fd);</highlight></codeline>
+<codeline lineno="525"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1aeb112152acfc553d58d61a5df38afcde" kindref="member">ft_putendl_fd</ref>(</highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/>*s,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>fd);</highlight></codeline>
+<codeline lineno="536"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a63cc0aec12256d125d3f85e472280972" kindref="member">ft_putnbr_fd</ref>(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>n,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>fd);</highlight></codeline>
+<codeline lineno="549"><highlight class="normal"><ref refid="structt__list" kindref="compound">t_list</ref><sp/><sp/>*<ref refid="libft_8h_1a8fe4ea6f56f5a2a75ee13d97416b60ed" kindref="member">ft_lstnew</ref>(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*content);</highlight></codeline>
+<codeline lineno="559"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a0195e4eb88fad15717ed90524ac15771" kindref="member">ft_lstadd_front</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>**lst,<sp/><ref refid="structt__list" kindref="compound">t_list</ref><sp/>*</highlight><highlight class="keyword">new</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="571"><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a9da614988ac99446db9df99d2c773fc1" kindref="member">ft_lstsize</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>*lst);</highlight></codeline>
+<codeline lineno="583"><highlight class="normal"><ref refid="structt__list" kindref="compound">t_list</ref><sp/><sp/>*<ref refid="libft_8h_1aed5f9b5ecc45235a7b7cf9d4b24e43dc" kindref="member">ft_lstlast</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>*lst);</highlight></codeline>
+<codeline lineno="595"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a4c10e88fffc3c9467eb16e6debd227a4" kindref="member">ft_lstadd_back</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>**lst,<sp/><ref refid="structt__list" kindref="compound">t_list</ref><sp/>*</highlight><highlight class="keyword">new</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="607"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1ac2b881501f9ee2f3ed5718f6d9ebee7c" kindref="member">ft_lstdelone</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>*lst,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*del)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*));</highlight></codeline>
+<codeline lineno="622"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a6e900cfaea2857bbf490f3105e38da93" kindref="member">ft_lstclear</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>**lst,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*del)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*));</highlight></codeline>
+<codeline lineno="635"><highlight class="normal"></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="libft_8h_1a1888c62a89ec3d206f2ed4590f4a021d" kindref="member">ft_lstiter</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>*lst,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*f)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*));</highlight></codeline>
+<codeline lineno="656"><highlight class="normal"><ref refid="structt__list" kindref="compound">t_list</ref><sp/><sp/>*<ref refid="libft_8h_1a8198d1837ffbba05823f5e85afebf9c6" kindref="member">ft_lstmap</ref>(<ref refid="structt__list" kindref="compound">t_list</ref><sp/>*lst,<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*(*f)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>*),<sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/>(*del)(</highlight><highlight class="keywordtype">void</highlight><highlight class="normal">*));</highlight></codeline>
+<codeline lineno="657"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight></codeline>
+    </programlisting>
+    <location file="libft.h"/>
+  </compounddef>
+</doxygen>

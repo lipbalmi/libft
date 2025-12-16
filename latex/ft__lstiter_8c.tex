@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__lstiter_8c_a1888c62a89ec3d206f2ed4590f4a021d}{ft\+\_\+
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstiter_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstiter_8c_a1888c62a89ec3d206f2ed4590f4a021d}\index{ft\_lstiter.c@{ft\_lstiter.c}!ft\_lstiter@{ft\_lstiter}}
 \index{ft\_lstiter@{ft\_lstiter}!ft\_lstiter.c@{ft\_lstiter.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__lstiter_8c_a1888c62a89ec3d206f2ed4590f4a021d}{ft\+\_\+
 {\footnotesize\ttfamily \label{ft__lstiter_8c_a1888c62a89ec3d206f2ed4590f4a021d} 
 void ft\+\_\+lstiter (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{f~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
+A function to apply function {\itshape f} to each content of each node in {\itshape lst}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & The list to be worked on. \\
+\hline
+{\em f} & The function to be applied.\\
+\hline
+\end{DoxyParams}
+The function first does input validation. If {\itshape lst} or {\itshape f} is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the list and iterates through it. It applies {\itshape f} to the content and changes to the node at the stored address. 

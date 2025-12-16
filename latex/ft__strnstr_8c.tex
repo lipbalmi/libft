@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strnstr_8c_a14b236fa10c117b
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strnstr_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strnstr_8c_a14b236fa10c117b080df2de058d2078d}\index{ft\_strnstr.c@{ft\_strnstr.c}!ft\_strnstr@{ft\_strnstr}}
 \index{ft\_strnstr@{ft\_strnstr}!ft\_strnstr.c@{ft\_strnstr.c}}
@@ -17,3 +15,18 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strnstr_8c_a14b236fa10c117b
 {\footnotesize\ttfamily \label{ft__strnstr_8c_a14b236fa10c117b080df2de058d2078d} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strnstr (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{big}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{little}{, }\item[{size\+\_\+t}]{len}{}\end{DoxyParamCaption})}
 
+A function to search for the occurence of string {\itshape little} in the string {\itshape big} searching a maximum of {\itshape len} characters.
+
+
+\begin{DoxyParams}{Parameters}
+{\em big} & The address of the big string to be searched. \\
+\hline
+{\em little} & The adresss of the little string to be found. \\
+\hline
+{\em len} & The maximum length of bytes to be searched. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the address of the first occurence of {\itshape little} in big or 0, or {\itshape big} is {\itshape little} is empty.
+\end{DoxyReturn}
+The function first checks if the little string empty. In this case {\itshape big} is retuend in full. Otherwise the function proceeds to a double iteration as long as the first index variable or its sum with the second remain smaller than {\itshape len}. If in the second iteration it runs into the null byte it assumes {\itshape little} to be found and returns a pointer to it\textquotesingle{}s first character. However if {\itshape little} is not found, it returns 0. 

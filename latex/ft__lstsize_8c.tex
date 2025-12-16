@@ -9,8 +9,6 @@ int \mbox{\hyperlink{ft__lstsize_8c_a9da614988ac99446db9df99d2c773fc1}{ft\+\_\+l
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstsize_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstsize_8c_a9da614988ac99446db9df99d2c773fc1}\index{ft\_lstsize.c@{ft\_lstsize.c}!ft\_lstsize@{ft\_lstsize}}
 \index{ft\_lstsize@{ft\_lstsize}!ft\_lstsize.c@{ft\_lstsize.c}}
@@ -18,3 +16,14 @@ int \mbox{\hyperlink{ft__lstsize_8c_a9da614988ac99446db9df99d2c773fc1}{ft\+\_\+l
 {\footnotesize\ttfamily \label{ft__lstsize_8c_a9da614988ac99446db9df99d2c773fc1} 
 int ft\+\_\+lstsize (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{lst}{}\end{DoxyParamCaption})}
 
+A function to measure the length of a linked list of type \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A node to measure the list from. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The size of the list as an integer.
+\end{DoxyReturn}
+The function makes a copy of the list and then increases a counter as many times as it can be set to it\textquotesingle{}s next member without it being NULL (the list terminator). It then returns the counter variable. 

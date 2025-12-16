@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__lstadd__back_8c_a4c10e88fffc3c9467eb16e6debd227a4}{ft\
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstadd__back_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstadd__back_8c_a4c10e88fffc3c9467eb16e6debd227a4}\index{ft\_lstadd\_back.c@{ft\_lstadd\_back.c}!ft\_lstadd\_back@{ft\_lstadd\_back}}
 \index{ft\_lstadd\_back@{ft\_lstadd\_back}!ft\_lstadd\_back.c@{ft\_lstadd\_back.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__lstadd__back_8c_a4c10e88fffc3c9467eb16e6debd227a4}{ft\
 {\footnotesize\ttfamily \label{ft__lstadd__back_8c_a4c10e88fffc3c9467eb16e6debd227a4} 
 void ft\+\_\+lstadd\+\_\+back (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}}]{new}{}\end{DoxyParamCaption})}
 
+A function to add a node to the back of a list.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A pointer to the address of the current head of a list. \\
+\hline
+{\em new} & The new node to be appended.\\
+\hline
+\end{DoxyParams}
+The function first checks the validity of the input. If {\itshape lst} or {\itshape new} is 0 is returns. If {\itshape lst} is NULL is is set to new and the program stops. Otherwise the output of \doxylink{libft_8h_aed5f9b5ecc45235a7b7cf9d4b24e43dc}{ft\+\_\+lstlast} on {\itshape lst} is stored and the next member is set to {\itshape new}; 

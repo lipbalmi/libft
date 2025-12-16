@@ -1,0 +1,5 @@
+(function() {
+  const script = document.getElementById('compound-list');
+  const varname = script.getAttribute('data-varname');
+  this[varname] = ["ft__atoi_8c.md","ft__bzero_8c.md","ft__calloc_8c.md","ft__isalpha_8c.md","structt__list.md","ft__isalnum_8c.md","ft__isdigit_8c.md","ft__isascii_8c.md","ft__isprint_8c.md","ft__itoa_8c.md","ft__lstadd__back_8c.md","ft__lstadd__front_8c.md","ft__lstclear_8c.md","ft__lstdelone_8c.md","ft__lstiter_8c.md","ft__lstlast_8c.md","ft__lstmap_8c.md","ft__lstnew_8c.md","ft__lstsize_8c.md","ft__memchr_8c.md","ft__memcmp_8c.md","ft__memcpy_8c.md","ft__memmove_8c.md","ft__memset_8c.md","ft__putchar__fd_8c.md","ft__putendl__fd_8c.md","ft__putnbr__fd_8c.md","ft__putstr__fd_8c.md","ft__split_8c.md","ft__strchr_8c.md","ft__strdup_8c.md","ft__striteri_8c.md","ft__strjoin_8c.md","ft__strlcat_8c.md","ft__strlcpy_8c.md","ft__strlen_8c.md","ft__strmapi_8c.md","ft__strncmp_8c.md","ft__strnstr_8c.md","ft__strrchr_8c.md","ft__strtrim_8c.md","ft__substr_8c.md","ft__tolower_8c.md","ft__toupper_8c.md","libft_8h.md","main_8c.md"];
+  })();

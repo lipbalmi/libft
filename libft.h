@@ -113,8 +113,8 @@ int		ft_toupper(int c);
 /// \return A void pointer storing the address of the buffer.
 ///
 /// Typecasts the address at *s* by storing it in an **unsigned char cp**.
-/// Iterates through the buffer by comparing a **size_t m** against *n*. In each 
-/// step sets the individual addresses to c. Returns the input pointer.
+/// Iterates through the buffer by comparing a **size_t m** against *n*. In 
+/// each step sets the individual addresses to c. Returns the input pointer.
 ///
 void	*ft_memset(void *s, int c, size_t n);
 ///
@@ -125,8 +125,8 @@ void	*ft_memset(void *s, int c, size_t n);
 /// .
 /// \param n How many bytes of data to overwrite.
 ///
-/// Iterates through the buffer by comparing a **size_t m** against *n*. In each 
-/// step sets the individual addresses to '\0'.
+/// Iterates through the buffer by comparing a **size_t m** against *n*. In 
+/// each step sets the individual addresses to '\0'.
 ///
 void	ft_bzero(void *s, size_t n);
 ///
@@ -299,7 +299,7 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size);
 /// \param nptr A pointer to the string to look for digits in.
 /// \return The sequence of digits found in the string or NULL.
 ///
-/// The atoi function begins with a validity check for the strring and returns
+/// The atoi function begins with a validity check for the string and returns
 /// 0 if it is empty. It then scans the string for leading spaces defined
 /// according to the isspace function and skips those. Aftwards it tests for a
 /// possible polarity sign and sets a integer to be positive or negative based
@@ -443,10 +443,10 @@ char	*ft_strtrim(char const *s1, char const *set);
 /// The function then proceeds to another helper function taking the new buffer
 /// buffer and the original string, as well as *c*. Using double iteration
 /// again it looks for a substring then allocates memory using malloc for its
-/// measured length and copies the string over using #ft_strlcpy. This time however if allocation fails, a special cleaner
-/// function is called to free all instances of copied strings before the freed
-/// allocation. Only after that is 0 returned.
-/// The newly split Array is finally returned.
+/// measured length and copies the string over using #ft_strlcpy. This time 
+/// however if allocation fails, a special cleaner function is called to free
+/// all instances of copied strings before the freed allocation. Only after 
+/// that is 0 returned. The newly split Array is finally returned.
 ///
 char	**ft_split(char const *s, char c);
 ///
@@ -643,8 +643,8 @@ void	ft_lstiter(t_list *lst, void (*f)(void *));
 /// \return The new list, or NULL if node creation fails.
 /// 
 ///
-/// The function first does input validation. If *lst* or *del* or *f* is FALSE it
-/// stops the program. Otherwise it makes a copy of the list and
+/// The function first does input validation. If *lst* or *del* or *f* is 
+/// FALSE it stops the program. Otherwise it makes a copy of the list and
 /// iterates through it as long as the head is TRUE. It makes a temporary copy
 /// of the list and iterates through it. It applies *f* to the content and
 /// creates a new node with #ft_lstnew and the modified content. If the node

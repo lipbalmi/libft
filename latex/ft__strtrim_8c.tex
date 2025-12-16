@@ -8,8 +8,6 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strtrim_8c_a60352c5b39fab08
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strtrim_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strtrim_8c_a60352c5b39fab08469b3e28131a79e25}\index{ft\_strtrim.c@{ft\_strtrim.c}!ft\_strtrim@{ft\_strtrim}}
 \index{ft\_strtrim@{ft\_strtrim}!ft\_strtrim.c@{ft\_strtrim.c}}
@@ -17,3 +15,16 @@ char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{ft__strtrim_8c_a60352c5b39fab08
 {\footnotesize\ttfamily \label{ft__strtrim_8c_a60352c5b39fab08469b3e28131a79e25} 
 char \texorpdfstring{$\ast$}{*} ft\+\_\+strtrim (\begin{DoxyParamCaption}\item[{char const \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{char const \texorpdfstring{$\ast$}{*}}]{set}{}\end{DoxyParamCaption})}
 
+A function to trim the characters from {\itshape set} from the start and end of {\itshape s1}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s1} & The address of the string to be trimmed. \\
+\hline
+{\em set} & The address of a sequence of characters to be trimmed off. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+NULL on allocation failure or a pointer to the newly trimmed string.
+\end{DoxyReturn}
+The function checks for occurences of a character from {\itshape set in the beginning of \texorpdfstring{$\ast$}{*}s1 using \doxylink{libft_8h_aa6d0c2d180f32ee585485e1a1ce3d55d}{ft\+\_\+strchr} and counts up a start index variable every time. It then does the same for a end index variable initially set to \doxylink{libft_8h_abbb8c6c4ed85d892e7f1509f65f5768a}{ft\+\_\+strlen} of \texorpdfstring{$\ast$}{*}s1} -\/ 1. If the end index is smaller than the start index it is assumed that the indices overlap. This may be the case if {\itshape set = s1}. A unique freeable buffer is allocated in this case and passed returned. If the allocation fails 0 is returned. Otherwise the new trimmed buffer size is calculated by subtracting the start index from end index and 2 extra bytes, one to account for indexing and one for the null byte. The trimmed string is copied over using \doxylink{libft_8h_aa053827b3a2ea3d0118783d6fb59d178}{ft\+\_\+strlcpy} with the start index and buffer size. The trimmed buffer is returned as end result. 

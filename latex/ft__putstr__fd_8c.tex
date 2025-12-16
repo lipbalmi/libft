@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__putstr__fd_8c_acefce9ac519f8f8b7d3fde33dbafe469}{ft\+\
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__putstr__fd_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__putstr__fd_8c_acefce9ac519f8f8b7d3fde33dbafe469}\index{ft\_putstr\_fd.c@{ft\_putstr\_fd.c}!ft\_putstr\_fd@{ft\_putstr\_fd}}
 \index{ft\_putstr\_fd@{ft\_putstr\_fd}!ft\_putstr\_fd.c@{ft\_putstr\_fd.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__putstr__fd_8c_acefce9ac519f8f8b7d3fde33dbafe469}{ft\+\
 {\footnotesize\ttfamily \label{ft__putstr__fd_8c_acefce9ac519f8f8b7d3fde33dbafe469} 
 void ft\+\_\+putstr\+\_\+fd (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{s}{, }\item[{int}]{fd}{}\end{DoxyParamCaption})}
 
+A function to print a string pointed to by {\itshape s} to file descriptor {\itshape fd}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & The address of the string to be printed. \\
+\hline
+{\em fd} & The file descriptor to be printed to.\\
+\hline
+\end{DoxyParams}
+The function iterates through the string and uses \doxylink{libft_8h_a8ee15a511946c1397bd2bdea4aed6aee}{ft\+\_\+putchar\+\_\+fd} to print the individual characters. 

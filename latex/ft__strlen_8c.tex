@@ -8,8 +8,6 @@ size\+\_\+t \mbox{\hyperlink{ft__strlen_8c_abbb8c6c4ed85d892e7f1509f65f5768a}{ft
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__strlen_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__strlen_8c_abbb8c6c4ed85d892e7f1509f65f5768a}\index{ft\_strlen.c@{ft\_strlen.c}!ft\_strlen@{ft\_strlen}}
 \index{ft\_strlen@{ft\_strlen}!ft\_strlen.c@{ft\_strlen.c}}
@@ -17,3 +15,14 @@ size\+\_\+t \mbox{\hyperlink{ft__strlen_8c_abbb8c6c4ed85d892e7f1509f65f5768a}{ft
 {\footnotesize\ttfamily \label{ft__strlen_8c_abbb8c6c4ed85d892e7f1509f65f5768a} 
 size\+\_\+t ft\+\_\+strlen (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{s}{}\end{DoxyParamCaption})}
 
+A function to measure the length of the string pointed to by {\itshape s} in bytes.
+
+
+\begin{DoxyParams}{Parameters}
+{\em s} & A pointer to a constant string of characters. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The length of the string in bytes.
+\end{DoxyReturn}
+Iterates through the string using pointer arithmetics to iterate the pointer parameter copy of {\itshape s} forward until it\textquotesingle{}s FALSE (\textquotesingle{}\textbackslash{}0\textquotesingle{}). Increments a {\bfseries{size\+\_\+t}} size variable every tick and returns it at the end. 

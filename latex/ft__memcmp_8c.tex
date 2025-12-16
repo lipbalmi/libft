@@ -8,8 +8,6 @@ int \mbox{\hyperlink{ft__memcmp_8c_a08f665a1828c402f2ffe2e2187f135fc}{ft\+\_\+me
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__memcmp_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__memcmp_8c_a08f665a1828c402f2ffe2e2187f135fc}\index{ft\_memcmp.c@{ft\_memcmp.c}!ft\_memcmp@{ft\_memcmp}}
 \index{ft\_memcmp@{ft\_memcmp}!ft\_memcmp.c@{ft\_memcmp.c}}
@@ -17,3 +15,18 @@ int \mbox{\hyperlink{ft__memcmp_8c_a08f665a1828c402f2ffe2e2187f135fc}{ft\+\_\+me
 {\footnotesize\ttfamily \label{ft__memcmp_8c_a08f665a1828c402f2ffe2e2187f135fc} 
 int ft\+\_\+memcmp (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{s1}{, }\item[{const void \texorpdfstring{$\ast$}{*}}]{s2}{, }\item[{size\+\_\+t}]{n}{}\end{DoxyParamCaption})}
 
+A function to compare the first {\itshape n} bytes from the buffer at {\itshape s1} to {\itshape s2}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em \texorpdfstring{$\ast$}{*}s1} & A void pointer storing the address of the first buffer. \\
+\hline
+{\em \texorpdfstring{$\ast$}{*}s2} & A void pointer storing the address of the second buffer. \\
+\hline
+{\em n} & The number of bytes to be compared. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Returns 0 if equal. A negative value if s2 is bigger and a positive if s1 is bigger. The number is calculated by subtracting the first non-\/matching character from s2 from the counterpart of s1.
+\end{DoxyReturn}
+Typecasts {\itshape s1} and {\itshape s2} as {\bfseries{unsigned chars}} to read byte by byte, by stori ng them in new variables {\itshape p1} and {\itshape p2}. Then runs a counter {\itshape size\+\_\+t i} against {\itshape n}, continues forward if the indices match, subtracts values and returns in case they don\textquotesingle{}t. If the iteration successfully runs {\itshape n} times 0 is returned. 

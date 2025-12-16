@@ -8,8 +8,6 @@ void \mbox{\hyperlink{ft__lstclear_8c_a6e900cfaea2857bbf490f3105e38da93}{ft\+\_\
 \end{DoxyCompactItemize}
 
 
-\label{doc-func-members}
-\Hypertarget{ft__lstclear_8c_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ft__lstclear_8c_a6e900cfaea2857bbf490f3105e38da93}\index{ft\_lstclear.c@{ft\_lstclear.c}!ft\_lstclear@{ft\_lstclear}}
 \index{ft\_lstclear@{ft\_lstclear}!ft\_lstclear.c@{ft\_lstclear.c}}
@@ -17,3 +15,13 @@ void \mbox{\hyperlink{ft__lstclear_8c_a6e900cfaea2857bbf490f3105e38da93}{ft\+\_\
 {\footnotesize\ttfamily \label{ft__lstclear_8c_a6e900cfaea2857bbf490f3105e38da93} 
 void ft\+\_\+lstclear (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structt__list}{t\+\_\+list}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{lst}{, }\item[{void(\texorpdfstring{$\ast$}{*}}]{del~}{)(void \texorpdfstring{$\ast$}{*})}\end{DoxyParamCaption})}
 
+A function to delete a node and all following lists and the corresponding content from a \doxylink{structt__list}{t\+\_\+list}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em lst} & A pointer to the address of a node of the list \\
+\hline
+{\em del} & The function to delete the content of the node\\
+\hline
+\end{DoxyParams}
+The function first does input validation. If {\itshape lst} or {\itshape del} is FALSE it stops the program. Otherwise it makes a copy of the list and iterates through it as long as the head is TRUE. It makes a temporary copy of the next member, deletes the data pointed to by content if existing with {\itshape del} and frees the node. It then sets the address stored previously as next node to operate on. Finally it sets {\itshape lst} to NULL. 
