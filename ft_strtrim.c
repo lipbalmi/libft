@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 11:49:19 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/09 12:28:04 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/17 14:55:30 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 		out = malloc(1);
 		if (!out)
 			return (NULL);
+		out[0] = '\0';
 		return (out);
 	}
 	buff_size = end_index - start_index + 2;

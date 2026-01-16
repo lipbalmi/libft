@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/02 11:26:40 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/15 18:26:29 by alauer           ###   ########.fr       */
+/*   Updated: 2026/01/13 15:34:43 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,6 @@ typedef struct s_list
 	void			*content;
 	struct s_list	*next;
 }					t_list;
-
 ///
 /// A function to check if a character is alphabetical.
 ///
@@ -654,4 +653,24 @@ void	ft_lstiter(t_list *lst, void (*f)(void *));
 /// node and the focus is changed to the node at the temporarily stored address.
 ///
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void*));
+///
+/// A function that measures the length of an integer in base-10.
+///
+/// \param n The integer to measure the length of.
+/// \return The length of th integer.
+/// 
+/// The function takes the given integer and counts how many times it is
+/// by 10. The count is stored in the variable *n* and returned.
+///
+int	ft_intlen_dec(int n);
+///
+/// A function that measures the length of an integer in base-16.
+///
+/// \param n The integer to measure the length of.
+/// \return The length of th integer.
+/// 
+/// The function takes the given integer and counts how many times it is
+/// by 16. The count is stored in the variable *n* and returned.
+///
+int	ft_intlen_hex(int n);
 #endif

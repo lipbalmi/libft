@@ -1,0 +1,36 @@
+#include "libft.h"
+
+char	*ft_puthex_upper(unsigned int n)
+{
+	int buff_len;
+	char *str;
+	
+	if (!n)
+		return;
+	buff_len = ft_intlen_hex((int) n);
+	str = malloc(buff_len + 1);
+	if (!str)
+		return;
+	str[buff_len--] = '\0';
+	while (n > 0)
+	{
+		if ((n % 16) >= 10 && (n % 16) <= 16)
+			str[buff_len--] = 'A' + (6 -(16 - (n % 16)));
+		else
+			str[buff_len--] = (n % 16) + 48;
+		n /= 16;
+	}
+	ft_putstr_fd(str, 1);
+	free(str);
+}
+
+/*
+#include <stdlib.h>
+
+int	main(int argc, char **argv)
+{
+	if (argc < 2)
+		return (0);
+	ft_puthex((unsigned int)atoi(argv[1]));
+}
+*/

@@ -6,7 +6,7 @@
 /*   By: alauer <alauer@student.42berlin.de>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/03 12:11:57 by alauer            #+#    #+#             */
-/*   Updated: 2025/12/09 11:41:59 by alauer           ###   ########.fr       */
+/*   Updated: 2025/12/17 14:56:11 by alauer           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		out = malloc(1);
 		if (!out)
 			return (NULL);
+		out[0] = '\0';
 		return (out);
 	}
 	total_cpy_len = ft_strlen(s) - start;
