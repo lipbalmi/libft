@@ -1,16 +1,18 @@
 #include "libft.h"
 
-char	*ft_puthex_lower(unsigned int n)
+int	ft_puthex_lower(unsigned int n)
 {
 	int buff_len;
 	char *str;
+	int out;
 	
 	if (!n)
-		return;
+		return (0);
 	buff_len = ft_intlen_hex((int) n);
+	out = buff_len;
 	str = malloc(buff_len + 1);
 	if (!str)
-		return;
+		return (0);
 	str[buff_len--] = '\0';
 	while (n > 0)
 	{
@@ -22,6 +24,7 @@ char	*ft_puthex_lower(unsigned int n)
 	}
 	ft_putstr_fd(str, 1);
 	free(str);
+	return(out);
 }
 
 /*

@@ -502,6 +502,15 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*));
 ///
 void	ft_putchar_fd(char c, int fd);
 ///
+/// A function to print a single character *c* to file descriptor *fd*
+/// and return the number of characters printed.
+///
+/// \param c The character to be printed.
+/// \param fd The file descriptor to be printed to.
+/// \return 1
+///
+int	ft_putchar_fd_ret(char c, int fd);
+///
 /// A function to print a string pointed to by *s* to file descriptor *fd*.
 ///
 /// \param s The address of the string to be printed.
@@ -511,6 +520,18 @@ void	ft_putchar_fd(char c, int fd);
 /// the individual characters.
 ///
 void	ft_putstr_fd(char *s, int fd);
+///
+/// A function to print a string pointed to by *s* to file descriptor *fd*
+/// and return the number of printed chars..
+///
+/// \param s The address of the string to be printed.
+/// \param fd The file descriptor to be printed to.
+/// \return Number of printed characters without /0 terminator.
+///
+/// The function iterates through the string and uses #ft_putchar_fd to print
+/// the individual characters.
+///
+int	ft_putstr_fd_ret(char *s, int fd);
 ///
 /// A function to print a string pointed to by *s* followed by a newline
 /// to file descriptor *fd*.
@@ -673,4 +694,34 @@ int	ft_intlen_dec(int n);
 /// by 16. The count is stored in the variable *n* and returned.
 ///
 int	ft_intlen_hex(int n);
+///
+/// A function to print a number in hexadecimal base lowercase and return
+/// the number of characters printed.
+///
+/// \param n Number to print.
+/// \return Number of characters printed.
+///
+/// The function counts the digits of *n* by dividing it through its base.
+/// It then allocates the digit length + 1 and copies the remainders of a
+/// base division of *n* one by one into the string. If the reminder lies
+/// between 10 and 16 it gets replaced by the corresponding hex letter
+/// in lowercase.
+/// The string is finally printed and the number of printed characters
+/// returned.
+int ft_puthex_lower(unsigned int n);
+///
+/// A function to print a number in hexadecimal base uppercase and return
+/// the number of characters printed.
+///
+/// \param n Number to print.
+/// \return Number of characters printed.
+///
+/// The function counts the digits of *n* by dividing it through its base.
+/// It then allocates the digit length + 1 and copies the remainders of a
+/// base division of *n* one by one into the string. If the reminder lies
+/// between 10 and 16 it gets replaced by the corresponding hex letter
+/// in uppercase.
+/// The string is finally printed and the number of printed characters
+/// returned.
+int ft_puthex_upper(unsigned int n);
 #endif
